@@ -72,7 +72,7 @@
   "135": {
     "letter": "a",
     "pt": "aparecer",
-    "cn": "出现；动词，常用搭配\"aparecer de repente\"（突然出现），代词式\"aparecer"
+    "cn": "出现、露面，人可 aparecer de repente（突然出现；物可 aparecer na lista 出现在名单上。）"
   },
   "149": {
     "letter": "a",
@@ -82,7 +82,7 @@
   "161": {
     "letter": "a",
     "pt": "abraçar",
-    "cn": "拥抱；动词，常用搭配\"abraçar alguém\"（拥抱某人），引申义\"abraçar uma c"
+    "cn": "拥抱，见面时 dar um abraço（拥抱一下；也可 abraçar forte 紧紧拥抱。）"
   },
   "218": {
     "letter": "a",
@@ -92,7 +92,7 @@
   "237": {
     "letter": "a",
     "pt": "acesso",
-    "cn": "进入，访问；可数名词，指进入某地或使用某物的权利或途径，常用搭配\"acesso à internet"
+    "cn": "进入、访问，ter acesso à internet（能上网；也可 acesso restrito 限制进入。）"
   },
   "239": {
     "letter": "a",
@@ -122,7 +122,7 @@
   "338": {
     "letter": "a",
     "pt": "arranque",
-    "cn": "启动，起步；可数名词，指事物的开始或车辆启动，常用搭配\"arranque do motor\"（发动机"
+    "cn": "启动、起步，arranque do motor（发动机启动；项目也可 arranque inicial 初期启动。）"
   },
   "340": {
     "letter": "a",
@@ -132,12 +132,12 @@
   "345": {
     "letter": "a",
     "pt": "argumentar",
-    "cn": "论证，争辩；动词，常用搭配\"argumentar\"（论证），\"argumentar a favor "
+    "cn": "论证、争辩，argumentar com calma（冷静地论证；并 argumentar a favor de 为……辩护。）"
   },
   "359": {
     "letter": "a",
     "pt": "alcançar",
-    "cn": "达到，赶上；动词，常用搭配\"alcançar o objetivo\"（达成目标），\"alcançar"
+    "cn": "达到、赶上，alcançar o objetivo（达到目标；也能 alcançar o autocarro 赶上公交车。）"
   },
   "360": {
     "letter": "a",
@@ -157,7 +157,7 @@
   "413": {
     "letter": "a",
     "pt": "acima",
-    "cn": "上面，以上；副词，指位置在上或数量以上，常用搭配\"acima de\"（在……上面），\"acima d"
+    "cn": "上面、以上，acima de（在……上方；如 acima do nível do mar 海平面以上。）"
   },
   "414": {
     "letter": "a",
@@ -177,7 +177,7 @@
   "419": {
     "letter": "a",
     "pt": "acabar",
-    "cn": "结束，完成；动词，常用搭配\"acabar de\"（刚刚做完），\"acabar com\"（结束），代词"
+    "cn": "结束、完成，acabar o trabalho（完成工作；也可 acabar de fazer 刚做完。）"
   },
   "420": {
     "letter": "a",
@@ -187,22 +187,22 @@
   "421": {
     "letter": "a",
     "pt": "acompanhar",
-    "cn": "陪伴，跟随；动词，常用搭配\"acompanhar alguém\"（陪伴某人），\"acompanhar"
+    "cn": "陪伴、跟随，acompanhar alguém（陪伴某人；也 acompanhar as notícias 跟进新闻。）"
   },
   "422": {
     "letter": "a",
     "pt": "acordo",
-    "cn": "协议，一致；可数名词，指双方达成的协议或一致意见，常用搭配\"chegar a um acordo\"（"
+    "cn": "协议、一致，chegar a um acordo（达成协议；estar de acordo 同意。）"
   },
   "423": {
     "letter": "a",
     "pt": "advogado",
-    "cn": "律师；可数名词，指从事法律职业的人，阴性形式为\"advogada\"，常用搭配\"advogado de"
+    "cn": "律师，consultar um advogado（咨询律师；advogado de defesa 辩护律师。）"
   },
   "424": {
     "letter": "a",
     "pt": "afinal",
-    "cn": "终究，毕竟；副词，指最终或毕竟，常用搭配\"afinal de contas\"（归根结底），\"afin"
+    "cn": "终究、毕竟，afinal de contas（说到底；afinal tudo acabou bem 结果一切顺利。）"
   },
   "425": {
     "letter": "a",
@@ -227,12 +227,12 @@
   "429": {
     "letter": "a",
     "pt": "alugar",
-    "cn": "出租，租用；动词，常用搭配\"alugar um carro\"（租车），\"alugar um apar"
+    "cn": "出租、租用，alugar uma casa（租房子；也可 alugar um carro 租车。）"
   },
   "430": {
     "letter": "a",
     "pt": "amanhã",
-    "cn": "明天；副词，指今天的下一天，常用搭配\"até amanhã\"（明天见），\"amanhã de man"
+    "cn": "明天，amanhã de manhã（明天早上；até amanhã 明天见。）"
   },
   "431": {
     "letter": "a",
@@ -242,7 +242,7 @@
   "432": {
     "letter": "a",
     "pt": "ambos",
-    "cn": "两者，双方；代词或形容词，指两个都，常用搭配\"ambos os dois\"（两个都），\"ambos "
+    "cn": "两者、双方，ambos os lados（双方；ambos sabem 两人都知道。）"
   },
   "433": {
     "letter": "a",
@@ -257,17 +257,17 @@
   "435": {
     "letter": "a",
     "pt": "anunciar",
-    "cn": "宣布，公告；动词，常用搭配\"anunciar uma notícia\"（宣布消息），\"anuncia"
+    "cn": "宣布、公告，anunciar uma notícia（宣布消息；也 anunciar um produto 宣传产品。）"
   },
   "436": {
     "letter": "a",
     "pt": "apartamento",
-    "cn": "公寓；可数名词，指单元住房，常用搭配\"apartamento mobilado\"（带家具的公寓），\""
+    "cn": "公寓，apartamento pequeno（小公寓；alugar um apartamento 租公寓。）"
   },
   "437": {
     "letter": "a",
     "pt": "apenas",
-    "cn": "仅仅，只是；副词，指数量少或程度低，常用搭配\"apenas um\"（仅仅一个），\"apenas qu"
+    "cn": "仅仅、只是，apenas um momento（只要一会儿；apenas para avisar 只是提醒一下。）"
   },
   "438": {
     "letter": "a",
@@ -287,22 +287,22 @@
   "441": {
     "letter": "a",
     "pt": "arrepender",
-    "cn": "后悔，悔改；动词，常用搭配\"arrepender-se de\"（后悔做某事），\"arrepender"
+    "cn": "后悔，arrepender-se de algo（后悔某事；也可 arrepender de ter dito 后悔说过。）"
   },
   "442": {
     "letter": "a",
     "pt": "arte",
-    "cn": "艺术；可数或不可数名词，指艺术创作或艺术作品，常用搭配\"arte moderna\"（现代艺术），\"o"
+    "cn": "艺术，arte moderna（现代艺术；obra de arte 艺术品。）"
   },
   "443": {
     "letter": "a",
     "pt": "assunto",
-    "cn": "话题，事情；可数名词，指讨论的主题或事务，常用搭配\"mudar de"
+    "cn": "话题、事情，mudar de assunto（换话题；assunto sério 严肃的事情。）"
   },
   "444": {
     "letter": "a",
     "pt": "atender",
-    "cn": "接待，服务；动词，常用搭配\"atender\"（接待），\"atender o telefone\"（接电"
+    "cn": "接待、服务，atender um cliente（接待顾客；也可 atender ao telefone 接电话。）"
   },
   "445": {
     "letter": "a",
@@ -322,12 +322,12 @@
   "448": {
     "letter": "a",
     "pt": "autor",
-    "cn": "作者；肇事者；常用搭配：autor do livro（书的作者）、autor do crime（犯罪"
+    "cn": "作者、创作者，autor do livro（书的作者；也可 autor de uma obra 作品的作者。）"
   },
   "449": {
     "letter": "a",
     "pt": "avental",
-    "cn": "围裙；可数名词，指厨房或工作时穿的围裙，常用搭配\"avental\"（围裙），\"avental de "
+    "cn": "围裙，avental de cozinha（厨房围裙；厨师工作时 usa avental 系围裙。）"
   },
   "450": {
     "letter": "a",
@@ -342,12 +342,12 @@
   "707": {
     "letter": "a",
     "pt": "abalar",
-    "cn": "使动摇，使震动；动词，常用搭配\"abalar\"（使动摇），\"abalar a confiança\"（"
+    "cn": "动摇、震动，abalar a confiança（动摇信心；也可 abalar-se com a notícia 被消息震动。）"
   },
   "708": {
     "letter": "a",
     "pt": "abdicar",
-    "cn": "放弃，退位；动词，常用搭配\"abdicar\"（放弃），\"abdicar do trono\"（退位），"
+    "cn": "放弃、退位，abdicar do trono（放弃王位；也可 abdicar de um direito 放弃权利。）"
   },
   "709": {
     "letter": "a",
@@ -362,7 +362,7 @@
   "711": {
     "letter": "a",
     "pt": "abrandar",
-    "cn": "使缓和，使变软；动词，常用搭配\"abrandar o ritmo\"（放慢节奏），\"abrandar "
+    "cn": "缓和、减弱，abrandar a dor（减轻疼痛；也可 o vento abrandou 风变小了。）"
   },
   "712": {
     "letter": "a",
@@ -387,17 +387,17 @@
   "716": {
     "letter": "a",
     "pt": "abusar",
-    "cn": "滥用，过分；动词，常用搭配\"abusar do poder\"（滥用权力），\"abusar da co"
+    "cn": "滥用、过分，abusar da confiança（滥用信任；也可 abusar do poder 滥用权力。）"
   },
   "717": {
     "letter": "a",
     "pt": "acautelar",
-    "cn": "使警惕，使防备；动词，常用搭配\"acautelar-se\"（防备），\"acautelar contr"
+    "cn": "防备、保护，acautelar-se contra o perigo（防范危险；也可 acautelar os interesses 保护利益。）"
   },
   "718": {
     "letter": "a",
     "pt": "aceder",
-    "cn": "进入，访问；动词，常用搭配\"aceder a\"（进入/访问），\"aceder à internet\""
+    "cn": "进入、访问；同意，aceder à internet（上网；也可 aceder ao pedido 同意请求。）"
   },
   "719": {
     "letter": "a",
@@ -407,22 +407,22 @@
   "720": {
     "letter": "a",
     "pt": "acidental",
-    "cn": "偶然的；意外的；常用搭配：morte acidental（意外死亡）、encontro aciden"
+    "cn": "偶然的、意外的，encontro acidental（偶遇；也可 dano acidental 意外损坏。）"
   },
   "721": {
     "letter": "a",
     "pt": "acolher",
-    "cn": "接纳，收容；动词，常用搭配\"acolher bem\"（热情接待），\"acolher refugiad"
+    "cn": "接待、收容；接纳，acolher os refugiados（收容难民；也可 acolher uma sugestão 接纳建议。）"
   },
   "722": {
     "letter": "a",
     "pt": "acomodar",
-    "cn": "使舒适，安置；动词，常用搭配\"acomodar os hóspedes\"（安置客人），代词式\"aco"
+    "cn": "安置、安顿；适应，acomodar os hóspedes（安顿客人；也可 acomodar-se à situação 适应情况。）"
   },
   "723": {
     "letter": "a",
     "pt": "aconselhamento",
-    "cn": "咨询，建议；可数名词，指给予专业建议的过程，常用搭配\"aconselhamento psicológ"
+    "cn": "咨询、辅导，aconselhamento psicológico（心理咨询；也可 pedir aconselhamento 寻求建议。）"
   },
   "724": {
     "letter": "a",
@@ -437,52 +437,52 @@
   "726": {
     "letter": "a",
     "pt": "adiar",
-    "cn": "推迟，延期；动词，常用搭配\"adiar a reunião\"（推迟会议），\"adiar para a"
+    "cn": "推迟、延期，adiar a reunião（推迟会议；也可 adiar a decisão 推迟决定。）"
   },
   "727": {
     "letter": "a",
     "pt": "admirável",
-    "cn": "令人钦佩的；极好的；常用搭配：pessoa admirável（令人钦佩的人）；引申义：值得赞赏的"
+    "cn": "令人钦佩的、了不起的，trabalho admirável（出色的工作；也可 pessoa admirável 值得敬佩的人。）"
   },
   "728": {
     "letter": "a",
     "pt": "admitir",
-    "cn": "承认，接纳；动词，常用搭配\"admitir o erro\"（承认错误），\"admitir um fu"
+    "cn": "承认；允许；录用，admitir o erro（承认错误；也可 admitir novos funcionários 招收新员工。）"
   },
   "729": {
     "letter": "a",
     "pt": "adoção",
-    "cn": "收养，采用；可数名词，指收养孩子或采用某做法，常用搭配\"adoção de crianças\"（收养"
+    "cn": "收养；采用，adoção de crianças（收养儿童；也可 adoção de medidas 采取措施。）"
   },
   "730": {
     "letter": "a",
     "pt": "adotar",
-    "cn": "收养，采用；动词，常用搭配\"adotar uma criança\"（收养孩子），\"adotar um"
+    "cn": "收养；采用，adotar uma criança（收养孩子；也可 adotar uma estratégia 采用策略。）"
   },
   "731": {
     "letter": "a",
     "pt": "adquirir",
-    "cn": "获得，购买；动词，常用搭配\"adquirir experiência\"（获得经验），\"adquiri"
+    "cn": "获得、购买，adquirir experiência（获得经验；也可 adquirir um imóvel 购置房产。）"
   },
   "732": {
     "letter": "a",
     "pt": "aduana",
-    "cn": "海关；可数名词，指海关机构，常用搭配\"passar pela aduana\"（过海关），\"decla"
+    "cn": "海关，passar pela aduana（过海关；也可 declaração na aduana 海关申报。）"
   },
   "733": {
     "letter": "a",
     "pt": "adversidade",
-    "cn": "逆境，不幸；可数名词，指困难或不幸的境遇，常用搭配\"em adversidade\"（在逆境中），\"s"
+    "cn": "逆境、困难，enfrentar a adversidade（面对逆境；也可 em momentos de adversidade 在困难时刻。）"
   },
   "734": {
     "letter": "a",
     "pt": "advogar",
-    "cn": "辩护，主张；动词，常用搭配\"advogar uma causa\"（主张某项事业），\"advogar "
+    "cn": "主张、倡导；辩护，advogar a causa（倡导这项事业；也可 advogar pelos direitos 为权利辩护。）"
   },
   "735": {
     "letter": "a",
     "pt": "aérea",
-    "cn": "航空的；空中的；常用搭配：companhia aérea（航空公司）、ponte aérea（空中桥"
+    "cn": "航空的、空中的，companhia aérea（航空公司；也可 viajar por via aérea 乘飞机旅行。）"
   },
   "736": {
     "letter": "a",
@@ -492,7 +492,7 @@
   "737": {
     "letter": "a",
     "pt": "afinidade",
-    "cn": "相似，亲和力；可数名词，指事物之间的相似或人际间的默契，常用搭配\"afinidade cultura"
+    "cn": "亲和力、相似性，ter afinidade com alguém（和某人合得来；也可 afinidade de gostos 兴趣相投。）"
   },
   "738": {
     "letter": "a",
@@ -507,12 +507,12 @@
   "740": {
     "letter": "a",
     "pt": "agravamento",
-    "cn": "恶化，加重；可数名词，指病情或局势变得更加严重，常用搭配\"agravamento da situaç"
+    "cn": "恶化、加重，agravamento da situação（局势恶化；也可 agravamento da doença 病情加重。）"
   },
   "741": {
     "letter": "a",
     "pt": "agressão",
-    "cn": "侵略，攻击；可数名词，指暴力攻击或侵略行为，常用搭配\"agressão física\"（人身攻击），"
+    "cn": "攻击、侵犯，agressão física（人身攻击；也可 sofrer agressão 遭受侵犯。）"
   },
   "742": {
     "letter": "a",
@@ -522,12 +522,12 @@
   "744": {
     "letter": "a",
     "pt": "ainda",
-    "cn": "仍然，还；副词，指时间上仍然或程度上更加，常用搭配\"ainda não\"（还没有），\"ainda m"
+    "cn": "还、仍然；甚至，ainda não（还没有；也可 ainda bem 幸好。）"
   },
   "745": {
     "letter": "a",
     "pt": "ajuda",
-    "cn": "帮助；可数名词，指给予的协助，常用搭配\"pedir ajuda\"（请求帮助），\"dar ajuda\""
+    "cn": "帮助，pedir ajuda（求助；也可 dar ajuda 提供帮助。）"
   },
   "746": {
     "letter": "a",
@@ -542,17 +542,17 @@
   "748": {
     "letter": "a",
     "pt": "alertar",
-    "cn": "警告，提醒；动词，常用搭配\"alertar para o perigo\"（警告危险），\"alerta"
+    "cn": "提醒、警告，alertar para o perigo（提醒危险；也可 alertar alguém 提醒某人。）"
   },
   "749": {
     "letter": "a",
     "pt": "algemar",
-    "cn": "给……戴手铐；动词，常用搭配\"algemar um suspeito\"（给嫌疑人戴手铐），\"alge"
+    "cn": "铐上手铐，algemar o suspeito（铐住嫌疑人；也可 ser algemado 被铐住。）"
   },
   "750": {
     "letter": "a",
     "pt": "alienígena",
-    "cn": "外星的；外星人；常用搭配：vida alienígena（外星生命）；引申义：陌生的、异质的"
+    "cn": "外星人；外来的，ser alienígena（外星人；也可 vida alienígena 外星生命。）"
   },
   "751": {
     "letter": "a",
@@ -562,17 +562,17 @@
   "752": {
     "letter": "a",
     "pt": "alojamento",
-    "cn": "住宿，安置；可数名词，指提供住处，常用搭配\"alojamento\"（住宿），\"alojamento "
+    "cn": "住宿、安置，alojamento estudantil（学生宿舍；也可 procurar alojamento 找住处。）"
   },
   "753": {
     "letter": "a",
     "pt": "alterar",
-    "cn": "改变，修改；动词，常用搭配\"alterar\"（改变），\"alterar o plano\"（改变计划）"
+    "cn": "改变、更改，alterar o plano（改变计划；也可 alterar a data 更改日期。）"
   },
   "754": {
     "letter": "a",
     "pt": "alternativa",
-    "cn": "替代方案，选择；可数名词，指可供替代的选择，常用搭配\"alternativa\"（替代方案），\"não"
+    "cn": "替代方案、选择，não há alternativa（别无选择；也可 uma alternativa viável 可行的替代方案。）"
   },
   "755": {
     "letter": "a",
@@ -582,7 +582,7 @@
   "756": {
     "letter": "a",
     "pt": "ambiente",
-    "cn": "环境，气氛；可数名词，指自然环境或氛围，常用搭配\"ambiente\"（环境），\"meio ambie"
+    "cn": "环境；气氛，proteger o ambiente（保护环境；也可 ambiente de trabalho 工作氛围。）"
   },
   "757": {
     "letter": "a",
@@ -1729,11 +1729,6 @@
     "pt": "aspirador",
     "cn": "吸尘器；可数名词，指吸尘设备，常用搭配\"aspirador\"（吸尘器），\"aspirador de "
   },
-  "1879": {
-    "letter": "a",
-    "pt": "assa",
-    "cn": "阿萨；专有名词，人名，常用搭配\"Assa\"（阿萨），\"Assa, o nome\"（阿萨这个名字）。"
-  },
   "1880": {
     "letter": "a",
     "pt": "assalto",
@@ -2389,11 +2384,6 @@
     "pt": "adoração",
     "cn": "崇拜，爱慕；可数名词，指极度喜爱或崇拜，常用搭配\"adoração de ídolos\"（偶像崇拜）"
   },
-  "2483": {
-    "letter": "a",
-    "pt": "afeganistão",
-    "cn": "阿富汗；专有名词，指阿富汗，常用搭配\"viajar para o Afeganistão\"（去阿富汗"
-  },
   "2484": {
     "letter": "a",
     "pt": "afirmação",
@@ -2558,11 +2548,6 @@
     "letter": "a",
     "pt": "anticorpos",
     "cn": "抗体；可数名词复数，单数为\"anticorpo\"，指免疫蛋白，常用搭配\"produzir antic"
-  },
-  "2517": {
-    "letter": "a",
-    "pt": "antonio",
-    "cn": "安东尼奥；专有名词，西班牙语和葡萄牙语男性名字，常用搭配\"Antonio Banderas\"（安东尼"
   },
   "2518": {
     "letter": "a",
@@ -3048,11 +3033,6 @@
     "letter": "a",
     "pt": "aveia",
     "cn": "燕麦；可数名词，指燕麦，常用搭配\"aveia em flocos\"（燕麦片），\"papas de a"
-  },
-  "4416": {
-    "letter": "a",
-    "pt": "assada",
-    "cn": "烤的；烘烤，女性形式"
   },
   "4426": {
     "letter": "a",
@@ -3629,11 +3609,6 @@
     "pt": "acafo",
     "cn": "阿卡福；专有名词，人名，常用搭配\"Acafo, o nome\"（阿卡福这个名字）。"
   },
-  "6513": {
-    "letter": "a",
-    "pt": "acapú",
-    "cn": "阿卡普；专有名词，人名或植物名，常用搭配\"Acapú\"（一种木材），\"Acapú, o nome\"（"
-  },
   "6514": {
     "letter": "a",
     "pt": "acari",
@@ -4003,11 +3978,6 @@
     "letter": "a",
     "pt": "agoas",
     "cn": "古旧变体拼写，对应现代标准拼写\"águas\"，名词água的复数形式，\"水\"；引申义：水域"
-  },
-  "6588": {
-    "letter": "a",
-    "pt": "agres",
-    "cn": "农业；缩写形式"
   },
   "6589": {
     "letter": "a",
@@ -4719,11 +4689,6 @@
     "pt": "apouo",
     "cn": "阿波约；专有名词，人名，常用搭配\"Apouo, o nome\"（阿波约这个名字）。"
   },
-  "6732": {
-    "letter": "a",
-    "pt": "appro",
-    "cn": "批准；缩写形式"
-  },
   "6733": {
     "letter": "a",
     "pt": "aptas",
@@ -4952,7 +4917,7 @@
   "6778": {
     "letter": "a",
     "pt": "artes",
-    "cn": "名词arte的复数形式，\"艺术\"；常用搭配：artes plásticas（造型艺术）；引申义：技艺"
+    "cn": "艺术，arte moderna（现代艺术；obra de arte 艺术品。）（复数）"
   },
   "6779": {
     "letter": "a",
@@ -5203,11 +5168,6 @@
     "letter": "a",
     "pt": "aureo",
     "cn": "金色的；男性形式"
-  },
-  "6829": {
-    "letter": "a",
-    "pt": "austo",
-    "cn": "严厉的，南风；形容词或名词，指严厉的或南风，常用搭配\"austo\"（严厉的），\"austo\"（南风）"
   },
   "6830": {
     "letter": "a",
@@ -6088,11 +6048,6 @@
     "letter": "a",
     "pt": "adicta",
     "cn": "上瘾的；女性形式"
-  },
-  "11383": {
-    "letter": "a",
-    "pt": "adidas",
-    "cn": "阿迪达斯；专有名词，品牌名，常用搭配\"Adidas\"（阿迪达斯），\"ténis Adidas\"（阿迪"
   },
   "11384": {
     "letter": "a",
@@ -10209,11 +10164,6 @@
     "pt": "acatava",
     "cn": "动词acatar的第一人称或第三人称单数过去未完成时，\"尊重、遵守\"；引申义：服从"
   },
-  "19071": {
-    "letter": "a",
-    "pt": "accedem",
-    "cn": "动词acceder的第三人称复数现在时（变体拼写），\"他们同意、他们进入\"；引申义：他们访问"
-  },
   "19072": {
     "letter": "a",
     "pt": "aceiros",
@@ -10367,7 +10317,7 @@
   "19102": {
     "letter": "a",
     "pt": "acessos",
-    "cn": "名词acesso的复数形式，\"访问、通道\"；引申义：入口"
+    "cn": "进入、访问，ter acesso à internet（能上网；也可 acesso restrito 限制进入。）（复数）"
   },
   "19103": {
     "letter": "a",
@@ -10612,7 +10562,7 @@
   "19151": {
     "letter": "a",
     "pt": "acordos",
-    "cn": "名词acordo的复数形式，\"协议、一致\"；引申义：约定"
+    "cn": "协议、一致，chegar a um acordo（达成协议；estar de acordo 同意。）（复数）"
   },
   "19152": {
     "letter": "a",
@@ -11213,11 +11163,6 @@
     "letter": "a",
     "pt": "adágios",
     "cn": "名词adágio的复数形式，\"谚语\"；引申义：格言"
-  },
-  "19272": {
-    "letter": "a",
-    "pt": "aegypti",
-    "cn": "埃及的；形容词，指埃及的，常用搭配\"aegypti\"（埃及的），\"Aedes aegypti\"（埃及"
   },
   "19273": {
     "letter": "a",
@@ -16589,11 +16534,6 @@
     "pt": "avezado",
     "cn": "习惯的；形容词"
   },
-  "20348": {
-    "letter": "a",
-    "pt": "avianca",
-    "cn": "阿维安卡；专有名词，品牌名，常用搭配\"Avianca\"（阿维安卡），\"Avianca, o nome"
-  },
   "20349": {
     "letter": "a",
     "pt": "aviaram",
@@ -19898,11 +19838,6 @@
     "letter": "a",
     "pt": "alcouces",
     "cn": "阿尔科塞斯；专有名词，人名，常用搭配\"Alcouces\"（阿尔科塞斯），\"Alcouces, o n"
-  },
-  "30386": {
-    "letter": "a",
-    "pt": "alcunhas",
-    "cn": "名词alcunha的复数形式，\"绰号、外号\"。"
   },
   "30387": {
     "letter": "a",
@@ -23697,7 +23632,7 @@
   "31145": {
     "letter": "a",
     "pt": "assuntos",
-    "cn": "事务；名词assunto的复数形式，意为事务、主题"
+    "cn": "话题、事情，mudar de assunto（换话题；assunto sério 严肃的事情。）（复数）"
   },
   "31146": {
     "letter": "a",
@@ -24752,7 +24687,7 @@
   "31356": {
     "letter": "a",
     "pt": "aventais",
-    "cn": "围裙；名词avental的复数形式，意为围裙"
+    "cn": "围裙，avental de cozinha（厨房围裙；厨师工作时 usa avental 系围裙。）（复数）"
   },
   "31357": {
     "letter": "a",
@@ -27034,11 +26969,6 @@
     "pt": "afloraram",
     "cn": "浮现了；动词aflorar的完全过去时第三人称复数或过去完成时第三人称复数"
   },
-  "42109": {
-    "letter": "a",
-    "pt": "afluentes",
-    "cn": "支流；名词afluente的复数形式，指汇入主流的河流"
-  },
   "42110": {
     "letter": "a",
     "pt": "afluência",
@@ -27392,7 +27322,7 @@
   "42180": {
     "letter": "a",
     "pt": "agressões",
-    "cn": "侵略；名词agressão的复数形式，指攻击行为"
+    "cn": "攻击、侵犯，agressão física（人身攻击；也可 sofrer agressão 遭受侵犯。）（复数）"
   },
   "42181": {
     "letter": "a",
@@ -28572,7 +28502,7 @@
   "42420": {
     "letter": "a",
     "pt": "ambientes",
-    "cn": "环境；名词ambiente的复数形式，指周围条件"
+    "cn": "环境；气氛，proteger o ambiente（保护环境；也可 ambiente de trabalho 工作氛围。）（复数）"
   },
   "42421": {
     "letter": "a",
@@ -28637,7 +28567,7 @@
   "42433": {
     "letter": "a",
     "pt": "americana",
-    "cn": "美国的（阴性）；形容词americano的阴性形式；常用搭配：cultura americana（美"
+    "cn": "美国的（阴性；形容词americano的阴性形式；常用搭配：cultura americana 美国文化；引申义：美洲的阴性）"
   },
   "42434": {
     "letter": "a",
@@ -28938,11 +28868,6 @@
     "letter": "a",
     "pt": "anastácia",
     "cn": "阿纳斯塔西娅；人名，女性名字"
-  },
-  "42495": {
-    "letter": "a",
-    "pt": "anastácio",
-    "cn": "阿纳斯塔西奥；人名，男性名字；常用搭配：nome próprio Anastácio（人名阿纳斯塔西"
   },
   "42496": {
     "letter": "a",
@@ -30702,7 +30627,7 @@
   "42858": {
     "letter": "a",
     "pt": "arranques",
-    "cn": "启动；名词arranque的复数形式，或动词arrancar的现在时虚拟式第二人称单数"
+    "cn": "启动、起步，arranque do motor（发动机启动；项目也可 arranque inicial 初期启动。）（复数）"
   },
   "42859": {
     "letter": "a",
@@ -33912,7 +33837,7 @@
   "52692": {
     "letter": "a",
     "pt": "admiráveis",
-    "cn": "可钦佩的；形容词 admirável 的复数形式，意为“令人钦佩的”"
+    "cn": "令人钦佩的、了不起的，trabalho admirável（出色的工作；也可 pessoa admirável 值得敬佩的人。）（复数）"
   },
   "52693": {
     "letter": "a",
@@ -33983,11 +33908,6 @@
     "letter": "a",
     "pt": "adrenalina",
     "cn": "肾上腺素；名词，一种激素和神经递质"
-  },
-  "52707": {
-    "letter": "a",
-    "pt": "adrenaline",
-    "cn": "肾上腺素；名词，adrenalina 的英语形式"
   },
   "52708": {
     "letter": "a",
@@ -34182,7 +34102,7 @@
   "52750": {
     "letter": "a",
     "pt": "afinidades",
-    "cn": "亲和力，相似性，姻亲关系；名词afinidade的复数形式，指人或事物之间的相似之处、共同点或姻亲关"
+    "cn": "亲和力、相似性，ter afinidade com alguém（和某人合得来；也可 afinidade de gostos 兴趣相投。）（复数）"
   },
   "52751": {
     "letter": "a",
@@ -35227,7 +35147,7 @@
   "52967": {
     "letter": "a",
     "pt": "americanas",
-    "cn": "美国的，美洲的；形容词americano的阴性复数形式，也作名词指美国或美洲女性"
+    "cn": "美国的（阴性；形容词americano的阴性形式；常用搭配：cultura americana 美国文化；引申义：美洲的阴性）（复数）"
   },
   "52968": {
     "letter": "a",
@@ -37434,11 +37354,6 @@
     "pt": "atacadores",
     "cn": "鞋带（复数）；名词atacador的复数形式，指系鞋用的鞋带"
   },
-  "53411": {
-    "letter": "a",
-    "pt": "atalhadora",
-    "cn": "阻碍的（阴性单数）；形容词atalhador的阴性形式，形容妨碍、阻碍的；常用搭配：medida a"
-  },
   "53412": {
     "letter": "a",
     "pt": "atanagildo",
@@ -39224,11 +39139,6 @@
     "pt": "aleijamento",
     "cn": "致残；使残疾的行为或过程"
   },
-  "61175": {
-    "letter": "a",
-    "pt": "alertamente",
-    "cn": "警觉地；以警惕、警觉的方式"
-  },
   "61176": {
     "letter": "a",
     "pt": "alevantadas",
@@ -39287,7 +39197,7 @@
   "61187": {
     "letter": "a",
     "pt": "alienígenas",
-    "cn": "外来的；形容词alienígena的复数，指外国的或外星来的"
+    "cn": "外星人；外来的，ser alienígena（外星人；也可 vida alienígena 外星生命。）（复数）"
   },
   "61188": {
     "letter": "a",
@@ -39798,11 +39708,6 @@
     "letter": "a",
     "pt": "anticipadas",
     "cn": "提前的；形容词antecipado的阴性复数"
-  },
-  "61290": {
-    "letter": "a",
-    "pt": "anticipação",
-    "cn": "提前；提前进行的行为"
   },
   "61291": {
     "letter": "a",
@@ -41474,11 +41379,6 @@
     "pt": "accrescentou",
     "cn": "增加了；动词acrescentar的过去式第三人称单数，acrescentou的旧式拼写（双写c）。"
   },
-  "66638": {
-    "letter": "a",
-    "pt": "aceiadamente",
-    "cn": "整洁地；副词，指“以干净整洁的方式”"
-  },
   "66639": {
     "letter": "a",
     "pt": "achocolatado",
@@ -41662,7 +41562,7 @@
   "66675": {
     "letter": "a",
     "pt": "alternativas",
-    "cn": "替代方案；可供选择的其他选项或办法（复数形式，也作形容词）"
+    "cn": "替代方案、选择，não há alternativa（别无选择；也可 uma alternativa viável 可行的替代方案。）（复数）"
   },
   "66676": {
     "letter": "a",
@@ -41828,11 +41728,6 @@
     "letter": "a",
     "pt": "animadamente",
     "cn": "热闹地；以活跃、兴奋、充满生气的方式"
-  },
-  "66709": {
-    "letter": "a",
-    "pt": "animadissima",
-    "cn": "极其活跃的；形容词animado的阴性最高级形式古旧拼写，表非常活跃兴奋的（阴性）。"
   },
   "66710": {
     "letter": "a",
@@ -43219,11 +43114,6 @@
     "pt": "agafanhar",
     "cn": "抓取；指用手抓取"
   },
-  "70655": {
-    "letter": "a",
-    "pt": "agafite",
-    "cn": "抓取；指抓住或夺取"
-  },
   "70656": {
     "letter": "a",
     "pt": "agalactação",
@@ -43253,11 +43143,6 @@
     "letter": "a",
     "pt": "aiar",
     "cn": "使成女仆；指使某人成为侍女"
-  },
-  "70662": {
-    "letter": "a",
-    "pt": "aicuna",
-    "cn": "使成楔形；指使某物呈楔形"
   },
   "70663": {
     "letter": "a",
@@ -43553,11 +43438,6 @@
     "letter": "a",
     "pt": "aquando",
     "cn": "当……时；指在某个时候"
-  },
-  "70729": {
-    "letter": "a",
-    "pt": "aquaquá",
-    "cn": "水水；指水的重复或儿语表达"
   },
   "70730": {
     "letter": "a",
@@ -44429,11 +44309,6 @@
     "pt": "acampsia",
     "cn": "关节僵硬；关节无法弯曲或活动受限的医学状况"
   },
-  "71004": {
-    "letter": "a",
-    "pt": "acampto",
-    "cn": "使成弯曲状；动词，指使某物弯曲或呈弧形"
-  },
   "71005": {
     "letter": "a",
     "pt": "acamurçar",
@@ -44763,11 +44638,6 @@
     "letter": "a",
     "pt": "adiposo",
     "cn": "脂肪的；与脂肪相关的，或含脂肪的"
-  },
-  "71095": {
-    "letter": "a",
-    "pt": "adipose",
-    "cn": "肥胖；身体脂肪过多的状态"
   },
   "71096": {
     "letter": "a",
@@ -51432,7 +51302,7 @@
   "88746": {
     "letter": "a",
     "pt": "adversidades",
-    "cn": "逆境；名词 adversidade 的复数，指困难、不幸或挫折"
+    "cn": "逆境、困难，enfrentar a adversidade（面对逆境；也可 em momentos de adversidade 在困难时刻。）（复数）"
   },
   "88750": {
     "letter": "a",
@@ -51893,11 +51763,6 @@
     "letter": "a",
     "pt": "acorrer",
     "cn": "赶来，奔赴；迅速赶往某地（尤其是去帮助或救援），也指“求助、求援”。"
-  },
-  "89501": {
-    "letter": "a",
-    "pt": "affeçoar",
-    "cn": "使成形，使有形状；赋予某物一定的形状或形式，也指“使成器”。"
   },
   "89502": {
     "letter": "a",
@@ -55467,7 +55332,7 @@
   "30": {
     "letter": "b",
     "pt": "braço",
-    "cn": "手臂；可数名词，指人的上肢，常用搭配\"braço direito\"（右臂），引申义为\"得力助手\"如\""
+    "cn": "手臂，人的上肢（braço direito 右臂；为\"得力助手\"如\"braço direito\"）"
   },
   "53": {
     "letter": "b",
@@ -55552,7 +55417,7 @@
   "462": {
     "letter": "b",
     "pt": "bolso",
-    "cn": "口袋；可数名词，指衣服上的口袋，常用搭配\"bolso interior\"（内袋），\"dinheiro"
+    "cn": "口袋，衣服上的口袋（bolso interior 内袋；dinheiro no bolso口袋里的钱；ter alguém no bolso 控制某人）"
   },
   "463": {
     "letter": "b",
@@ -55692,7 +55557,7 @@
   "858": {
     "letter": "b",
     "pt": "brotar",
-    "cn": "发芽，涌出；动词，常用搭配\"brotar a planta\"（植物发芽），\"brotar água\""
+    "cn": "发芽，涌出（brotar a planta 植物发芽；brotar água涌出水；brotar ideias 涌现想法）"
   },
   "859": {
     "letter": "b",
@@ -55737,7 +55602,7 @@
   "1075": {
     "letter": "b",
     "pt": "beber",
-    "cn": "喝，饮；动词，常用搭配\"beber água\"（喝水），\"beber um copo\"（喝一杯），引"
+    "cn": "喝，饮（beber água 喝水；beber um copo喝一杯；beber as palavras de alguém 全神贯注地听某人说话）"
   },
   "1113": {
     "letter": "b",
@@ -55767,7 +55632,7 @@
   "1151": {
     "letter": "b",
     "pt": "braços",
-    "cn": "手臂；可数名词复数，单数为\"braço\"，常用搭配\"braços abertos\"（张开的双臂），\""
+    "cn": "手臂，人的上肢（braço direito 右臂；为\"得力助手\"如\"braço direito\"）（复数）"
   },
   "1155": {
     "letter": "b",
@@ -55837,7 +55702,7 @@
   "1447": {
     "letter": "b",
     "pt": "borboleta",
-    "cn": "蝴蝶；可数名词，指蝴蝶，常用搭配\"borboleta colorida\"（彩色蝴蝶），\"efeito"
+    "cn": "蝴蝶，蝴蝶（borboleta colorida 彩色蝴蝶；efeito borboleta蝴蝶效应；borboletas no estômago 心里七上八下）"
   },
   "1450": {
     "letter": "b",
@@ -56309,11 +56174,6 @@
     "pt": "batedeira",
     "cn": "搅拌机；打蛋器"
   },
-  "4471": {
-    "letter": "b",
-    "pt": "bimby",
-    "cn": "美善品；多功能料理机"
-  },
   "4665": {
     "letter": "b",
     "pt": "balela",
@@ -56568,11 +56428,6 @@
     "letter": "b",
     "pt": "bras",
     "cn": "臂；复数形式，或简称"
-  },
-  "4787": {
-    "letter": "b",
-    "pt": "brat",
-    "cn": "小鬼；英文，小孩"
   },
   "4788": {
     "letter": "b",
@@ -57459,11 +57314,6 @@
     "pt": "botes",
     "cn": "名词bote的复数形式，\"小船\"；引申义：小艇"
   },
-  "7026": {
-    "letter": "b",
-    "pt": "botox",
-    "cn": "肉毒杆菌；可数名词，指肉毒杆菌素，常用搭配\"botox\"（肉毒杆菌），\"injeção de bot"
-  },
   "7027": {
     "letter": "b",
     "pt": "bouça",
@@ -57693,16 +57543,6 @@
     "letter": "b",
     "pt": "bucho",
     "cn": "胃，肚子；可数名词，指胃，常用搭配\"bucho\"（胃），\"bucho cheio\"（吃饱），\"enc"
-  },
-  "7074": {
-    "letter": "b",
-    "pt": "buena",
-    "cn": "好的；西班牙语"
-  },
-  "7075": {
-    "letter": "b",
-    "pt": "bueno",
-    "cn": "好的；西班牙语"
   },
   "7076": {
     "letter": "b",
@@ -58747,7 +58587,7 @@
   "12247": {
     "letter": "b",
     "pt": "bolsos",
-    "cn": "名词bolso的复数形式，\"口袋\"；引申义：腰包"
+    "cn": "口袋，衣服上的口袋（bolso interior 内袋；dinheiro no bolso口袋里的钱；ter alguém no bolso 控制某人）（复数）"
   },
   "12248": {
     "letter": "b",
@@ -59594,11 +59434,6 @@
     "pt": "bainhas",
     "cn": "名词bainha的复数形式，“刀鞘、褶边”。"
   },
-  "20420": {
-    "letter": "b",
-    "pt": "bairros",
-    "cn": "名词bairro的复数形式，“街区、城区”；常用搭配bairros históricos（历史街区）"
-  },
   "20421": {
     "letter": "b",
     "pt": "baitola",
@@ -60313,11 +60148,6 @@
     "letter": "b",
     "pt": "belezas",
     "cn": "名词beleza的复数形式，\"美丽、美景\"；常用搭配belezas naturais（自然美景）。"
-  },
-  "20564": {
-    "letter": "b",
-    "pt": "belgica",
-    "cn": "名词Bélgica的变体拼写，现代标准拼写为Bélgica，\"比利时\"；变体形式，国名。"
   },
   "20565": {
     "letter": "b",
@@ -63164,11 +62994,6 @@
     "pt": "boulogne",
     "cn": "布洛涅；法国地名，如布洛涅森林、布洛涅-比扬古"
   },
-  "31715": {
-    "letter": "b",
-    "pt": "bozzetto",
-    "cn": "草图；意大利语借词，指艺术草图、小稿"
-  },
   "31716": {
     "letter": "b",
     "pt": "bracinho",
@@ -64049,11 +63874,6 @@
     "pt": "barbeiros",
     "cn": "名词barbeiro的复数形式barbeiros，\"理发师\"。"
   },
-  "43365": {
-    "letter": "b",
-    "pt": "barbícula",
-    "cn": "小须；植物的细小须状结构"
-  },
   "43366": {
     "letter": "b",
     "pt": "barcarena",
@@ -64559,11 +64379,6 @@
     "pt": "bisbórria",
     "cn": "小人物；无足轻重的人"
   },
-  "43472": {
-    "letter": "b",
-    "pt": "bismarque",
-    "cn": "俾斯麦；德国政治家奥托·冯·俾斯麦"
-  },
   "43473": {
     "letter": "b",
     "pt": "bissexual",
@@ -64658,11 +64473,6 @@
     "letter": "b",
     "pt": "bolsistas",
     "cn": "名词bolsista的复数形式bolsistas，\"奖学金获得者\"。"
-  },
-  "43492": {
-    "letter": "b",
-    "pt": "bolsonaro",
-    "cn": "博索纳罗；巴西政治家，前总统雅伊尔·博索纳罗"
   },
   "43493": {
     "letter": "b",
@@ -65984,11 +65794,6 @@
     "pt": "banalíssimo",
     "cn": "极其平庸的；形容词banal的最高级形式，指非常陈腐、毫无新意的"
   },
-  "61628": {
-    "letter": "b",
-    "pt": "bandalargou",
-    "cn": "变得放荡；该词形极为罕见，疑为bandalear（放荡）的变体过去式，指变得流浪或放荡"
-  },
   "61629": {
     "letter": "b",
     "pt": "bandalheira",
@@ -66279,11 +66084,6 @@
     "pt": "bosquímanos",
     "cn": "布须曼人；名词bosquímano的复数形式，指非洲南部的桑人族群"
   },
-  "61690": {
-    "letter": "b",
-    "pt": "bracharense",
-    "cn": "布拉加的；形容词/名词，指来自葡萄牙布拉加（Braga）的人或与该地相关的"
-  },
   "61691": {
     "letter": "b",
     "pt": "brahmanismo",
@@ -66303,11 +66103,6 @@
     "letter": "b",
     "pt": "brasileiras",
     "cn": "巴西的（阴性复数）；巴西女性的（阴性复数形式），巴西人（女）的复数-"
-  },
-  "61695": {
-    "letter": "b",
-    "pt": "brasilândia",
-    "cn": "巴西兰迪亚；圣保罗市北区的一个街区/区域名称，源自人名 Brasílio-"
   },
   "61696": {
     "letter": "b",
@@ -66338,11 +66133,6 @@
     "letter": "b",
     "pt": "brindáramos",
     "cn": "我们曾敬酒；动词 brindar 的过去完成时第一人称复数，表示“我们曾举杯敬酒/祝酒”"
-  },
-  "61702": {
-    "letter": "b",
-    "pt": "briozamente",
-    "cn": "苔藓虫式地；以苔藓虫（briozoário）的方式，极罕见派生副词。"
   },
   "61703": {
     "letter": "b",
@@ -66478,11 +66268,6 @@
     "letter": "b",
     "pt": "beaticamente",
     "cn": "幸福地；以极乐、陶醉的方式"
-  },
-  "66927": {
-    "letter": "b",
-    "pt": "beaumarchais",
-    "cn": "博马舍；法国剧作家皮埃尔-奥古斯坦·卡隆·德·博马舍（1732-1799），《费加罗的婚礼》作者"
   },
   "66928": {
     "letter": "b",
@@ -66629,11 +66414,6 @@
     "pt": "bizarramente",
     "cn": "怪异地；以古怪、离奇的方式"
   },
-  "66957": {
-    "letter": "b",
-    "pt": "blogueirinho",
-    "cn": "小博客；blogueiro的指小形式，指小型或个人化的小博客"
-  },
   "66958": {
     "letter": "b",
     "pt": "bochechinhas",
@@ -66708,11 +66488,6 @@
     "letter": "b",
     "pt": "bougainville",
     "cn": "布干维尔；太平洋上的岛屿，属于巴布亚新几内亚"
-  },
-  "66973": {
-    "letter": "b",
-    "pt": "brasiliensis",
-    "cn": "巴西的；拉丁语形容词，用于生物分类学中表示“来自巴西的”"
   },
   "66974": {
     "letter": "b",
@@ -69907,7 +69682,7 @@
   "90457": {
     "letter": "b",
     "pt": "berlota",
-    "cn": "待复核；Priberam 搜索页显示“berlota"
+    "cn": "〈方〉畜力车轮轴与轮毂之间的小铁盘"
   },
   "90458": {
     "letter": "b",
@@ -70037,7 +69812,7 @@
   "90483": {
     "letter": "b",
     "pt": "bralha",
-    "cn": "待复核；Priberam 有独立词条（bralha"
+    "cn": "〈古〉〈宗〉佛寺；〈巴葡〉马匹轻缓的步态"
   },
   "90484": {
     "letter": "b",
@@ -70147,7 +69922,7 @@
   "90505": {
     "letter": "b",
     "pt": "bursa",
-    "cn": "待复核；Priberam 有词条索引（bursa"
+    "cn": "〈解剖〉滑液囊；〈礼〉圣体布囊；〈医〉滑液囊炎；钱袋"
   },
   "90506": {
     "letter": "b",
@@ -71597,7 +71372,7 @@
   "503": {
     "letter": "c",
     "pt": "chave",
-    "cn": "钥匙；可数名词，指开锁的工具或关键，常用搭配\"chave da porta\"（门钥匙），\"chave"
+    "cn": "钥匙，开锁的工具或关键（chave da porta 门钥匙；chave inglesa扳手；chave do sucesso 成功的关键）"
   },
   "504": {
     "letter": "c",
@@ -71762,7 +71537,7 @@
   "536": {
     "letter": "c",
     "pt": "cor",
-    "cn": "颜色；可数名词，指物体的色彩，常用搭配\"cor primária\"（原色），\"cor de rosa"
+    "cn": "颜色，物体的色彩（cor primária 原色；cor de rosa粉色；cor local 地方色彩）"
   },
   "537": {
     "letter": "c",
@@ -71772,7 +71547,7 @@
   "538": {
     "letter": "c",
     "pt": "corpo",
-    "cn": "身体，尸体；可数名词，指人的身体或尸体，常用搭配\"corpo humano\"（人体），\"corpo "
+    "cn": "身体，尸体，人的身体或尸体（corpo humano 人体；corpo a corpo肉搏；corpo docente 教师队伍）"
   },
   "539": {
     "letter": "c",
@@ -72182,7 +71957,7 @@
   "1076": {
     "letter": "c",
     "pt": "comer",
-    "cn": "吃；动词，常用搭配\"comer bem\"（吃得好），\"comer fora\"（外出就餐），引申义\"c"
+    "cn": "吃（comer bem 吃得好；comer fora外出就餐；comer alguém com os olhos 目不转睛地看某人）"
   },
   "1087": {
     "letter": "c",
@@ -72262,7 +72037,7 @@
   "1287": {
     "letter": "c",
     "pt": "chaves",
-    "cn": "钥匙；可数名词复数，单数为\"chave\"，常用搭配\"chaves do carro\"（车钥匙），\"p"
+    "cn": "钥匙，开锁的工具或关键（chave da porta 门钥匙；chave inglesa扳手；chave do sucesso 成功的关键）（复数）"
   },
   "1290": {
     "letter": "c",
@@ -72988,11 +72763,6 @@
     "letter": "c",
     "pt": "cavaleiros",
     "cn": "骑士；可数名词复数，单数为\"cavaleiro\"，指骑士，常用搭配\"cavaleiros medie"
-  },
-  "2632": {
-    "letter": "c",
-    "pt": "cazaquistão",
-    "cn": "哈萨克斯坦；专有名词，指哈萨克斯坦共和国，常用搭配\"viajar para o Cazaquistã"
   },
   "2633": {
     "letter": "c",
@@ -74654,11 +74424,6 @@
     "pt": "caíu",
     "cn": "古旧变体拼写，对应现代标准拼写\"caiu\"，动词cair的第三人称单数过去时，\"掉落了\"；引申义：垮"
   },
-  "4840": {
-    "letter": "c",
-    "pt": "cdma",
-    "cn": "码分多址；通信技术"
-  },
   "4841": {
     "letter": "c",
     "pt": "cear",
@@ -75413,11 +75178,6 @@
     "letter": "c",
     "pt": "capas",
     "cn": "名词capa的复数形式，\"封面、披风\"；常用搭配：capas de revista（杂志封面）；引申"
-  },
-  "7169": {
-    "letter": "c",
-    "pt": "capes",
-    "cn": "卡佩斯；专有名词，机构缩写，常用搭配\"CAPES\"（巴西高等教育人才改进协调会），\"bolsa da"
   },
   "7170": {
     "letter": "c",
@@ -76608,16 +76368,6 @@
     "letter": "c",
     "pt": "congo",
     "cn": "刚果；专有名词，指刚果，常用搭配\"Congo\"（刚果），\"República do Congo\"（刚"
-  },
-  "7409": {
-    "letter": "c",
-    "pt": "conhe",
-    "cn": "认识；缩写形式"
-  },
-  "7410": {
-    "letter": "c",
-    "pt": "conse",
-    "cn": "能够；缩写形式"
   },
   "7411": {
     "letter": "c",
@@ -80319,11 +80069,6 @@
     "pt": "correm",
     "cn": "动词correr的第三人称复数现在时，\"他们跑\"；引申义：他们流动"
   },
-  "12989": {
-    "letter": "c",
-    "pt": "correo",
-    "cn": "邮件；西班牙语"
-  },
   "12990": {
     "letter": "c",
     "pt": "corres",
@@ -82989,11 +82734,6 @@
     "pt": "caucaso",
     "cn": "高加索；专有名词，指高加索，常用搭配\"Cáucaso\"（高加索），\"montanhas do Cáu"
   },
-  "21152": {
-    "letter": "c",
-    "pt": "caudais",
-    "cn": "形容词caudal的复数变体拼写，现代标准拼写为caudais，\"水流的、河流的\"；变体形式。"
-  },
   "21153": {
     "letter": "c",
     "pt": "causada",
@@ -85609,11 +85349,6 @@
     "pt": "conúbio",
     "cn": "名词conúbio的变体拼写，现代标准拼写为conúbio，\"婚姻、结合\"；变体形式。"
   },
-  "21677": {
-    "letter": "c",
-    "pt": "cookies",
-    "cn": "饼干/缓存；英文复数"
-  },
   "21678": {
     "letter": "c",
     "pt": "cooorte",
@@ -86394,11 +86129,6 @@
     "pt": "criavam",
     "cn": "他们创造；动词criar的过去未完成时第三人称复数"
   },
-  "21834": {
-    "letter": "c",
-    "pt": "cricket",
-    "cn": "板球；英文，一种球类运动"
-  },
   "21835": {
     "letter": "c",
     "pt": "cridade",
@@ -86933,11 +86663,6 @@
     "letter": "c",
     "pt": "cutânea",
     "cn": "皮肤的；形容词cutâneo的女性形式"
-  },
-  "21942": {
-    "letter": "c",
-    "pt": "cyclone",
-    "cn": "气旋；英文，同ciclone"
   },
   "21943": {
     "letter": "c",
@@ -88174,11 +87899,6 @@
     "pt": "capinzal",
     "cn": "草地；意为草地、草丛"
   },
-  "32008": {
-    "letter": "c",
-    "pt": "capitais",
-    "cn": "首都；名词capital的复数形式，意为首都、资本"
-  },
   "32009": {
     "letter": "c",
     "pt": "capitane",
@@ -88328,11 +88048,6 @@
     "letter": "c",
     "pt": "caraíbas",
     "cn": "加勒比人；名词caraíba的复数形式，指加勒比地区原住民"
-  },
-  "32039": {
-    "letter": "c",
-    "pt": "caraúbas",
-    "cn": "卡拉乌巴斯；巴西地名，也指一种植物"
   },
   "32040": {
     "letter": "c",
@@ -93809,11 +93524,6 @@
     "pt": "croquete",
     "cn": "可乐饼；意为炸肉饼、可乐饼"
   },
-  "33135": {
-    "letter": "c",
-    "pt": "crossfit",
-    "cn": "交叉健身；一种高强度综合健身训练体系"
-  },
   "33136": {
     "letter": "c",
     "pt": "cruciais",
@@ -96356,7 +96066,7 @@
   },
   "43972": {
     "letter": "c",
-    "pt": "charlotte",
+    "pt": "charlota",
     "cn": "夏洛特；人名，女性名字，或指一种甜点"
   },
   "43973": {
@@ -99314,11 +99024,6 @@
     "pt": "conteúdos",
     "cn": "名词conteúdo的复数形式conteúdos，\"内容、目录\"。"
   },
-  "44578": {
-    "letter": "c",
-    "pt": "continere",
-    "cn": "包含；拉丁语动词，意为包含"
-  },
   "44579": {
     "letter": "c",
     "pt": "continham",
@@ -99724,11 +99429,6 @@
     "pt": "corajosos",
     "cn": "形容词corajoso的阳性复数形式corajosos，\"勇敢的\"。"
   },
-  "44660": {
-    "letter": "c",
-    "pt": "corbeille",
-    "cn": "花篮；法语借词，指花篮"
-  },
   "44661": {
     "letter": "c",
     "pt": "corcovado",
@@ -100048,11 +99748,6 @@
     "letter": "c",
     "pt": "couectivo",
     "cn": "集体的；形容词coletivo的旧拼写"
-  },
-  "44728": {
-    "letter": "c",
-    "pt": "coulanges",
-    "cn": "库朗日；法国历史学家菲斯泰尔·德·库朗日"
   },
   "44729": {
     "letter": "c",
@@ -103938,16 +103633,6 @@
     "letter": "c",
     "pt": "coqueluche",
     "cn": "百日咳；名词，指百日咳疾病，也可引申指风靡一时的事物"
-  },
-  "54367": {
-    "letter": "c",
-    "pt": "coradigiti",
-    "cn": "心指；拉丁语短语，指\"心手相连\"或\"用手指心\"的表述"
-  },
-  "54368": {
-    "letter": "c",
-    "pt": "coramettem",
-    "cn": "面对；拉丁语短语，指\"面对\"或\"在……面前\""
   },
   "54369": {
     "letter": "c",
@@ -108119,11 +107804,6 @@
     "pt": "cortesmente",
     "cn": "礼貌地；以礼貌的方式"
   },
-  "62424": {
-    "letter": "c",
-    "pt": "cortezmente",
-    "cn": "礼貌地；以礼貌的方式"
-  },
   "62425": {
     "letter": "c",
     "pt": "coruscantes",
@@ -108138,11 +107818,6 @@
     "letter": "c",
     "pt": "cosmopolita",
     "cn": "世界性的；具有全球视野的"
-  },
-  "62428": {
-    "letter": "c",
-    "pt": "cosntantino",
-    "cn": "君士坦丁的；与君士坦丁相关的，或为constantine的变体（含拼写错误）。"
   },
   "62429": {
     "letter": "c",
@@ -108183,11 +107858,6 @@
     "letter": "c",
     "pt": "cracolândia",
     "cn": "毒窟；巴西圣保罗市毒品交易集中的地区"
-  },
-  "62437": {
-    "letter": "c",
-    "pt": "cranberries",
-    "cn": "蔓越莓；一种浆果，也指乐队名"
   },
   "62438": {
     "letter": "c",
@@ -108444,11 +108114,6 @@
     "pt": "cupinzeiros",
     "cn": "白蚁巢；白蚁的巢穴"
   },
-  "62489": {
-    "letter": "c",
-    "pt": "cupulazinha",
-    "cn": "小圆顶；指小词，小圆顶"
-  },
   "62490": {
     "letter": "c",
     "pt": "curiosidade",
@@ -108503,11 +108168,6 @@
     "letter": "c",
     "pt": "caluniadores",
     "cn": "诽谤者；散布谣言、恶意中伤他人的人（阳性复数）"
-  },
-  "66985": {
-    "letter": "c",
-    "pt": "cambachirras",
-    "cn": "破旧车辆；破旧、状况不佳的汽车或车辆"
   },
   "66986": {
     "letter": "c",
@@ -108698,11 +108358,6 @@
     "letter": "c",
     "pt": "catastrófico",
     "cn": "灾难性的；造成巨大破坏或不幸的"
-  },
-  "67024": {
-    "letter": "c",
-    "pt": "catechesenas",
-    "cn": "教理问答；宗教教育中用于传授教义的问答式教材或教学"
   },
   "67025": {
     "letter": "c",
@@ -109388,11 +109043,6 @@
     "letter": "c",
     "pt": "concentrados",
     "cn": "集中的（阳性复数）；注意力集中的或聚集在一起的"
-  },
-  "67162": {
-    "letter": "c",
-    "pt": "concentraite",
-    "cn": "浓缩物；或为concentrado的变体，指经过浓缩处理的物质。"
   },
   "67163": {
     "letter": "c",
@@ -112359,11 +112009,6 @@
     "pt": "ceivar",
     "cn": "收割；割取农作物"
   },
-  "73086": {
-    "letter": "c",
-    "pt": "ceive",
-    "cn": "收割；割取庄稼"
-  },
   "73087": {
     "letter": "c",
     "pt": "celacanto",
@@ -112903,11 +112548,6 @@
     "letter": "c",
     "pt": "chapéu-de-cobra",
     "cn": "蛇头？ 蘑菇？ 葡萄牙语 chapéu-de-cobra = 一种蘑菇？ 或蛇帽？ 可能“蛇头菌”？"
-  },
-  "73224": {
-    "letter": "c",
-    "pt": "chapéu-de-napoleão",
-    "cn": "拿破仑帽；一种双角帽；也指硬币/糕点？ 写：拿破仑帽；双角帽式样；也指一种糕点"
   },
   "73225": {
     "letter": "c",
@@ -114524,11 +114164,6 @@
     "pt": "cravoária",
     "cn": "丁香种植园；种植丁香树或经营丁香的场所"
   },
-  "73632": {
-    "letter": "c",
-    "pt": "crawl",
-    "cn": "自由泳；游泳比赛中的一种泳姿"
-  },
   "73633": {
     "letter": "c",
     "pt": "creatinina",
@@ -115059,11 +114694,6 @@
     "pt": "conselho de segurança",
     "cn": "安全理事会；联合国负责维护国际和平与安全的机构，也泛指安全委员会"
   },
-  "73810": {
-    "letter": "c",
-    "pt": "csi",
-    "cn": "犯罪现场调查；英文 Crime Scene Investigation 的缩写，指犯罪现场勘查"
-  },
   "73811": {
     "letter": "c",
     "pt": "cubar",
@@ -115168,11 +114798,6 @@
     "letter": "c",
     "pt": "cuinhar",
     "cn": "刺耳叫；发出尖锐声音，常指动物或人"
-  },
-  "73836": {
-    "letter": "c",
-    "pt": "cule",
-    "cn": "库莱；罕见词，或指一种当地植物、游戏或人名，具体依语境而定。"
   },
   "73837": {
     "letter": "c",
@@ -115598,11 +115223,6 @@
     "letter": "c",
     "pt": "cuíca",
     "cn": "巴西鼠鼓；巴西一种用摩擦棒发声的膜鸣乐器"
-  },
-  "73997": {
-    "letter": "c",
-    "pt": "cyberbullying",
-    "cn": "网络欺凌；通过互联网和电子通信实施的欺凌行为"
   },
   "73998": {
     "letter": "c",
@@ -119904,11 +119524,6 @@
     "pt": "cogitações",
     "cn": "思考；cogitação的复数形式，指深思熟虑"
   },
-  "88405": {
-    "letter": "c",
-    "pt": "cipóchumbo",
-    "cn": "西波春博；罕见专有名词，或为植物名或地名，具体含义不详。"
-  },
   "88406": {
     "letter": "c",
     "pt": "coleguismo",
@@ -119993,11 +119608,6 @@
     "letter": "c",
     "pt": "celeridade",
     "cn": "迅速；快速行动的性质"
-  },
-  "88433": {
-    "letter": "c",
-    "pt": "chupinagua",
-    "cn": "吸水管；一种吸水的装置或植物"
   },
   "88434": {
     "letter": "c",
@@ -120224,11 +119834,6 @@
     "pt": "climáticas",
     "cn": "气候的；形容词climático的阴性复数形式，表气候的（阴性）。"
   },
-  "88488": {
-    "letter": "c",
-    "pt": "cheesecake",
-    "cn": "芝士蛋糕；一种以奶油奶酪为主要原料的甜点"
-  },
   "88489": {
     "letter": "c",
     "pt": "ciperáceas",
@@ -120383,11 +119988,6 @@
     "letter": "c",
     "pt": "colocações",
     "cn": "放置；colocação的复数形式，指安排或职位"
-  },
-  "88532": {
-    "letter": "c",
-    "pt": "chartreuse",
-    "cn": "查特酒；一种法国利口酒，或黄绿色"
   },
   "88533": {
     "letter": "c",
@@ -120638,11 +120238,6 @@
     "letter": "c",
     "pt": "chegávamos",
     "cn": "我们到达；动词chegar的过去未完成时第一人称复数"
-  },
-  "88592": {
-    "letter": "c",
-    "pt": "cochichólo",
-    "cn": "低语；或为cochichar的变体形式，具体含义不详。"
   },
   "88593": {
     "letter": "c",
@@ -121049,25 +120644,10 @@
     "pt": "caapiranga",
     "cn": "卡皮兰加；巴西地名，常见于亚马逊地区，或指当地土著族群。"
   },
-  "89068": {
-    "letter": "c",
-    "pt": "caatiba",
-    "cn": "卡蒂巴；巴西地名或植物名，或指一种当地树木。"
-  },
-  "89069": {
-    "letter": "c",
-    "pt": "caapões",
-    "cn": "卡庞斯；caapão的复数形式，指南美产的一种大型鲶鱼，也可指地名"
-  },
   "89072": {
     "letter": "c",
     "pt": "cirrhéa",
     "cn": "卷须的；植物学/医学术语，指具有卷须或触须的，源自希腊语kirros（卷曲的）"
-  },
-  "89101": {
-    "letter": "c",
-    "pt": "corporeificar",
-    "cn": "使具体化，体现；将抽象或分散的事物凝聚成有形的实体，也可作代词式动词表示“具体呈现”。"
   },
   "89102": {
     "letter": "c",
@@ -121717,7 +121297,7 @@
   "90536": {
     "letter": "c",
     "pt": "caturro",
-    "cn": "待复核；Priberam 搜索页显示“caturro"
+    "cn": "〈动〉环颈潜鸭"
   },
   "90537": {
     "letter": "c",
@@ -123872,7 +123452,7 @@
   "559": {
     "letter": "d",
     "pt": "degrau",
-    "cn": "台阶，阶梯；可数名词，指楼梯的一级或等级，常用搭配\"subir os degraus\"（上台阶），引"
+    "cn": "台阶，阶梯，楼梯的一级或等级（subir os degraus 上台阶；degrau social 社会阶层）"
   },
   "560": {
     "letter": "d",
@@ -123897,7 +123477,7 @@
   "564": {
     "letter": "d",
     "pt": "demora",
-    "cn": "延迟，耽搁；可数名词，指时间的拖延，常用搭配\"sem demora\"（立刻），\"com demora"
+    "cn": "延迟，耽搁，时间的拖延（sem demora 立刻）"
   },
   "565": {
     "letter": "d",
@@ -123967,7 +123547,7 @@
   "578": {
     "letter": "d",
     "pt": "dever",
-    "cn": "应该，义务；动词，常用搭配\"dever\"（应该），\"dever fazer\"（应该做）；名词指\"义务"
+    "cn": "应该，义务（dever fazer 应该做；名词指\"义务、责任\"）"
   },
   "579": {
     "letter": "d",
@@ -124052,7 +123632,7 @@
   "595": {
     "letter": "d",
     "pt": "dor",
-    "cn": "疼痛；可数名词，指身体或精神上的痛感，常用搭配\"dor de cabeça\"（头痛），\"dor no"
+    "cn": "疼痛，身体或精神上的痛感（dor de cabeça 头痛；dor no peito胸痛；dor de cotovelo 嫉妒）"
   },
   "596": {
     "letter": "d",
@@ -125679,11 +125259,6 @@
     "pt": "damas",
     "cn": "名词dama的复数形式，\"女士、跳棋\"；常用搭配：jogo de damas（跳棋）；引申义：贵妇"
   },
-  "7568": {
-    "letter": "d",
-    "pt": "dames",
-    "cn": "女士；英文复数"
-  },
   "7569": {
     "letter": "d",
     "pt": "damno",
@@ -125844,11 +125419,6 @@
     "pt": "decai",
     "cn": "动词decaer的第三人称单数现在时，\"下降、衰落\"；引申义：衰退"
   },
-  "7601": {
-    "letter": "d",
-    "pt": "decre",
-    "cn": "法令；缩写形式"
-  },
   "7602": {
     "letter": "d",
     "pt": "dedal",
@@ -125988,11 +125558,6 @@
     "letter": "d",
     "pt": "depor",
     "cn": "罢免，作证；动词，常用搭配\"depor\"（罢免），\"depor um governo\"（推翻政府），"
-  },
-  "7630": {
-    "letter": "d",
-    "pt": "depre",
-    "cn": "学习；缩写形式"
   },
   "7631": {
     "letter": "d",
@@ -127849,11 +127414,6 @@
     "pt": "diedro",
     "cn": "二面角；可数名词，指二面角，常用搭配\"diedro\"（二面角），\"ângulo diedro\"（二面"
   },
-  "13403": {
-    "letter": "d",
-    "pt": "dieese",
-    "cn": "迪埃塞；专有名词，机构缩写，常用搭配\"DIEESE\"（巴西跨工会统计和社会经济研究部），\"Diees"
-  },
   "13404": {
     "letter": "d",
     "pt": "dietas",
@@ -129222,7 +128782,7 @@
   "22118": {
     "letter": "d",
     "pt": "degraus",
-    "cn": "名词degrau的复数形式，\"台阶、阶梯\"。"
+    "cn": "台阶，阶梯，楼梯的一级或等级（subir os degraus 上台阶；degrau social 社会阶层）（复数）"
   },
   "22119": {
     "letter": "d",
@@ -129497,7 +129057,7 @@
   "22173": {
     "letter": "d",
     "pt": "demoras",
-    "cn": "名词demora的复数形式，\"延迟、耽搁\"。"
+    "cn": "延迟，耽搁，时间的拖延（sem demora 立刻）"
   },
   "22174": {
     "letter": "d",
@@ -131764,11 +131324,6 @@
     "pt": "daríamos",
     "cn": "我们会给；动词dar的过去将来时第一人称复数"
   },
-  "33279": {
-    "letter": "d",
-    "pt": "deadline",
-    "cn": "截止日期；英语借词，意为最后期限、截止日期"
-  },
   "33280": {
     "letter": "d",
     "pt": "debandam",
@@ -132103,11 +131658,6 @@
     "letter": "d",
     "pt": "decretou",
     "cn": "颁布了；动词decretar的过去完成时第三人称单数"
-  },
-  "33347": {
-    "letter": "d",
-    "pt": "decubito",
-    "cn": "卧位；医学名词，指卧位、躺卧姿势"
   },
   "33348": {
     "letter": "d",
@@ -135093,11 +134643,6 @@
     "letter": "d",
     "pt": "disquete",
     "cn": "软盘；指计算机软盘"
-  },
-  "33946": {
-    "letter": "d",
-    "pt": "disraeli",
-    "cn": "迪斯雷利；本杰明·迪斯雷利，英国政治家、作家，曾任首相"
   },
   "33947": {
     "letter": "d",
@@ -140849,11 +140394,6 @@
     "pt": "dedilhadas",
     "cn": "拨奏的；动词dedilhar的过去分词阴性复数，指用手指拨弹琴弦"
   },
-  "54561": {
-    "letter": "d",
-    "pt": "defcorrído",
-    "cn": "形容词defeituoso/corrompido的变体拼写defcorrído，\"腐败的、变质的\"；"
-  },
   "54562": {
     "letter": "d",
     "pt": "defeitinho",
@@ -142948,11 +142488,6 @@
     "letter": "d",
     "pt": "deslocação",
     "cn": "移动；名词，指移动、位移的行为"
-  },
-  "54981": {
-    "letter": "d",
-    "pt": "deslombado",
-    "cn": "腰痛的；形容词，指腰部受损的、腰痛的"
   },
   "54982": {
     "letter": "d",
@@ -145959,11 +145494,6 @@
     "pt": "desarticula",
     "cn": "使脱节；动词desarticular的现在时第三人称单数，表示使关节脱位或使事物失去连贯性"
   },
-  "62666": {
-    "letter": "d",
-    "pt": "desassocego",
-    "cn": "不安；名词，指内心不安、焦虑或动荡的状态"
-  },
   "62667": {
     "letter": "d",
     "pt": "desastradas",
@@ -147459,11 +146989,6 @@
     "pt": "detidamente",
     "cn": "仔细地，详细地；副词，指以细致、深入的方式做某事"
   },
-  "62967": {
-    "letter": "d",
-    "pt": "deumimmenso",
-    "cn": "一个巨大的；可能是de um imenso的连写形式，意为\"一个巨大的\"，通常出现在文学文本中"
-  },
   "62968": {
     "letter": "d",
     "pt": "devagarinho",
@@ -147663,11 +147188,6 @@
     "letter": "d",
     "pt": "diligências",
     "cn": "勤勉，努力；名词diligência的复数形式，指勤奋刻苦的行为或法律上的调查程序"
-  },
-  "63008": {
-    "letter": "d",
-    "pt": "dilíerentes",
-    "cn": "不同的；形容词diferente的错误拼写形式，表不同的、有差异的。"
   },
   "63009": {
     "letter": "d",
@@ -148134,11 +147654,6 @@
     "pt": "divorciaram",
     "cn": "他们离婚了；动词divorciar的过去完成时第三人称复数，表示他们离婚了或使某物分离了"
   },
-  "63102": {
-    "letter": "d",
-    "pt": "diíterentes",
-    "cn": "不同的；形容词diferente的错误拼写形式，表不同的、有差异的。"
-  },
   "63103": {
     "letter": "d",
     "pt": "docachoeiro",
@@ -148198,11 +147713,6 @@
     "letter": "d",
     "pt": "dormitórios",
     "cn": "宿舍，寝室；名词dormitório的复数形式，指供多人睡觉的房间或宿舍楼"
-  },
-  "63115": {
-    "letter": "d",
-    "pt": "dostoiévski",
-    "cn": "陀思妥耶夫斯基；俄国著名小说家费奥多尔·陀思妥耶夫斯基（1821-1881），代表作有《罪与罚》《卡"
   },
   "63116": {
     "letter": "d",
@@ -151169,11 +150679,6 @@
     "pt": "daguerreotipar",
     "cn": "用达盖尔银版法拍摄；以早期银版照相术制作影像"
   },
-  "74113": {
-    "letter": "d",
-    "pt": "dalubrificar",
-    "cn": "润滑；给机械部件涂润滑油以减少摩擦（罕用）"
-  },
   "74114": {
     "letter": "d",
     "pt": "dama de honor",
@@ -151448,11 +150953,6 @@
     "letter": "d",
     "pt": "direito à reparação de danos",
     "cn": "损害赔偿权；受害人要求赔偿损失的权利"
-  },
-  "74192": {
-    "letter": "d",
-    "pt": "danscritismo",
-    "cn": "梵语学；对古印度梵语语言、文献和文化的研究（罕用）"
   },
   "74193": {
     "letter": "d",
@@ -156439,11 +155939,6 @@
     "pt": "detonar",
     "cn": "引爆，爆炸；常用搭配：detonar a bomba（引爆炸弹）；引申义：引发、触发"
   },
-  "89591": {
-    "letter": "d",
-    "pt": "disfrutar",
-    "cn": "享受，欣赏；常用搭配：disfrutar a paisagem（欣赏风景）；引申义：愉快地享受"
-  },
   "89592": {
     "letter": "d",
     "pt": "dispender",
@@ -158912,7 +158407,7 @@
   "927": {
     "letter": "e",
     "pt": "encher",
-    "cn": "装满，填满；动词，常用搭配\"encher o copo\"（倒满杯子），\"encher-se de\"（"
+    "cn": "装满，填满（encher o copo 倒满杯子；encher-se de充满；encher o saco 烦人）"
   },
   "937": {
     "letter": "e",
@@ -160009,11 +159504,6 @@
     "pt": "espremer",
     "cn": "挤压/榨；压出汁液"
   },
-  "4568": {
-    "letter": "e",
-    "pt": "enclise",
-    "cn": "后置；代词置于动词后"
-  },
   "4589": {
     "letter": "e",
     "pt": "etimologia",
@@ -160469,16 +159959,6 @@
     "pt": "evoi",
     "cn": "埃沃伊；专有名词，人名，常用搭配\"Evoi, o nome\"（埃沃伊这个名字）。"
   },
-  "5102": {
-    "letter": "e",
-    "pt": "exce",
-    "cn": "例外；缩写形式"
-  },
-  "5103": {
-    "letter": "e",
-    "pt": "exem",
-    "cn": "例子；缩写形式"
-  },
   "5104": {
     "letter": "e",
     "pt": "exmo",
@@ -160488,11 +159968,6 @@
     "letter": "e",
     "pt": "expo",
     "cn": "博览会；展览会"
-  },
-  "5106": {
-    "letter": "e",
-    "pt": "exte",
-    "cn": "外部；缩写形式"
   },
   "5107": {
     "letter": "e",
@@ -162202,7 +161677,7 @@
   "13736": {
     "letter": "e",
     "pt": "erecto",
-    "cn": "直立的；变体形式；常用搭配：postura erecta（直立姿势）；引申义：竖起的"
+    "cn": "直立的；常用搭配：postura erecta（直立姿势）；引申义：竖起的"
   },
   "13737": {
     "letter": "e",
@@ -167999,11 +167474,6 @@
     "pt": "effectua",
     "cn": "动词efetuar的第三人称单数现在时古旧拼法effectua，现代标准拼写为efetua，\"执行、"
   },
-  "34124": {
-    "letter": "e",
-    "pt": "effluvio",
-    "cn": "名词eflúvio的古旧拼法effluvio，现代标准拼写为eflúvio，\"散发、气息\"；常用搭配"
-  },
   "34125": {
     "letter": "e",
     "pt": "efforcei",
@@ -168398,11 +167868,6 @@
     "letter": "e",
     "pt": "emblemas",
     "cn": "徽章；名词emblema的复数形式，意为徽章、象征"
-  },
-  "34204": {
-    "letter": "e",
-    "pt": "emboabas",
-    "cn": "恩博阿巴斯；巴西地名，也指一种植物"
   },
   "34205": {
     "letter": "e",
@@ -180044,11 +179509,6 @@
     "pt": "extranhou",
     "cn": "感到奇怪了；动词estranhar的旧拼写，完全过去时第三人称单数"
   },
-  "47030": {
-    "letter": "e",
-    "pt": "extraordi",
-    "cn": "非凡的；形容词extraordinário的缩写"
-  },
   "47031": {
     "letter": "e",
     "pt": "extrativa",
@@ -185394,11 +184854,6 @@
     "pt": "exhalações",
     "cn": "呼气；名词exalação的复数形式，指散发出的气体或气息"
   },
-  "56468": {
-    "letter": "e",
-    "pt": "exiftentes",
-    "cn": "存在的；应为existentes的异体拼写，指存在的"
-  },
   "56469": {
     "letter": "e",
     "pt": "exigencias",
@@ -185904,11 +185359,6 @@
     "pt": "eftiveíteis",
     "cn": "易变的；或为efêmero/mutável的错误拼写形式，表变化无常的。"
   },
-  "63140": {
-    "letter": "e",
-    "pt": "eftratagcma",
-    "cn": "策略；或为estratagema的错误拼写形式，指计谋、策略。"
-  },
   "63141": {
     "letter": "e",
     "pt": "egualemente",
@@ -186339,11 +185789,6 @@
     "pt": "emurchecida",
     "cn": "枯萎的；形容词，指凋谢的、枯萎的（阴性）"
   },
-  "63227": {
-    "letter": "e",
-    "pt": "enbotamento",
-    "cn": "迟钝；名词，指麻木、迟钝的状态（同embotamento）"
-  },
   "63228": {
     "letter": "e",
     "pt": "encabulasse",
@@ -186553,11 +185998,6 @@
     "letter": "e",
     "pt": "enclausurou",
     "cn": "幽闭；动词enclausurar的过去完成时第三人称单数，指关起来、幽闭"
-  },
-  "63270": {
-    "letter": "e",
-    "pt": "encombentes",
-    "cn": "燃烧的；形容词，指燃烧的、炽热的（复数，古用法）"
   },
   "63271": {
     "letter": "e",
@@ -187704,11 +187144,6 @@
     "pt": "escandaloso",
     "cn": "丑闻的，令人震惊的；形容词，指引起丑闻或震惊的男性事物"
   },
-  "63500": {
-    "letter": "e",
-    "pt": "escandecida",
-    "cn": "炽热的，激动的；形容词，指因高温或强烈情感而炽热的女性事物"
-  },
   "63501": {
     "letter": "e",
     "pt": "escangalhar",
@@ -188133,11 +187568,6 @@
     "letter": "e",
     "pt": "espaçonaves",
     "cn": "宇宙飞船；名词复数，指用于太空航行的飞行器"
-  },
-  "63586": {
-    "letter": "e",
-    "pt": "especiaesde",
-    "cn": "特殊的；特别的"
   },
   "63587": {
     "letter": "e",
@@ -188919,11 +188349,6 @@
     "pt": "esverdearia",
     "cn": "将会变绿；动词esverdear的过去将来时第一人称单数或第三人称单数，表示“我/他/她将会变绿”"
   },
-  "63743": {
-    "letter": "e",
-    "pt": "esárticulae",
-    "cn": "关节的；分节的"
-  },
   "63744": {
     "letter": "e",
     "pt": "eterizações",
@@ -189338,11 +188763,6 @@
     "letter": "e",
     "pt": "extremadura",
     "cn": "埃斯特雷马杜拉；西班牙西部的一个自治区，也是巴西等地地名"
-  },
-  "63827": {
-    "letter": "e",
-    "pt": "extremecido",
-    "cn": "颤抖的；因寒冷或情感而颤抖的"
   },
   "63828": {
     "letter": "e",
@@ -191044,11 +190464,6 @@
     "pt": "estatísticos",
     "cn": "统计的；形容词estatístico的阳性复数形式，指与统计有关的"
   },
-  "68167": {
-    "letter": "e",
-    "pt": "estereografa",
-    "cn": "立体摄影；名词，指制作立体图像的技术或女性立体摄影师"
-  },
   "68168": {
     "letter": "e",
     "pt": "estereótipos",
@@ -191398,11 +190813,6 @@
     "letter": "e",
     "pt": "expectoração",
     "cn": "咳痰；名词，指咳出呼吸道分泌物的行为"
-  },
-  "68238": {
-    "letter": "e",
-    "pt": "experidigiti",
-    "cn": "食指；拉丁语解剖学术语，指手的食指"
   },
   "68239": {
     "letter": "e",
@@ -192263,16 +191673,6 @@
     "letter": "e",
     "pt": "excelentíssimo",
     "cn": "最尊贵的；用于敬称，意为“阁下/尊敬的”，比 excelente 更正式"
-  },
-  "74893": {
-    "letter": "e",
-    "pt": "eForm",
-    "cn": "电子表格；电子表单系统，用于在线填写和提交数据"
-  },
-  "74894": {
-    "letter": "e",
-    "pt": "eRegisto",
-    "cn": "电子登记；电子注册系统，澳门教育/行政中在线登记平台"
   },
   "74898": {
     "letter": "e",
@@ -198307,7 +197707,7 @@
   "90834": {
     "letter": "e",
     "pt": "escatel",
-    "cn": "待复核；Priberam 有词条索引（escatel"
+    "cn": "销钉端部的纵向开槽"
   },
   "90835": {
     "letter": "e",
@@ -198722,7 +198122,7 @@
   "90917": {
     "letter": "e",
     "pt": "exotizar",
-    "cn": "待复核；Priberam 有动词索引（exotizar"
+    "cn": "使具有异域色彩；将某人或某物视为异域"
   },
   "90918": {
     "letter": "e",
@@ -199937,7 +199337,7 @@
   "412": {
     "letter": "f",
     "pt": "fora",
-    "cn": "外面，外部；可数名词，指外部位置，常用搭配\"fora de\"（在……外面），\"para fora\"（"
+    "cn": "外面，外部，外部位置（fora de 在……外面；para fora向外；por fora在外面；estar fora 出局）"
   },
   "662": {
     "letter": "f",
@@ -199977,7 +199377,7 @@
   "669": {
     "letter": "f",
     "pt": "fatia",
-    "cn": "片，薄片；可数名词，指切下的一片，常用搭配\"fatia de bolo\"（一块蛋糕），\"fatia "
+    "cn": "片，薄片，切下的一片（fatia de bolo 一块蛋糕；fatia de pão一片面包；fatia do mercado 市场份额）"
   },
   "670": {
     "letter": "f",
@@ -200524,11 +199924,6 @@
     "pt": "fomos",
     "cn": "动词ser/ir的第一人称复数过去时，\"我们是、我们去了\"；常用搭配：fomos amigos（我们"
   },
-  "2989": {
-    "letter": "f",
-    "pt": "football",
-    "cn": "足球；不可数名词，英语借词，指足球运动，常用搭配\"football\"（足球），\"football c"
-  },
   "2990": {
     "letter": "f",
     "pt": "forçar",
@@ -200588,11 +199983,6 @@
     "letter": "f",
     "pt": "frank",
     "cn": "弗兰克；专有名词，男性名字，常用搭配\"Frank\"（弗兰克），\"Frank Sinatra\"（弗兰克"
-  },
-  "3002": {
-    "letter": "f",
-    "pt": "fred",
-    "cn": "弗雷德；专有名词，男性名字，常用搭配\"Fred\"（弗雷德），\"Fred Astaire\"（弗雷德·阿"
   },
   "3003": {
     "letter": "f",
@@ -200758,11 +200148,6 @@
     "letter": "f",
     "pt": "frito",
     "cn": "炸的；油炸，男性形式"
-  },
-  "4413": {
-    "letter": "f",
-    "pt": "frita",
-    "cn": "炸的；油炸，女性形式"
   },
   "4430": {
     "letter": "f",
@@ -201674,11 +201059,6 @@
     "pt": "fcomo",
     "cn": "古旧变体拼写，对应现代标准拼写\"como\"（像、如何）；引申义：如同"
   },
-  "8029": {
-    "letter": "f",
-    "pt": "febem",
-    "cn": "费贝姆；专有名词，机构缩写，常用搭配\"FEBEM\"（巴西未成年人福利基金会），\"FEBEM, o n"
-  },
   "8030": {
     "letter": "f",
     "pt": "febra",
@@ -202073,11 +201453,6 @@
     "letter": "f",
     "pt": "fisga",
     "cn": "鱼叉；捕鱼工具"
-  },
-  "8109": {
-    "letter": "f",
-    "pt": "fisio",
-    "cn": "生理；缩写形式"
   },
   "8110": {
     "letter": "f",
@@ -203282,7 +202657,7 @@
   "14035": {
     "letter": "f",
     "pt": "fatias",
-    "cn": "名词fatia的复数形式，\"片、薄片\"；引申义：份额"
+    "cn": "片，薄片，切下的一片（fatia de bolo 一块蛋糕；fatia de pão一片面包；fatia do mercado 市场份额）（复数）"
   },
   "14036": {
     "letter": "f",
@@ -203377,7 +202752,7 @@
   "14054": {
     "letter": "f",
     "pt": "febres",
-    "cn": "名词febre的复数形式，\"发烧\"；引申义：狂热"
+    "cn": "发烧，狂热，体温升高或狂热（febre alta 高烧；ter febre发烧；febre de ouro 淘金热）（复数）"
   },
   "14055": {
     "letter": "f",
@@ -205574,11 +204949,6 @@
     "pt": "fascina",
     "cn": "动词fascinar的第三人称单数现在时，\"使着迷、迷住\"。"
   },
-  "23610": {
-    "letter": "f",
-    "pt": "fashion",
-    "cn": "时尚；英文，流行趋势"
-  },
   "23611": {
     "letter": "f",
     "pt": "fastosa",
@@ -206739,11 +206109,6 @@
     "pt": "fogaréu",
     "cn": "篝火；名词，大型篝火"
   },
-  "23843": {
-    "letter": "f",
-    "pt": "fogassa",
-    "cn": "福加萨；专有名词，人名或食物名，常用搭配\"fogassa\"（福加萨面包），\"Fogassa, o n"
-  },
   "23844": {
     "letter": "f",
     "pt": "fogosos",
@@ -206989,11 +206354,6 @@
     "pt": "fostino",
     "cn": "福斯蒂诺；专有名词，人名，常用搭配\"Fostino\"（福斯蒂诺），\"Fostino, o nome\""
   },
-  "23893": {
-    "letter": "f",
-    "pt": "foxtrot",
-    "cn": "狐步舞；英文，一种舞蹈"
-  },
   "23894": {
     "letter": "f",
     "pt": "fragata",
@@ -207183,11 +206543,6 @@
     "letter": "f",
     "pt": "frisava",
     "cn": "强调；动词frisar的过去未完成时第一人称单数"
-  },
-  "23932": {
-    "letter": "f",
-    "pt": "frisbee",
-    "cn": "飞盘；英文，一种投掷玩具"
   },
   "23933": {
     "letter": "f",
@@ -209068,11 +208423,6 @@
     "letter": "f",
     "pt": "flexuras",
     "cn": "弯曲；名词flexura的复数形式，意为弯曲、曲折"
-  },
-  "35598": {
-    "letter": "f",
-    "pt": "floaties",
-    "cn": "浮袖；英语借词，指儿童游泳用的浮袖、臂圈"
   },
   "35599": {
     "letter": "f",
@@ -212289,11 +211639,6 @@
     "pt": "fechávamos",
     "cn": "我们曾关闭；动词fechar的过去未完成时第一人称复数"
   },
-  "56618": {
-    "letter": "f",
-    "pt": "fecretario",
-    "cn": "秘书；名词secretário的异体拼写，指秘书"
-  },
   "56619": {
     "letter": "f",
     "pt": "fecundante",
@@ -212353,11 +211698,6 @@
     "letter": "f",
     "pt": "felizmente",
     "cn": "幸运地；副词，指幸好、幸运的是"
-  },
-  "56631": {
-    "letter": "f",
-    "pt": "femelhanie",
-    "cn": "名词femelhanie，\"女性气质\"；可能为拼写变体，指女性特质。"
   },
   "56632": {
     "letter": "f",
@@ -213474,11 +212814,6 @@
     "pt": "falsificava",
     "cn": "伪造；动词falsificar的过去未完成时第一人称或第三人称单数，表示过去经常伪造"
   },
-  "63846": {
-    "letter": "f",
-    "pt": "faltandoihe",
-    "cn": "缺少；faltando-lhe的拼写错误，意为缺少他/她的某物"
-  },
   "63847": {
     "letter": "f",
     "pt": "famigerados",
@@ -213493,11 +212828,6 @@
     "letter": "f",
     "pt": "famosissimo",
     "cn": "极著名的；famosíssimo的变体拼写（无重音），表非常出名的。"
-  },
-  "63850": {
-    "letter": "f",
-    "pt": "fanhosidade",
-    "cn": "鼻音；说话带鼻音的特征或状态"
   },
   "63851": {
     "letter": "f",
@@ -213628,11 +212958,6 @@
     "letter": "f",
     "pt": "federativos",
     "cn": "联邦的；阳性格复数形式，与联邦或联邦制相关的"
-  },
-  "63877": {
-    "letter": "f",
-    "pt": "feguramente",
-    "cn": "安全地；seguramente的拼写错误，指确定地或安全地"
   },
   "63878": {
     "letter": "f",
@@ -219892,7 +219217,7 @@
   "90966": {
     "letter": "f",
     "pt": "fogar",
-    "cn": "待复核；Priberam 有词条索引（fogar"
+    "cn": "〈古〉住所；便携小炉"
   },
   "90967": {
     "letter": "f",
@@ -219917,7 +219242,7 @@
   "90971": {
     "letter": "f",
     "pt": "frasca",
-    "cn": "待复核；Priberam 有词条索引（frasca"
+    "cn": "〈古〉餐具；〈古〉厨具；〈罕〉储备食物；〈葡·阿连特茹〉制甜点活计"
   },
   "90972": {
     "letter": "f",
@@ -223754,11 +223079,6 @@
     "pt": "glaciei",
     "cn": "冰川；变体形式，同glaciar"
   },
-  "24186": {
-    "letter": "g",
-    "pt": "glamour",
-    "cn": "魅力；英文，迷人的吸引力"
-  },
   "24187": {
     "letter": "g",
     "pt": "glaucia",
@@ -225709,11 +225029,6 @@
     "pt": "gregorio",
     "cn": "名词Gregório的古旧拼法gregorio，现代标准拼写为Gregório，\"格雷戈里奥（男性名"
   },
-  "36037": {
-    "letter": "g",
-    "pt": "gregório",
-    "cn": "格雷戈里奥；葡萄牙语男性名字，源自拉丁语Gregorius；常用搭配：nome próprio Gr"
-  },
   "36038": {
     "letter": "g",
     "pt": "gremista",
@@ -226454,11 +225769,6 @@
     "pt": "girândola",
     "cn": "旋转烟花；转轮，旋转木马"
   },
-  "47525": {
-    "letter": "g",
-    "pt": "gladstone",
-    "cn": "格拉德斯通；英国政治家威廉·格拉德斯通"
-  },
   "47526": {
     "letter": "g",
     "pt": "gleiciane",
@@ -226843,11 +226153,6 @@
     "letter": "g",
     "pt": "gualtério",
     "cn": "瓜尔特里奥；人名，男性名字"
-  },
-  "47607": {
-    "letter": "g",
-    "pt": "guanabara",
-    "cn": "瓜纳巴拉；巴西里约热内卢州旧名，瓜纳巴拉湾"
   },
   "47608": {
     "letter": "g",
@@ -227964,11 +227269,6 @@
     "pt": "gommentarei",
     "cn": "我将评论；动词gommentar（非标准拼写，应为comentar）的第一人称单数将来时，表示我将进"
   },
-  "64062": {
-    "letter": "g",
-    "pt": "gonzaguinha",
-    "cn": "贡萨吉尼亚；巴西音乐人Gonzaguinha的名字，是巴西著名作曲家Luiz Gonzaga之子"
-  },
   "64063": {
     "letter": "g",
     "pt": "gostaríamos",
@@ -228043,11 +227343,6 @@
     "letter": "g",
     "pt": "gravíssimos",
     "cn": "极严重的；形容词grave的绝对最高级阳性复数形式，表示极其严重"
-  },
-  "64078": {
-    "letter": "g",
-    "pt": "guaraciabas",
-    "cn": "瓜拉西亚巴斯；名词，或指巴西的一种植物或地名，具体所指不明确。"
   },
   "64079": {
     "letter": "g",
@@ -228273,11 +227568,6 @@
     "letter": "g",
     "pt": "guerrilheiro",
     "cn": "游击队员；名词，指参加游击战的战士"
-  },
-  "68415": {
-    "letter": "g",
-    "pt": "guturalidade",
-    "cn": "喉音；名词，指发出喉音的特征或状态"
   },
   "69960": {
     "letter": "g",
@@ -229063,11 +228353,6 @@
     "letter": "g",
     "pt": "galinha-da-guiné",
     "cn": "珍珠鸡；同 galinha-d'angola，指珍珠鸡"
-  },
-  "76843": {
-    "letter": "g",
-    "pt": "galinha-da-numidia",
-    "cn": "珍珠鸡；旧称珍珠鸡，源自努米底亚"
   },
   "76844": {
     "letter": "g",
@@ -232459,11 +231744,6 @@
     "pt": "gravador vídeo",
     "cn": "录像机；录制视频的装置"
   },
-  "88366": {
-    "letter": "g",
-    "pt": "geek",
-    "cn": "极客；对科技或特定领域有狂热兴趣的人"
-  },
   "88413": {
     "letter": "g",
     "pt": "ginetes",
@@ -232692,7 +231972,7 @@
   "91005": {
     "letter": "g",
     "pt": "gebre",
-    "cn": "待复核；Priberam 有词条索引（gebre"
+    "cn": "〈桶匠〉桶板端部嵌槽；赤身裸体"
   },
   "91006": {
     "letter": "g",
@@ -232967,7 +232247,7 @@
   "91060": {
     "letter": "g",
     "pt": "granjola",
-    "cn": "待复核；Priberam 有词条索引（granjola"
+    "cn": "〈葡〉格兰雅镇人；〈贬〉〈史〉某政党成员；〈口〉〈贬〉粗壮高大的人"
   },
   "91061": {
     "letter": "g",
@@ -232977,7 +232257,7 @@
   "91062": {
     "letter": "g",
     "pt": "grasnante",
-    "cn": "待复核；Priberam 有词条索引（grasnante"
+    "cn": "发出沙哑叫声的"
   },
   "91063": {
     "letter": "g",
@@ -233007,7 +232287,7 @@
   "91068": {
     "letter": "g",
     "pt": "grosa",
-    "cn": "待复核；Priberam 有词条索引（grosa"
+    "cn": "粗锉刀；十二打"
   },
   "91069": {
     "letter": "g",
@@ -233254,11 +232534,6 @@
     "pt": "holandês",
     "cn": "荷兰的；荷兰人；常用搭配：pintor holandês（荷兰画家）；引申义：荷兰语的"
   },
-  "3073": {
-    "letter": "h",
-    "pt": "hollywood",
-    "cn": "好莱坞；电影城；常用搭配：estrela de Hollywood（好莱坞明星）；引申义：电影工业"
-  },
   "3074": {
     "letter": "h",
     "pt": "homens",
@@ -233313,11 +232588,6 @@
     "letter": "h",
     "pt": "hábitos",
     "cn": "习惯；可"
-  },
-  "4316": {
-    "letter": "h",
-    "pt": "horchata",
-    "cn": "欧洽塔；西班牙饮料"
   },
   "4406": {
     "letter": "h",
@@ -234398,11 +233668,6 @@
     "letter": "h",
     "pt": "harpias",
     "cn": "名词harpia的复数形式，\"鹰身女妖\"。"
-  },
-  "24363": {
-    "letter": "h",
-    "pt": "hashtag",
-    "cn": "话题标签；英文，社交媒体标签"
   },
   "24364": {
     "letter": "h",
@@ -236134,11 +235399,6 @@
     "pt": "homicídio",
     "cn": "杀人；凶杀，他杀"
   },
-  "47742": {
-    "letter": "h",
-    "pt": "homofagia",
-    "cn": "同类相食；可数名词，指同类相食，常用搭配\"homofagia\"（同类相食），\"homofagia\"（"
-  },
   "47743": {
     "letter": "h",
     "pt": "homofobia",
@@ -236404,11 +235664,6 @@
     "pt": "habilmente",
     "cn": "灵巧地；副词，表示以熟练或巧妙的方式"
   },
-  "56975": {
-    "letter": "h",
-    "pt": "habitantes",
-    "cn": "名词habitante的复数形式habitantes，\"居民\"。"
-  },
   "56976": {
     "letter": "h",
     "pt": "habitareis",
@@ -236448,11 +235703,6 @@
     "letter": "h",
     "pt": "habitáveis",
     "cn": "可居住的；形容词habitável的复数形式，指适合居住的"
-  },
-  "56984": {
-    "letter": "h",
-    "pt": "hambriento",
-    "cn": "饥饿的；西班牙语借词，形容极度饥饿的人"
   },
   "56985": {
     "letter": "h",
@@ -237649,11 +236899,6 @@
     "pt": "homossexuais",
     "cn": "同性恋的；形容词homossexual的复数形式，也可作名词指同性恋者"
   },
-  "68453": {
-    "letter": "h",
-    "pt": "honeftamente",
-    "cn": "诚实正直地；副词，意为以诚实、正直的方式"
-  },
   "68454": {
     "letter": "h",
     "pt": "honestissima",
@@ -237733,11 +236978,6 @@
     "letter": "h",
     "pt": "humorísticos",
     "cn": "幽默的；形容词humorístico的阳性复数形式，指具有幽默性质的"
-  },
-  "69945": {
-    "letter": "h",
-    "pt": "hormónio",
-    "cn": "激素；名词，指荷尔蒙（葡萄牙葡语拼法）"
   },
   "69946": {
     "letter": "h",
@@ -240217,7 +239457,7 @@
   "91105": {
     "letter": "h",
     "pt": "holmiense",
-    "cn": "待复核；Priberam 有词条索引（adj. 2 g."
+    "cn": "斯德哥尔摩的；斯德哥尔摩人"
   },
   "91106": {
     "letter": "h",
@@ -240292,7 +239532,7 @@
   "91120": {
     "letter": "h",
     "pt": "hostau",
-    "cn": "待复核；Priberam 有词条索引（hostau"
+    "cn": "〈古〉住宿处"
   },
   "91121": {
     "letter": "h",
@@ -240769,11 +240009,6 @@
     "pt": "informática",
     "cn": "信息学；计算机科学"
   },
-  "2363": {
-    "letter": "i",
-    "pt": "Inglaterra",
-    "cn": "英格兰；专有名词，指英格兰，常用搭配\"viajar para Inglaterra\"（去英格兰旅行）"
-  },
   "2364": {
     "letter": "i",
     "pt": "Itália",
@@ -240783,11 +240018,6 @@
     "letter": "i",
     "pt": "ir para a cama",
     "cn": "上床睡觉；动词短语，指去睡觉，常用搭配\"ir para a cama\"（上床睡觉），\"ir para"
-  },
-  "3085": {
-    "letter": "i",
-    "pt": "ibn",
-    "cn": "伊本；阿拉伯名字"
   },
   "3086": {
     "letter": "i",
@@ -242009,11 +241239,6 @@
     "pt": "inova",
     "cn": "动词inovar的第三人称单数现在时，\"创新\"；引申义：革新"
   },
-  "8562": {
-    "letter": "i",
-    "pt": "insta",
-    "cn": "即时， Instagram；缩写或前缀，指即时或Instagram，常用搭配\"insta\"（Inst"
-  },
   "8563": {
     "letter": "i",
     "pt": "insto",
@@ -242043,11 +241268,6 @@
     "letter": "i",
     "pt": "ipirá",
     "cn": "伊皮拉；专有名词，地名，常用搭配\"Ipirá, Brasil\"（巴西伊皮拉），\"Ipirá, o n"
-  },
-  "8569": {
-    "letter": "i",
-    "pt": "ippvo",
-    "cn": "IPPVO；缩写形式"
   },
   "8570": {
     "letter": "i",
@@ -250189,11 +249409,6 @@
     "pt": "interfere",
     "cn": "干扰；动词interferir的现在时第三人称单数"
   },
-  "48250": {
-    "letter": "i",
-    "pt": "interminá",
-    "cn": "无休止的；形容词interminável的缩写"
-  },
   "48251": {
     "letter": "i",
     "pt": "internada",
@@ -252229,11 +251444,6 @@
     "pt": "infestação",
     "cn": "侵扰；名词，指害虫侵扰、泛滥成灾"
   },
-  "57383": {
-    "letter": "i",
-    "pt": "infflviduo",
-    "cn": "个体；名词indivíduo的拼写错误形式，指个人、个体"
-  },
   "57384": {
     "letter": "i",
     "pt": "infiltrada",
@@ -252363,11 +251573,6 @@
     "letter": "i",
     "pt": "ingerência",
     "cn": "干涉；名词，指干涉、干预、插手"
-  },
-  "57410": {
-    "letter": "i",
-    "pt": "inglateita",
-    "cn": "英格兰的；形容词，指英格兰的、英国的（旧用法）"
   },
   "57411": {
     "letter": "i",
@@ -258709,11 +257914,6 @@
     "pt": "igrejeiro",
     "cn": "教堂的；形容词，与教堂相关或常去教堂的"
   },
-  "78449": {
-    "letter": "i",
-    "pt": "igrejeiramente",
-    "cn": "虔诚地；副词，以虔诚或教堂式的态度"
-  },
   "78455": {
     "letter": "i",
     "pt": "igualador",
@@ -262299,11 +261499,6 @@
     "pt": "jazz",
     "cn": "爵士乐；不可数名词，指爵士音乐，常用搭配\"jazz moderno\"（现代爵士），\"festival"
   },
-  "3197": {
-    "letter": "j",
-    "pt": "jean",
-    "cn": "让；专有名词，男性名字，常用搭配\"Jean-Claude Van Damme\"（让-克洛德·范达姆）"
-  },
   "3198": {
     "letter": "j",
     "pt": "jeans",
@@ -262533,11 +261728,6 @@
     "letter": "j",
     "pt": "jaza",
     "cn": "贾扎；专有名词，人名，常用搭配\"Jaza, o nome\"（贾扎这个名字）。"
-  },
-  "5406": {
-    "letter": "j",
-    "pt": "jcío",
-    "cn": "JCIO；缩写形式"
   },
   "5407": {
     "letter": "j",
@@ -263123,11 +262313,6 @@
     "letter": "j",
     "pt": "jactos",
     "cn": "变体拼写，对应现代标准拼写\"jatos\"（名词jato的复数），\"喷气机\"；引申义：喷流"
-  },
-  "14958": {
-    "letter": "j",
-    "pt": "jacuri",
-    "cn": "雅库里；专有名词，人名或动物名，常用搭配\"Jacuri\"（雅库里），\"Jacuri, o nome\""
   },
   "14959": {
     "letter": "j",
@@ -264349,11 +263534,6 @@
     "pt": "juravam",
     "cn": "他们宣誓；动词jurar的过去未完成时第三人称复数"
   },
-  "25053": {
-    "letter": "j",
-    "pt": "juremas",
-    "cn": "名词jurema的复数形式，\"朱雷马（巴西植物）\"。"
-  },
   "25054": {
     "letter": "j",
     "pt": "jurista",
@@ -264433,11 +263613,6 @@
     "letter": "j",
     "pt": "jaboatão",
     "cn": "雅博阿唐；巴西伯南布哥州的城市"
-  },
-  "36755": {
-    "letter": "j",
-    "pt": "jacaraci",
-    "cn": "雅卡拉西；巴西地名，也指一种植物"
   },
   "36756": {
     "letter": "j",
@@ -266929,11 +266104,6 @@
     "pt": "kilobyte",
     "cn": "千字节；计算机存储单位，1千字节等于1024字节"
   },
-  "36858": {
-    "letter": "k",
-    "pt": "kinshasa",
-    "cn": "金沙萨；刚果民主共和国首都"
-  },
   "36859": {
     "letter": "k",
     "pt": "koxtroma",
@@ -266964,20 +266134,10 @@
     "pt": "kenzaburo",
     "cn": "健三郎；人名，日本作家大江健三郎"
   },
-  "48447": {
-    "letter": "k",
-    "pt": "kisangani",
-    "cn": "基桑加尼；刚果民主共和国城市"
-  },
   "48448": {
     "letter": "k",
     "pt": "kundalini",
     "cn": "昆达里尼；瑜伽中的灵蛇能量"
-  },
-  "57750": {
-    "letter": "k",
-    "pt": "kalachakra",
-    "cn": "时轮；藏传佛教中的时轮金刚法门"
   },
   "57751": {
     "letter": "k",
@@ -267623,11 +266783,6 @@
     "letter": "l",
     "pt": "lavabo",
     "cn": "洗手间；盥洗室"
-  },
-  "4291": {
-    "letter": "l",
-    "pt": "lungo",
-    "cn": "长浓缩；咖啡饮品"
   },
   "4307": {
     "letter": "l",
@@ -268904,11 +268059,6 @@
     "pt": "ligue",
     "cn": "动词ligar的第一人称或第三人称单数现在时虚拟式，\"连接、打电话\"；引申义：打开"
   },
-  "8838": {
-    "letter": "l",
-    "pt": "likes",
-    "cn": "喜欢；英文复数"
-  },
   "8839": {
     "letter": "l",
     "pt": "lilho",
@@ -269039,11 +268189,6 @@
     "pt": "liuma",
     "cn": "利乌马；专有名词，人名，常用搭配\"Liuma, o nome\"（利乌马这个名字）。"
   },
-  "8865": {
-    "letter": "l",
-    "pt": "lives",
-    "cn": "生活；英文复数"
-  },
   "8866": {
     "letter": "l",
     "pt": "livra",
@@ -269072,7 +268217,7 @@
   "8871": {
     "letter": "l",
     "pt": "lobos",
-    "cn": "名词lobo的复数形式，\"狼\"；常用搭配：lobos selvagens（野狼）；引申义：凶残的人"
+    "cn": "狼，狼，阴性形式为loba（\"lobo solitário\" 独狼；lobo marinho海狼；lobo em pele de cordeiro 披着羊皮的狼）（复数）"
   },
   "8872": {
     "letter": "l",
@@ -269988,11 +269133,6 @@
     "letter": "l",
     "pt": "lendas",
     "cn": "名词lenda的复数形式，\"传说\"；引申义：传奇"
-  },
-  "15201": {
-    "letter": "l",
-    "pt": "lengua",
-    "cn": "语言；西班牙语"
   },
   "15202": {
     "letter": "l",
@@ -272169,11 +271309,6 @@
     "pt": "linhaça",
     "cn": "亚麻籽；名词，亚麻的种子"
   },
-  "25312": {
-    "letter": "l",
-    "pt": "linuaem",
-    "cn": "语言；变体形式，同linguagem"
-  },
   "25313": {
     "letter": "l",
     "pt": "lioraem",
@@ -273448,11 +272583,6 @@
     "letter": "l",
     "pt": "lembrete",
     "cn": "提醒；意为提醒、备忘录、提示"
-  },
-  "36981": {
-    "letter": "l",
-    "pt": "leminski",
-    "cn": "莱明斯基；保罗·莱明斯基，巴西诗人"
   },
   "36982": {
     "letter": "l",
@@ -275484,11 +274614,6 @@
     "pt": "ladroeiras",
     "cn": "盗窃；名词ladroeira的复数，指偷窃行为或骗局"
   },
-  "57760": {
-    "letter": "l",
-    "pt": "lafontaine",
-    "cn": "拉封丹；法国寓言诗人让·德·拉封丹"
-  },
   "57761": {
     "letter": "l",
     "pt": "lagartixas",
@@ -275893,11 +275018,6 @@
     "letter": "l",
     "pt": "libidinoso",
     "cn": "好色的；形容词，指充满性欲的、淫荡的；常用搭配：olhar libidinoso（好色的目光）；引申"
-  },
-  "57842": {
-    "letter": "l",
-    "pt": "licenciada",
-    "cn": "已毕业的（女性）；形容词，指获得学位的女性，或获准休假的女性"
   },
   "57843": {
     "letter": "l",
@@ -276658,11 +275778,6 @@
     "letter": "l",
     "pt": "luzinópolis",
     "cn": "卢济诺波利斯；巴西戈亚斯州的一个市镇"
-  },
-  "64723": {
-    "letter": "l",
-    "pt": "lívidamente",
-    "cn": "青紫地；以苍白或青紫色调的方式"
   },
   "68787": {
     "letter": "l",
@@ -281004,11 +280119,6 @@
     "pt": "marshall",
     "cn": "马歇尔；专有名词，姓氏或名字，常用搭配\"Marshall Plan\"（马歇尔计划），\"Marshal"
   },
-  "3301": {
-    "letter": "m",
-    "pt": "martin",
-    "cn": "马丁；专有名词，男性名字，常用搭配\"Martin Luther King\"（马丁·路德·金），\"Ma"
-  },
   "3302": {
     "letter": "m",
     "pt": "marvel",
@@ -281023,11 +280133,6 @@
     "letter": "m",
     "pt": "maré",
     "cn": "潮汐；可数名词，指潮水，常用搭配\"maré alta\"（涨潮），\"maré baixa\"（退潮），\""
-  },
-  "3305": {
-    "letter": "m",
-    "pt": "masculinos",
-    "cn": "男性的，阳性的；形容词复数，单数为\"masculino\"，常用搭配\"esportes masculi"
   },
   "3306": {
     "letter": "m",
@@ -281203,11 +280308,6 @@
     "letter": "m",
     "pt": "michigan",
     "cn": "密歇根；美国州"
-  },
-  "3341": {
-    "letter": "m",
-    "pt": "microsoft",
-    "cn": "微软；专有名词，指微软公司，常用搭配\"Microsoft Windows"
   },
   "3342": {
     "letter": "m",
@@ -281863,11 +280963,6 @@
     "letter": "m",
     "pt": "mico",
     "cn": "猴子/窘态；动物或口语"
-  },
-  "5610": {
-    "letter": "m",
-    "pt": "migo",
-    "cn": "朋友；口语缩写"
   },
   "5611": {
     "letter": "m",
@@ -286244,11 +285339,6 @@
     "pt": "mamborê",
     "cn": "曼博雷；巴西巴拉那州城市"
   },
-  "25532": {
-    "letter": "m",
-    "pt": "mamonas",
-    "cn": "曼莫纳斯；人名/植物"
-  },
   "25533": {
     "letter": "m",
     "pt": "mamudiê",
@@ -289109,11 +288199,6 @@
     "pt": "macatuba",
     "cn": "马卡图巴；巴西圣保罗州的城市"
   },
-  "37185": {
-    "letter": "m",
-    "pt": "macaúbas",
-    "cn": "马卡乌巴斯；巴西巴伊亚州的城市，也指一种棕榈树"
-  },
   "37186": {
     "letter": "m",
     "pt": "macerada",
@@ -290149,11 +289234,6 @@
     "pt": "matanças",
     "cn": "屠杀；名词matança的复数形式，意为屠杀、宰杀"
   },
-  "37393": {
-    "letter": "m",
-    "pt": "mataraca",
-    "cn": "马塔拉卡；巴西地名，也指一种植物"
-  },
   "37394": {
     "letter": "m",
     "pt": "matareis",
@@ -290328,11 +289408,6 @@
     "letter": "m",
     "pt": "mazurkas",
     "cn": "马祖卡舞曲；名词mazurca的复数形式，一种波兰民间舞曲"
-  },
-  "37429": {
-    "letter": "m",
-    "pt": "mazzeppa",
-    "cn": "马泽帕；伊万·马泽帕，乌克兰哥萨克首领"
   },
   "37430": {
     "letter": "m",
@@ -292024,11 +291099,6 @@
     "pt": "murganho",
     "cn": "小鼠；指小鼠、田鼠"
   },
-  "37768": {
-    "letter": "m",
-    "pt": "muribeca",
-    "cn": "穆里贝卡；巴西地名，也指一种植物"
-  },
   "37769": {
     "letter": "m",
     "pt": "muriçoca",
@@ -292328,11 +291398,6 @@
     "letter": "m",
     "pt": "madapolão",
     "cn": "马大波朗；一种棉布"
-  },
-  "48680": {
-    "letter": "m",
-    "pt": "madeleine",
-    "cn": "玛德琳；人名，或指一种法式蛋糕"
   },
   "48681": {
     "letter": "m",
@@ -296324,11 +295389,6 @@
     "pt": "montenegro",
     "cn": "黑山；欧洲巴尔干半岛国家名"
   },
-  "58241": {
-    "letter": "m",
-    "pt": "montessori",
-    "cn": "蒙台梭利；指意大利教育家玛丽亚·蒙台梭利及其教育方法"
-  },
   "58242": {
     "letter": "m",
     "pt": "montezinho",
@@ -296898,11 +295958,6 @@
     "letter": "m",
     "pt": "mandolinata",
     "cn": "曼陀林演奏；意大利语借词，指用曼陀林演奏的乐曲或演奏行为"
-  },
-  "64756": {
-    "letter": "m",
-    "pt": "mangabeiras",
-    "cn": "芒加贝拉树；mangabeira 的复数形式，指一种产乳胶的树木，也指巴西地名"
   },
   "64757": {
     "letter": "m",
@@ -298014,11 +297069,6 @@
     "pt": "madrugadinha",
     "cn": "凌晨、一大早；名词madrugada的指小形式，指天刚亮的时候"
   },
-  "68826": {
-    "letter": "m",
-    "pt": "magiftratura",
-    "cn": "法官职位；拼写有误，应为magistratura，名词，表法官职位、司法机构。"
-  },
   "68827": {
     "letter": "m",
     "pt": "magistratura",
@@ -298318,11 +297368,6 @@
     "letter": "m",
     "pt": "mentalidades",
     "cn": "心态、思维方式；名词mentalidade的复数形式，指群体或个人的思想模式"
-  },
-  "68887": {
-    "letter": "m",
-    "pt": "mentidamente",
-    "cn": "虚假地；副词，表示以说谎或虚假的方式"
   },
   "68888": {
     "letter": "m",
@@ -302729,11 +301774,6 @@
     "pt": "metodologia para a constituição da Assembleia Legislativa da Região Administrativa Especial de Macau",
     "cn": "澳门特别行政区立法会产生办法；规定澳门特别行政区立法会议员产生方式和程序的法律文件。"
   },
-  "89073": {
-    "letter": "m",
-    "pt": "myrrha",
-    "cn": "没药；橄榄科没药树的树脂，用于香料、香水和药物，也是植物学名Commiphora myrrha的种加"
-  },
   "89088": {
     "letter": "m",
     "pt": "marchávamos",
@@ -303252,7 +302292,7 @@
   "91449": {
     "letter": "m",
     "pt": "mitar",
-    "cn": "待复核；Priberam 有词条索引（v. tr."
+    "cn": "〈巴葡〉〈口〉使成为传奇；〈巴葡〉〈口〉表现卓越"
   },
   "91450": {
     "letter": "m",
@@ -303367,7 +302407,7 @@
   "91472": {
     "letter": "m",
     "pt": "moeta",
-    "cn": "除草钳/镊子（农业工具）；Priberam 仅显示“moeta"
+    "cn": "〈农〉除草用钳具"
   },
   "91473": {
     "letter": "m",
@@ -303427,7 +302467,7 @@
   "91484": {
     "letter": "m",
     "pt": "molina",
-    "cn": "待复核；Priberam 搜索页显示“molina"
+    "cn": "莫利纳德阿拉贡产呢绒；莫利纳主义"
   },
   "91485": {
     "letter": "m",
@@ -303807,12 +302847,12 @@
   "23": {
     "letter": "n",
     "pt": "nuvem",
-    "cn": "云；可数名词，指天空中由水汽凝结成的云朵，常用搭配\"nuvem de chuva\"（雨云），引申义为"
+    "cn": "云，天空中由水汽凝结成的云朵（nuvem de chuva 雨云；为\"一大群\"如nuvem de gafanhotos 蝗虫群）"
   },
   "24": {
     "letter": "n",
     "pt": "nevoeiro",
-    "cn": "雾；可数名词，指浓密的雾气，常用搭配\"nevoeiro denso\"（浓雾），引申义为\"模糊、迷惑\""
+    "cn": "雾，浓密的雾气（nevoeiro denso 浓雾；为\"模糊、迷惑\"）"
   },
   "85": {
     "letter": "n",
@@ -303927,7 +302967,7 @@
   "1223": {
     "letter": "n",
     "pt": "nuvens",
-    "cn": "云；可数名词复数，单数为\"nuvem\"，常用搭配\"nuvens cinzentas\"（乌云），\"cé"
+    "cn": "云，天空中由水汽凝结成的云朵（nuvem de chuva 雨云；为\"一大群\"如nuvem de gafanhotos 蝗虫群）（复数）"
   },
   "1225": {
     "letter": "n",
@@ -304779,11 +303819,6 @@
     "pt": "naves",
     "cn": "名词nave的复数形式，\"船只、飞船\"；常用搭配：naves espaciais（宇宙飞船）；引申义"
   },
-  "9277": {
-    "letter": "n",
-    "pt": "neces",
-    "cn": "必要的；缩写形式"
-  },
   "9278": {
     "letter": "n",
     "pt": "necio",
@@ -305063,11 +304098,6 @@
     "letter": "n",
     "pt": "nobre",
     "cn": "高贵的，贵族；形容词或名词，指高贵的，常用搭配\"nobre\"（高贵的），\"nobre\"（贵族），\"g"
-  },
-  "9334": {
-    "letter": "n",
-    "pt": "noche",
-    "cn": "夜晚；西班牙语"
   },
   "9335": {
     "letter": "n",
@@ -307014,11 +306044,6 @@
     "pt": "nômades",
     "cn": "游牧的；变体形式，同nómades"
   },
-  "26274": {
-    "letter": "n",
-    "pt": "nôumeno",
-    "cn": "本体；哲学，康德哲学中的物自体"
-  },
   "26275": {
     "letter": "n",
     "pt": "númidas",
@@ -308027,7 +307052,7 @@
   "49235": {
     "letter": "n",
     "pt": "nevoeiros",
-    "cn": "名词nevoeiro的复数形式nevoeiros，\"雾、浓雾\"。"
+    "cn": "雾，浓密的雾气（nevoeiro denso 浓雾；为\"模糊、迷惑\"）（复数）"
   },
   "49236": {
     "letter": "n",
@@ -308378,11 +307403,6 @@
     "letter": "n",
     "pt": "navegações",
     "cn": "名词navegação的复数形式navegações，\"航海、航行\"。"
-  },
-  "58348": {
-    "letter": "n",
-    "pt": "navegáveis",
-    "cn": "形容词navegável的复数形式navegáveis，\"可航行的\"。"
   },
   "58349": {
     "letter": "n",
@@ -308969,11 +307989,6 @@
     "pt": "notabilisou",
     "cn": "使出名；动词notabilizar的过去完成时第三人称单数，表示使某人或某事出名"
   },
-  "65029": {
-    "letter": "n",
-    "pt": "notarização",
-    "cn": "公证；由公证人认证文件或行为的过程"
-  },
   "65030": {
     "letter": "n",
     "pt": "notificados",
@@ -309093,11 +308108,6 @@
     "letter": "n",
     "pt": "nervosíssimo",
     "cn": "极度紧张的；形容词nervoso的最高级形式，指非常紧张或易怒的"
-  },
-  "68976": {
-    "letter": "n",
-    "pt": "neurastbenia",
-    "cn": "神经衰弱；拼写有误，应为neurastenia，名词，表神经衰弱。"
   },
   "68977": {
     "letter": "n",
@@ -309968,11 +308978,6 @@
     "letter": "n",
     "pt": "nanismo",
     "cn": "侏儒症；身材异常矮小的病症"
-  },
-  "80349": {
-    "letter": "n",
-    "pt": "nanja",
-    "cn": "某物；罕用或方言词，指不确定的事物或情况"
   },
   "80350": {
     "letter": "n",
@@ -313797,12 +312802,12 @@
   "26": {
     "letter": "o",
     "pt": "olho",
-    "cn": "眼睛；可数名词，指人和动物的视觉器官，常用搭配\"olho azul\"（蓝眼睛），引申义为\"目光、注意"
+    "cn": "眼睛，人和动物的视觉器官（olho azul 蓝眼睛；为\"目光、注意\"如estar de olho 留意）"
   },
   "27": {
     "letter": "o",
     "pt": "orelha",
-    "cn": "耳朵；可数名词，指听觉器官，常用搭配\"orelha externa\"（外耳），引申义为\"听觉\"如\"t"
+    "cn": "耳朵，听觉器官（orelha externa 外耳；为\"听觉\"如ter boa orelha 听力好）"
   },
   "46": {
     "letter": "o",
@@ -313897,12 +312902,12 @@
   "1143": {
     "letter": "o",
     "pt": "olhos",
-    "cn": "眼睛；可数名词复数，单数为\"olho\"，常用搭配\"olhos azuis\"（蓝眼睛），\"olhos "
+    "cn": "眼睛，人和动物的视觉器官（olho azul 蓝眼睛；为\"目光、注意\"如estar de olho 留意）（复数）"
   },
   "1148": {
     "letter": "o",
     "pt": "orelhas",
-    "cn": "耳朵；可数名词复数，单数为\"orelha\"，常用搭配\"orelhas grandes\"（大耳朵），\""
+    "cn": "耳朵，听觉器官（orelha externa 外耳；为\"听觉\"如ter boa orelha 听力好）（复数）"
   },
   "1150": {
     "letter": "o",
@@ -314299,25 +313304,10 @@
     "pt": "obra",
     "cn": "作品/工程；著作或施工"
   },
-  "5737": {
-    "letter": "o",
-    "pt": "obse",
-    "cn": "观察；缩写形式"
-  },
-  "5738": {
-    "letter": "o",
-    "pt": "obta",
-    "cn": "获得；缩写形式"
-  },
   "5739": {
     "letter": "o",
     "pt": "ocas",
     "cn": "形容词oco的阴性复数形式，\"空洞的\"；常用搭配：palavras ocas（空洞的话语）；引申义："
-  },
-  "5740": {
-    "letter": "o",
-    "pt": "ocde",
-    "cn": "经合组织；机构缩写"
   },
   "5741": {
     "letter": "o",
@@ -315033,11 +314023,6 @@
     "letter": "o",
     "pt": "otoni",
     "cn": "奥托尼；专有名词，人名，常用搭配\"Otoni\"（奥托尼），\"Otoni, o nome\"（奥托尼这个"
-  },
-  "9472": {
-    "letter": "o",
-    "pt": "otras",
-    "cn": "其他的；西班牙语"
   },
   "9473": {
     "letter": "o",
@@ -316474,11 +315459,6 @@
     "pt": "officio",
     "cn": "办公室；变体形式，同ofício"
   },
-  "26354": {
-    "letter": "o",
-    "pt": "offline",
-    "cn": "离线的；英文，不连接网络的"
-  },
   "26355": {
     "letter": "o",
     "pt": "oficiar",
@@ -317322,7 +316302,7 @@
   "26523": {
     "letter": "o",
     "pt": "ovelhas",
-    "cn": "名词ovelha的复数形式，\"母羊\"。"
+    "cn": "绵羊，绵羊（ovelha negra 害群之马；为\"盲从者\"）（复数）"
   },
   "33195": {
     "letter": "o",
@@ -320659,11 +319639,6 @@
     "pt": "orçamentário",
     "cn": "预算的；指与预算、预算编制或预算管理有关的阳性形容词"
   },
-  "69032": {
-    "letter": "o",
-    "pt": "osculandolhe",
-    "cn": "亲吻他/她时；动词 oscular 的动名词 osculando 与与格代词 lhe 合写，表示“正"
-  },
   "70365": {
     "letter": "o",
     "pt": "ofensa do bom nome",
@@ -322959,11 +321934,6 @@
     "pt": "onerosidade",
     "cn": "有偿性；具有对价或负担的性质，也可指繁重性"
   },
-  "81834": {
-    "letter": "o",
-    "pt": "onideirecional",
-    "cn": "全向的；能向各个方向发射或接收的"
-  },
   "81835": {
     "letter": "o",
     "pt": "onipresença",
@@ -324104,11 +323074,6 @@
     "pt": "ourar",
     "cn": "镀金；给物品镀上金色，或使呈金色"
   },
-  "82223": {
-    "letter": "o",
-    "pt": "ouriversaria",
-    "cn": "金饰业；金银首饰制作或销售业"
-  },
   "82228": {
     "letter": "o",
     "pt": "ouro-pigmento",
@@ -324607,12 +323572,12 @@
   "42": {
     "letter": "p",
     "pt": "pássaro",
-    "cn": "鸟；可数名词，指鸟类动物，常用搭配\"pássaro cantor\"（鸣禽），引申义为\"狡猾的人\"。"
+    "cn": "鸟，鸟类动物（pássaro cantor 鸣禽；为\"狡猾的人\"）"
   },
   "45": {
     "letter": "p",
     "pt": "porco",
-    "cn": "猪；可数名词，指猪这种动物，常用搭配\"porco doméstico\"（家猪），引申义为\"肮脏的人\""
+    "cn": "猪，猪这种动物（porco doméstico 家猪；为\"肮脏的人\"或\"好色之徒\"）"
   },
   "55": {
     "letter": "p",
@@ -324867,7 +323832,7 @@
   "942": {
     "letter": "p",
     "pt": "pagar",
-    "cn": "支付，付款；动词，常用搭配\"pagar a conta\"（付账），\"pagar em dinheir"
+    "cn": "支付，付款（pagar a conta 付账；pagar em dinheiro现金支付；pagar o pato 背黑锅）"
   },
   "959": {
     "letter": "p",
@@ -324952,7 +323917,7 @@
   "1081": {
     "letter": "p",
     "pt": "pegar",
-    "cn": "拿；抓住；捡起；常用搭配：pegar o livro（拿书）、pegar o ônibus（赶公交）"
+    "cn": "拿；抓住；捡起；常用搭配：pegar o livro（拿书、pegar o ônibus 赶公交；引申义：开始、染上疾病）"
   },
   "1085": {
     "letter": "p",
@@ -325112,7 +324077,7 @@
   "1347": {
     "letter": "p",
     "pt": "ponte",
-    "cn": "桥；可数名词，指桥梁，常用搭配\"ponte suspensa\"（悬索桥），\"atravessar a"
+    "cn": "桥，桥梁（ponte suspensa 悬索桥；atravessar a ponte过桥；fazer uma ponte 架桥、牵线）"
   },
   "1355": {
     "letter": "p",
@@ -325203,11 +324168,6 @@
     "letter": "p",
     "pt": "pera",
     "cn": "梨；可数名词，指梨，常用搭配\"pera rocha\"（罗查梨），\"pera williams\"（威廉"
-  },
-  "1511": {
-    "letter": "p",
-    "pt": "pistáchio",
-    "cn": "开心果；可数名词，指开心果，常用搭配\"pistáchio torrado\"（烤开心果），\"gelad"
   },
   "1528": {
     "letter": "p",
@@ -326667,7 +325627,7 @@
   "4524": {
     "letter": "p",
     "pt": "particípio",
-    "cn": "过去分词；动词分词形式；常用搭配：particípio passado（过去分词）；引申义：语法术语"
+    "cn": "指动词的一种非限定形式，兼有动词和形容词特征，即分词（particípio passado 过去分词）"
   },
   "4525": {
     "letter": "p",
@@ -326718,11 +325678,6 @@
     "letter": "p",
     "pt": "predicado",
     "cn": "谓语；说明主语的部分"
-  },
-  "4569": {
-    "letter": "p",
-    "pt": "proclise",
-    "cn": "前置；代词置于动词前"
   },
   "4587": {
     "letter": "p",
@@ -326787,7 +325742,7 @@
   "4653": {
     "letter": "p",
     "pt": "piadolas",
-    "cn": "名词piadola的复数形式，指小词（原形piada，\"笑话\"），\"小笑话\"；常用搭配：contar"
+    "cn": "名词piadola的复数形式，指小词（原形piada，\"笑话\"；\"小笑话\"；常用搭配：contar piadolas 讲小笑话；引申义：无伤大雅的玩笑）"
   },
   "4660": {
     "letter": "p",
@@ -326853,11 +325808,6 @@
     "letter": "p",
     "pt": "pala",
     "cn": "斗篷，眼罩；可数名词，指斗篷或眼罩，常用搭配\"pala de lã\"（羊毛斗篷），\"pala de "
-  },
-  "5813": {
-    "letter": "p",
-    "pt": "pale",
-    "cn": "苍白；形容词，指苍白的，常用搭配\"pale\"（苍白），\"rosto pale\"（苍白的脸），\"pal"
   },
   "5814": {
     "letter": "p",
@@ -328144,11 +327094,6 @@
     "pt": "peres",
     "cn": "佩雷斯；专有名词，姓氏，常用搭配\"Peres\"（佩雷斯），\"Shimon Peres\"（希蒙·佩雷斯"
   },
-  "9629": {
-    "letter": "p",
-    "pt": "perro",
-    "cn": "狗；西班牙语"
-  },
   "9630": {
     "letter": "p",
     "pt": "persa",
@@ -328458,16 +327403,6 @@
     "letter": "p",
     "pt": "platô",
     "cn": "高原，平台；可数名词，指高原，常用搭配\"platô\"（高原），\"platô\"（平台），\"platô "
-  },
-  "9693": {
-    "letter": "p",
-    "pt": "playa",
-    "cn": "海滩；西班牙语"
-  },
-  "9694": {
-    "letter": "p",
-    "pt": "plaza",
-    "cn": "广场；西班牙语"
   },
   "9695": {
     "letter": "p",
@@ -330947,7 +329882,7 @@
   "16535": {
     "letter": "p",
     "pt": "pontes",
-    "cn": "名词ponte的复数形式，\"桥梁\"；引申义：纽带"
+    "cn": "桥，桥梁（ponte suspensa 悬索桥；atravessar a ponte过桥；fazer uma ponte 架桥、牵线）（复数）"
   },
   "16536": {
     "letter": "p",
@@ -330957,7 +329892,7 @@
   "16537": {
     "letter": "p",
     "pt": "porcos",
-    "cn": "名词porco的复数形式，\"猪\"；引申义：肮脏的人"
+    "cn": "猪，猪这种动物（porco doméstico 家猪；为\"肮脏的人\"或\"好色之徒\"）（复数）"
   },
   "16538": {
     "letter": "p",
@@ -331489,11 +330424,6 @@
     "pt": "provir",
     "cn": "来自，源自；动词，常用搭配\"provir\"（来自），\"provir de\"（源自），\"provir-"
   },
-  "16644": {
-    "letter": "p",
-    "pt": "prozis",
-    "cn": "普罗齐斯；专有名词，品牌名，常用搭配\"Prozis\"（普罗齐斯），\"Prozis, o nome\"（"
-  },
   "16645": {
     "letter": "p",
     "pt": "proíbe",
@@ -331573,16 +330503,6 @@
     "letter": "p",
     "pt": "pueris",
     "cn": "形容词pueril的复数形式，\"幼稚的、天真的\"；引申义：孩子气的"
-  },
-  "16661": {
-    "letter": "p",
-    "pt": "puerto",
-    "cn": "港口；西班牙语"
-  },
-  "16662": {
-    "letter": "p",
-    "pt": "puesto",
-    "cn": "位置；西班牙语"
   },
   "16663": {
     "letter": "p",
@@ -333949,11 +332869,6 @@
     "pt": "piraúba",
     "cn": "皮拉乌巴；巴西米纳斯吉拉斯州城市"
   },
-  "26932": {
-    "letter": "p",
-    "pt": "pirelli",
-    "cn": "倍耐力；意大利轮胎品牌"
-  },
   "26933": {
     "letter": "p",
     "pt": "pirogas",
@@ -334159,11 +333074,6 @@
     "pt": "platéia",
     "cn": "观众；变体形式，同plateia"
   },
-  "26974": {
-    "letter": "p",
-    "pt": "playboy",
-    "cn": "花花公子；英文，富有的享乐男子"
-  },
   "26975": {
     "letter": "p",
     "pt": "plebeus",
@@ -334218,11 +333128,6 @@
     "letter": "p",
     "pt": "pnmeira",
     "cn": "第一；变体形式，同primeira"
-  },
-  "26986": {
-    "letter": "p",
-    "pt": "poaense",
-    "cn": "波阿的；形容词，来自巴西波阿的"
   },
   "26987": {
     "letter": "p",
@@ -334583,11 +333488,6 @@
     "letter": "p",
     "pt": "porrete",
     "cn": "棍棒；名词，粗大的棍子"
-  },
-  "27059": {
-    "letter": "p",
-    "pt": "porsche",
-    "cn": "保时捷；德国汽车品牌"
   },
   "27060": {
     "letter": "p",
@@ -339459,11 +338359,6 @@
     "pt": "pracinha",
     "cn": "小广场；名词praça的指小词，意为小广场，也指士兵"
   },
-  "38876": {
-    "letter": "p",
-    "pt": "pracuúba",
-    "cn": "普拉库乌巴；巴西帕拉州的城市，也指一种棕榈树"
-  },
   "38877": {
     "letter": "p",
     "pt": "pranchas",
@@ -341142,7 +340037,7 @@
   "39212": {
     "letter": "p",
     "pt": "pássaros",
-    "cn": "鸟；名词pássaro的复数形式，意为鸟、鸟类"
+    "cn": "鸟，鸟类动物（pássaro cantor 鸣禽；为\"狡猾的人\"）（复数）"
   },
   "39213": {
     "letter": "p",
@@ -343409,11 +342304,6 @@
     "pt": "pieuscito",
     "cn": "名词Pieuscito，罕见词，无通用释义；无法确认。"
   },
-  "49919": {
-    "letter": "p",
-    "pt": "pigafetta",
-    "cn": "皮加费塔；意大利探险家安东尼奥·皮加费塔"
-  },
   "49920": {
     "letter": "p",
     "pt": "pigmalião",
@@ -344103,11 +342993,6 @@
     "letter": "p",
     "pt": "porqueira",
     "cn": "猪圈；肮脏的地方"
-  },
-  "50059": {
-    "letter": "p",
-    "pt": "porquenão",
-    "cn": "为什么不；口语表达，意为“为什么不呢”"
   },
   "50060": {
     "letter": "p",
@@ -346308,11 +345193,6 @@
     "letter": "p",
     "pt": "panteista",
     "cn": "泛神论者；名词，指信奉泛神论的人，也作形容词指泛神论的"
-  },
-  "58578": {
-    "letter": "p",
-    "pt": "papagoiaba",
-    "cn": "名词Papagoiaba，\"帕帕戈亚巴\"；可能为巴西地名或植物名，具体所指不详。"
   },
   "58579": {
     "letter": "p",
@@ -350362,7 +349242,7 @@
   "65168": {
     "letter": "p",
     "pt": "particípios",
-    "cn": "分词；名词particípio的复数形式，指动词的非限定形式，兼有动词和形容词特征。"
+    "cn": "指动词的一种非限定形式，兼有动词和形容词特征，即分词（particípio passado 过去分词）"
   },
   "65169": {
     "letter": "p",
@@ -361919,11 +360799,6 @@
     "pt": "previsivo",
     "cn": "预见的，有预见性的；Priberam 标注“A definição desta palavra es"
   },
-  "93364": {
-    "letter": "p",
-    "pt": "protela",
-    "cn": "具体释义依完整词典；Priberam 搜索页仅显示“protela"
-  },
   "16": {
     "letter": "q",
     "pt": "quinze",
@@ -362529,11 +361404,6 @@
     "pt": "quiéta",
     "cn": "变体拼写，对应现代标准拼写\"quieta\"（安静的，阴性）；引申义：平静的"
   },
-  "16770": {
-    "letter": "q",
-    "pt": "quédas",
-    "cn": "变体拼写，对应现代标准拼写\"quedas\"（名词queda的复数），\"掉落\"；引申义：坠落"
-  },
   "16771": {
     "letter": "q",
     "pt": "quênia",
@@ -362648,11 +361518,6 @@
     "letter": "q",
     "pt": "quedava",
     "cn": "掉落；动词quedar的过去未完成时第一人称单数"
-  },
-  "27369": {
-    "letter": "q",
-    "pt": "queftão",
-    "cn": "问题；变体形式，同questão"
   },
   "27370": {
     "letter": "q",
@@ -363708,11 +362573,6 @@
     "letter": "q",
     "pt": "queexerceu",
     "cn": "动词exercer的第三人称单数过去时拼写变体queexerceu，现代标准拼写为exerceu，\""
-  },
-  "59349": {
-    "letter": "q",
-    "pt": "queimadero",
-    "cn": "灼烧的；形容词，指有灼烧感或引起灼烧的，也指烧焦的地方"
   },
   "59350": {
     "letter": "q",
@@ -365512,7 +364372,7 @@
   "93369": {
     "letter": "q",
     "pt": "quissema",
-    "cn": "具体释义依完整词典；Priberam 搜索页仅显示“quissema"
+    "cn": "〈动〉水羚，非洲大型羚羊，灰褐色毛，臀部有白色环斑，雄羚角长而有环纹"
   },
   "71": {
     "letter": "r",
@@ -366329,11 +365189,6 @@
     "pt": "robôs",
     "cn": "名词robô的复数形式，\"机器人\"；常用搭配：robôs industriais（工业机器人）；引申"
   },
-  "3951": {
-    "letter": "r",
-    "pt": "roger",
-    "cn": "罗杰；专有名词，男性名字，常用搭配\"Roger Federer\"（罗杰·费德勒），\"Roger Mo"
-  },
   "3952": {
     "letter": "r",
     "pt": "rolos",
@@ -366624,11 +365479,6 @@
     "pt": "real",
     "cn": "真实的/皇家的；形容词"
   },
-  "5974": {
-    "letter": "r",
-    "pt": "rece",
-    "cn": "收到；缩写形式"
-  },
   "5975": {
     "letter": "r",
     "pt": "reco",
@@ -366853,11 +365703,6 @@
     "letter": "r",
     "pt": "riço",
     "cn": "卷曲的；形容词"
-  },
-  "6020": {
-    "letter": "r",
-    "pt": "rmda",
-    "cn": "RMDA；缩写形式"
   },
   "6021": {
     "letter": "r",
@@ -370844,11 +369689,6 @@
     "pt": "raniele",
     "cn": "拉尼埃莱；专有名词，女性名字，常用搭配\"Raniele\"（拉尼埃莱），\"Raniele, o nom"
   },
-  "27468": {
-    "letter": "r",
-    "pt": "ranking",
-    "cn": "排名；英文，等级排列"
-  },
   "27469": {
     "letter": "r",
     "pt": "rançosa",
@@ -371028,11 +369868,6 @@
     "letter": "r",
     "pt": "ratonas",
     "cn": "拉托纳斯；专有名词，人名，常用搭配\"Ratonas\"（拉托纳斯），\"Ratonas, o nome\""
-  },
-  "27505": {
-    "letter": "r",
-    "pt": "raviata",
-    "cn": "茶花女；歌剧《茶花女》"
   },
   "27506": {
     "letter": "r",
@@ -371483,11 +370318,6 @@
     "letter": "r",
     "pt": "recolho",
     "cn": "动词recolher的第一人称单数现在时，\"我收集、拾取\"。"
-  },
-  "27596": {
-    "letter": "r",
-    "pt": "reconci",
-    "cn": "reconci；缩写，同reconciliar"
   },
   "27597": {
     "letter": "r",
@@ -382954,11 +381784,6 @@
     "pt": "refrigério",
     "cn": "清凉；名词，指凉爽舒适的感觉，也指慰藉"
   },
-  "59581": {
-    "letter": "r",
-    "pt": "reftamente",
-    "cn": "坚定地；副词，旧拼法，指以坚定、有力的方式"
-  },
   "59582": {
     "letter": "r",
     "pt": "refugiadas",
@@ -386329,11 +385154,6 @@
     "pt": "ribeirinhas",
     "cn": "河边的，河畔的；形容词 ribeirinho 的阴性复数形式，指位于河边或与河流有关的"
   },
-  "66020": {
-    "letter": "r",
-    "pt": "ribeirinhos",
-    "cn": "河边的，河畔的；形容词 ribeirinho 的阳性复数形式，指沿河居住或与河流有关的"
-  },
   "66021": {
     "letter": "r",
     "pt": "ricochetava",
@@ -386343,11 +385163,6 @@
     "letter": "r",
     "pt": "rigidamente",
     "cn": "严格地，僵硬地；副词，指以严格、刻板或僵硬的方式"
-  },
-  "66023": {
-    "letter": "r",
-    "pt": "rigosamente",
-    "cn": "严格地，严厉地；副词，指以严格或严厉的方式"
   },
   "66024": {
     "letter": "r",
@@ -389474,11 +388289,6 @@
     "pt": "rarefação",
     "cn": "稀薄化；变稀薄"
   },
-  "84116": {
-    "letter": "r",
-    "pt": "rarefativo",
-    "cn": "稀薄化的；使稀薄的"
-  },
   "84117": {
     "letter": "r",
     "pt": "rarefazer",
@@ -389843,11 +388653,6 @@
     "letter": "r",
     "pt": "reajuntar",
     "cn": "重新聚集；动词原形，再次集合或聚拢"
-  },
-  "84231": {
-    "letter": "r",
-    "pt": "reajuntamento",
-    "cn": "重新聚集；再次集合的行为"
   },
   "84232": {
     "letter": "r",
@@ -397369,15 +396174,10 @@
     "pt": "roborativo",
     "cn": "使强壮的；滋补的；强身的"
   },
-  "91728": {
-    "letter": "r",
-    "pt": "rocada",
-    "cn": "待复核；Priberam 搜索页显示“rocada"
-  },
   "91729": {
     "letter": "r",
     "pt": "ronca",
-    "cn": "待复核；Priberam 搜索页显示“ronca"
+    "cn": "打鼾声；〈渔〉捕大鱼的锚钩；〈乐〉摩擦鼓，以手摩擦木杆发出粗哑声"
   },
   "93370": {
     "letter": "r",
@@ -397387,32 +396187,27 @@
   "93371": {
     "letter": "r",
     "pt": "rebatedor",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“rebatedor"
+    "cn": "击退的；回击者；票贩子"
   },
   "93372": {
     "letter": "r",
     "pt": "recar",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“recar"
-  },
-  "93373": {
-    "letter": "r",
-    "pt": "rechina",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“rechina"
+    "cn": "〈葡·米尼奥〉低声带怨气地嘟囔"
   },
   "93374": {
     "letter": "r",
     "pt": "rechino",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“rechino"
+    "cn": "吱嘎作响；刺耳粗糙的声音"
   },
   "93375": {
     "letter": "r",
     "pt": "reconto",
-    "cn": "具体释义依完整词典；Priberam 搜索 recontei-os 时关联“reconto"
+    "cn": "重述；叙述；〈兵器〉矛杆背面的第二道箍"
   },
   "93376": {
     "letter": "r",
     "pt": "remoedura",
-    "cn": "具体释义依完整词典；Priberam 搜索页仅显示“remoedura"
+    "cn": "反刍；反复咀嚼"
   },
   "5": {
     "letter": "s",
@@ -397422,7 +396217,7 @@
   "36": {
     "letter": "s",
     "pt": "sal",
-    "cn": "盐；不可数名词，指食盐，常用搭配\"sal fino\"（细盐），引申义为\"风趣\"如\"ter sal\"（"
+    "cn": "盐，食盐（sal fino 细盐；为\"风趣\"如ter sal 有风趣）"
   },
   "70": {
     "letter": "s",
@@ -398114,11 +396909,6 @@
     "pt": "sam",
     "cn": "萨姆；专有名词，男性名字，常用搭配\"Sam Smith\"（萨姆·史密斯），\"Sam Walton\"（"
   },
-  "3972": {
-    "letter": "s",
-    "pt": "sami",
-    "cn": "萨米；专有名词，男性名字或萨米人，常用搭配\"Sami people\"（萨米人），\"Sami, o n"
-  },
   "3973": {
     "letter": "s",
     "pt": "samuel",
@@ -398228,11 +397018,6 @@
     "letter": "s",
     "pt": "semanal",
     "cn": "每周的；一周一次的"
-  },
-  "3995": {
-    "letter": "s",
-    "pt": "semi",
-    "cn": "半；前缀，表示一半；常用搭配：semi-final（半决赛）；引申义：部分地"
   },
   "3996": {
     "letter": "s",
@@ -398469,11 +397254,6 @@
     "pt": "spin",
     "cn": "旋转；自旋、旋转"
   },
-  "4043": {
-    "letter": "s",
-    "pt": "sports",
-    "cn": "体育；英文，运动"
-  },
   "4044": {
     "letter": "s",
     "pt": "spray",
@@ -398568,11 +397348,6 @@
     "letter": "s",
     "pt": "sujeitos",
     "cn": "主题/ subject；复数，主体、科目"
-  },
-  "4063": {
-    "letter": "s",
-    "pt": "super",
-    "cn": "超级；前缀，表示超级、非常"
   },
   "4064": {
     "letter": "s",
@@ -399783,11 +398558,6 @@
     "letter": "s",
     "pt": "seide",
     "cn": "塞德；专有名词，人名，常用搭配\"Seide\"（塞德），\"Seide, o nome\"（塞德这个名字）"
-  },
-  "10238": {
-    "letter": "s",
-    "pt": "seiko",
-    "cn": "精工；专有名词，品牌名，常用搭配\"Seiko\"（精工），\"relógio Seiko\"（精工手表），"
   },
   "10239": {
     "letter": "s",
@@ -402059,11 +400829,6 @@
     "pt": "sidnei",
     "cn": "西德尼；专有名词，男性名字，常用搭配\"Sidnei\"（西德尼），\"Sidnei, o nome\"（西"
   },
-  "17423": {
-    "letter": "s",
-    "pt": "sierra",
-    "cn": "山脉；西班牙语"
-  },
   "17424": {
     "letter": "s",
     "pt": "sigilo",
@@ -403213,11 +401978,6 @@
     "letter": "s",
     "pt": "sylvio",
     "cn": "西尔维奥；专有名词，男性名字，常用搭配\"Sylvio\"（西尔维奥），\"Sylvio, o nome\""
-  },
-  "17654": {
-    "letter": "s",
-    "pt": "system",
-    "cn": "系统；可数名词，英语借词，指系统，常用搭配\"system\"（系统），\"operating syste"
   },
   "17655": {
     "letter": "s",
@@ -407764,11 +406524,6 @@
     "pt": "silvânia",
     "cn": "西尔瓦尼亚；巴西戈亚斯州的城市"
   },
-  "40419": {
-    "letter": "s",
-    "pt": "silvério",
-    "cn": "西尔韦里奥；葡萄牙语男性名字"
-  },
   "40420": {
     "letter": "s",
     "pt": "simbiose",
@@ -408703,11 +407458,6 @@
     "letter": "s",
     "pt": "sublimes",
     "cn": "崇高的；形容词sublime的复数形式，意为卓越的、庄严的"
-  },
-  "40607": {
-    "letter": "s",
-    "pt": "submersa",
-    "cn": "淹没的（阴性）；形容词submerso的阴性形式，意为浸入水中的"
   },
   "40608": {
     "letter": "s",
@@ -410114,11 +408864,6 @@
     "pt": "semestres",
     "cn": "学期；指半年的期间；常用搭配：dois semestres por ano（每年两个学期）；引申义："
   },
-  "51424": {
-    "letter": "s",
-    "pt": "semfronio",
-    "cn": "无边际的；指没有边界的，非标准拼写；常用搭配：espaço semfronio（无边界空间）；引申义"
-  },
   "51425": {
     "letter": "s",
     "pt": "semideusa",
@@ -410883,11 +409628,6 @@
     "letter": "s",
     "pt": "situações",
     "cn": "情况；名词situação的复数形式，指所处的状态或情形"
-  },
-  "51579": {
-    "letter": "s",
-    "pt": "slackline",
-    "cn": "走扁带；名词，指在松弛的尼龙带上行走的极限运动"
   },
   "51580": {
     "letter": "s",
@@ -411838,11 +410578,6 @@
     "letter": "s",
     "pt": "supernova",
     "cn": "超新星；名词，天文学中指恒星爆炸后的极端明亮天体"
-  },
-  "51770": {
-    "letter": "s",
-    "pt": "supertime",
-    "cn": "超级团队；名词，指由顶尖成员组成的队伍"
   },
   "51771": {
     "letter": "s",
@@ -414229,11 +412964,6 @@
     "pt": "surpreendi",
     "cn": "使惊讶；动词surpreender的过去完成时第一人称单数"
   },
-  "60369": {
-    "letter": "s",
-    "pt": "surumbamba",
-    "cn": "名词Surumbamba，\"苏伦巴姆巴\"；可能为地名或植物名，无法确认。"
-  },
   "60370": {
     "letter": "s",
     "pt": "suscetível",
@@ -414333,11 +413063,6 @@
     "letter": "s",
     "pt": "suspirosos",
     "cn": "叹息的；形容词suspiroso的阳性复数，指带有叹息声的"
-  },
-  "60390": {
-    "letter": "s",
-    "pt": "sussuarana",
-    "cn": "美洲狮；巴西对美洲狮的称呼"
   },
   "60391": {
     "letter": "s",
@@ -414859,11 +413584,6 @@
     "pt": "severidades",
     "cn": "严厉；severidade的复数，指严格、严苛的对待或态度"
   },
-  "66131": {
-    "letter": "s",
-    "pt": "sevirologia",
-    "cn": "血清学；研究血清及其免疫学特性的学科，也用于诊断传染病-"
-  },
   "66132": {
     "letter": "s",
     "pt": "sevirólogas",
@@ -414888,11 +413608,6 @@
     "letter": "s",
     "pt": "sexualmente",
     "cn": "性方面地；与性相关地，在性方面"
-  },
-  "66137": {
-    "letter": "s",
-    "pt": "shakespeare",
-    "cn": "莎士比亚；威廉·莎士比亚（1564-1616），英国剧作家、诗人"
   },
   "66138": {
     "letter": "s",
@@ -416343,11 +415058,6 @@
     "letter": "s",
     "pt": "sofregamente",
     "cn": "贪婪地；副词，以贪婪或急切的方式"
-  },
-  "69687": {
-    "letter": "s",
-    "pt": "solemnemente",
-    "cn": "庄严地；副词，以庄严或隆重的方式"
   },
   "69688": {
     "letter": "s",
@@ -421584,11 +420294,6 @@
     "pt": "sapecar",
     "cn": "猛击，狠打；常用搭配：sapecar uma bofetada（狠狠打一耳光）；引申义：使火烧旺"
   },
-  "89705": {
-    "letter": "s",
-    "pt": "satyrizar",
-    "cn": "讽刺，讥讽；常用搭配：satyrizar os costumes（讽刺风俗）；引申义：用讽刺手法抨击"
-  },
   "89706": {
     "letter": "s",
     "pt": "saudadeiar",
@@ -421822,7 +420527,7 @@
   "91748": {
     "letter": "s",
     "pt": "seminota",
-    "cn": "待复核；Priberam 搜索页显示“seminota"
+    "cn": "〈昆〉膜翅目昆虫的一属"
   },
   "91749": {
     "letter": "s",
@@ -421902,32 +420607,32 @@
   "93377": {
     "letter": "s",
     "pt": "salonista",
-    "cn": "具体释义依完整词典；Priberam 在 salonismo 关联列表中列出“salonista"
+    "cn": "室内五人足球的；室内足球运动员；〈摄影〉沙龙摄影风格的"
   },
   "93378": {
     "letter": "s",
     "pt": "salteio",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“salteio"
+    "cn": "突然袭击；拦路抢劫"
   },
   "93379": {
     "letter": "s",
     "pt": "saltenha",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“saltenha"
+    "cn": "〈烹〉玻利维亚来源的半圆形肉馅饼"
   },
   "93380": {
     "letter": "s",
     "pt": "salter",
-    "cn": "具体释义依完整词典；Priberam 在 salteres 关联列表中确认“salter"
+    "cn": "〈古〉弦乐器，类似萨泰里琴"
   },
   "93381": {
     "letter": "s",
     "pt": "sambo",
-    "cn": "具体释义依完整词典；Priberam 确认“sambo"
+    "cn": "〈植〉卡孔达树；〈体〉桑搏，源自前苏联的徒手格斗术"
   },
   "93382": {
     "letter": "s",
     "pt": "sandejar",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“sandejar"
+    "cn": "说蠢话；做傻事"
   },
   "93383": {
     "letter": "s",
@@ -421942,7 +420647,7 @@
   "93385": {
     "letter": "s",
     "pt": "sarrada",
-    "cn": "具体释义依完整词典；Priberam 搜索页确认“sarrada"
+    "cn": "〈巴葡〉〈口〉摩擦；〈巴葡〉〈口〉带有情欲的肢体摩擦接触"
   },
   "93386": {
     "letter": "s",
@@ -422417,7 +421122,7 @@
   "1288": {
     "letter": "t",
     "pt": "teto",
-    "cn": "天花板，屋顶；可数名词，指天花板，常用搭配\"teto falso\"（吊顶），\"teto de vid"
+    "cn": "天花板，屋顶，天花板（teto falso 吊顶；teto de vidro玻璃天花板；teto salarial 工资上限）"
   },
   "1301": {
     "letter": "t",
@@ -422477,7 +421182,7 @@
   "1452": {
     "letter": "t",
     "pt": "tubarão",
-    "cn": "鲨鱼；可数名词，指鲨鱼，常用搭配\"tubarão branco\"（大白鲨），\"tubarão mar"
+    "cn": "鲨鱼，鲨鱼（tubarão branco 大白鲨；tubarão martelo锤头鲨；tubarão do mercado 市场大鳄）"
   },
   "1474": {
     "letter": "t",
@@ -422603,11 +421308,6 @@
     "letter": "t",
     "pt": "ténis de mesa",
     "cn": "乒乓球；名词短语，指乒乓球运动，常用搭配\"jogar ténis de mesa\"（打乒乓球），\"m"
-  },
-  "2377": {
-    "letter": "t",
-    "pt": "Timor-Leste",
-    "cn": "东帝汶；专有名词，指东帝汶民主共和国，常用搭配\"Timor-Leste\"（东帝汶），\"viajar "
   },
   "2388": {
     "letter": "t",
@@ -423244,11 +421944,6 @@
     "pt": "tatu",
     "cn": "犰狳；可数名词，指犰狳，常用搭配\"tatu\"（犰狳），\"tatu bola\"（球犰狳），\"tatu "
   },
-  "6204": {
-    "letter": "t",
-    "pt": "tava",
-    "cn": "塔瓦；专有名词，人名，常用搭配\"Tava, o nome\"（塔瓦这个名字），\"Tava, o ape"
-  },
   "6205": {
     "letter": "t",
     "pt": "taxa",
@@ -423263,11 +421958,6 @@
     "letter": "t",
     "pt": "taís",
     "cn": "塔伊斯；专有名词，女性名字，常用搭配\"Taís, o nome\"（塔伊斯这个名字），\"Taís Ar"
-  },
-  "6208": {
-    "letter": "t",
-    "pt": "tdma",
-    "cn": "时分多址；通信技术"
   },
   "6210": {
     "letter": "t",
@@ -423869,11 +422559,6 @@
     "pt": "tapes",
     "cn": "名词tape的复数形式（或英语借词tape），\"地毯、磁带\"；引申义：胶带"
   },
-  "10508": {
-    "letter": "t",
-    "pt": "tapui",
-    "cn": "塔普伊；专有名词，人名，常用搭配\"Tapui\"（塔普伊），\"Tapui, o nome\"（塔普伊这个"
-  },
   "10509": {
     "letter": "t",
     "pt": "taque",
@@ -424248,11 +422933,6 @@
     "letter": "t",
     "pt": "teses",
     "cn": "名词tese的复数形式，\"论文、论点\"；引申义：主张"
-  },
-  "10584": {
-    "letter": "t",
-    "pt": "tesla",
-    "cn": "特斯拉；单位/品牌"
   },
   "10585": {
     "letter": "t",
@@ -426544,11 +425224,6 @@
     "pt": "tisico",
     "cn": "变体拼写，对应现代标准拼写\"tísico\"（痨病的）；引申义：患痨病的"
   },
-  "17942": {
-    "letter": "t",
-    "pt": "titans",
-    "cn": "泰坦；英文复数"
-  },
   "17943": {
     "letter": "t",
     "pt": "titnon",
@@ -427063,11 +425738,6 @@
     "letter": "t",
     "pt": "toxina",
     "cn": "毒素；可数名词，指毒素，常用搭配\"toxina\"（毒素），\"toxina botulínica\"（肉"
-  },
-  "18046": {
-    "letter": "t",
-    "pt": "toyota",
-    "cn": "丰田；专有名词，品牌名，常用搭配\"Toyota\"（丰田），\"carro Toyota\"（丰田汽车），"
   },
   "18047": {
     "letter": "t",
@@ -427599,11 +426269,6 @@
     "pt": "trocou",
     "cn": "动词trocar的第三人称单数过去时，\"交换了\"；引申义：更换了"
   },
-  "18153": {
-    "letter": "t",
-    "pt": "troika",
-    "cn": "三驾马车；可数名词，指三驾马车，常用搭配\"troika\"（三驾马车），\"troika\"（三人组），\""
-  },
   "18154": {
     "letter": "t",
     "pt": "tromba",
@@ -427903,11 +426568,6 @@
     "letter": "t",
     "pt": "tutóia",
     "cn": "图托亚；专有名词，地名，常用搭配\"Tutóia\"（图托亚），\"Tutóia, Brasil\"（巴西图"
-  },
-  "18214": {
-    "letter": "t",
-    "pt": "tweets",
-    "cn": "推文；英文复数"
   },
   "18215": {
     "letter": "t",
@@ -429889,11 +428549,6 @@
     "pt": "transiu",
     "cn": "他/她穿过/越过；动词transir的过去式第三人称单数，同transiu"
   },
-  "29055": {
-    "letter": "t",
-    "pt": "transmi",
-    "cn": "传输；缩写，同transmitir"
-  },
   "29056": {
     "letter": "t",
     "pt": "trançam",
@@ -431749,11 +430404,6 @@
     "pt": "timbrava",
     "cn": "盖章；动词timbrar的过去未完成时第一人称单数或第三人称单数，意为盖印"
   },
-  "40925": {
-    "letter": "t",
-    "pt": "timeline",
-    "cn": "时间线；英语借词，指时间轴、大事记"
-  },
   "40926": {
     "letter": "t",
     "pt": "timorato",
@@ -433169,11 +431819,6 @@
     "pt": "trovoada",
     "cn": "雷暴；雷电交加的暴风雨"
   },
-  "41215": {
-    "letter": "t",
-    "pt": "truelove",
-    "cn": "真爱；英语借词，指真爱"
-  },
   "41216": {
     "letter": "t",
     "pt": "truncada",
@@ -433247,7 +431892,7 @@
   "41230": {
     "letter": "t",
     "pt": "tubarões",
-    "cn": "名词tubarão的复数形式tubarões，\"鲨鱼\"。"
+    "cn": "鲨鱼，鲨鱼（tubarão branco 大白鲨；tubarão martelo锤头鲨；tubarão do mercado 市场大鳄）（复数）"
   },
   "41231": {
     "letter": "t",
@@ -433529,11 +432174,6 @@
     "pt": "talvegues",
     "cn": "河谷线；名词talvegue的复数，指谷底水流经过的最低线-"
   },
-  "51860": {
-    "letter": "t",
-    "pt": "talvezmas",
-    "cn": "也许但；由“talvez”（也许）和“mas”（但是）组合而成，表示不确定但有转折"
-  },
   "51861": {
     "letter": "t",
     "pt": "tamarindo",
@@ -433703,11 +432343,6 @@
     "letter": "t",
     "pt": "temeraria",
     "cn": "鲁莽的；形容词temerário的阴性形式（旧拼写），形容女性大胆冒险、不计后果"
-  },
-  "51895": {
-    "letter": "t",
-    "pt": "temerofas",
-    "cn": "怯懦的；形容词，形容女性胆小怕事"
   },
   "51896": {
     "letter": "t",
@@ -435244,11 +433879,6 @@
     "pt": "tapeçarias",
     "cn": "挂毯；tapeçaria的复数，装饰性的织物艺术品"
   },
-  "60432": {
-    "letter": "t",
-    "pt": "tapuitinga",
-    "cn": "名词Tapuitinga，\"塔普伊廷加\"；可能为巴西地名或植物名，无法确认。"
-  },
   "60433": {
     "letter": "t",
     "pt": "taramelava",
@@ -436549,11 +435179,6 @@
     "pt": "tropeçavam",
     "cn": "他们绊倒；动词tropeçar的过去未完成时第三人称复数"
   },
-  "60695": {
-    "letter": "t",
-    "pt": "trotinette",
-    "cn": "滑板车；一种带有踏板和轮子的代步工具，通过蹬地滑行"
-  },
   "60696": {
     "letter": "t",
     "pt": "trotskismo",
@@ -436794,11 +435419,6 @@
     "pt": "telescópios",
     "cn": "望远镜；telescópio的复数，用于观察远处物体的光学仪器"
   },
-  "66328": {
-    "letter": "t",
-    "pt": "teletubbies",
-    "cn": "天线宝宝；英国儿童电视节目中的角色名称"
-  },
   "66329": {
     "letter": "t",
     "pt": "televisores",
@@ -436988,11 +435608,6 @@
     "letter": "t",
     "pt": "topológicos",
     "cn": "拓扑学的；topológico的复数，与拓扑学相关的，研究空间在连续变形下不变的性质-"
-  },
-  "66367": {
-    "letter": "t",
-    "pt": "tordesilhas",
-    "cn": "托尔德西里亚斯；西班牙城镇，以1494年葡萄牙和西班牙签订《托尔德西里亚斯条约》划分殖民势力范围而闻"
   },
   "66368": {
     "letter": "t",
@@ -440797,7 +439412,7 @@
   "86772": {
     "letter": "t",
     "pt": "tis",
-    "cn": "你（复数/古）；旧时第二人称复数代词，或指肺结核相关词（罕用）"
+    "cn": "你（复数/古）"
   },
   "86774": {
     "letter": "t",
@@ -443619,16 +442234,6 @@
     "pt": "uero",
     "cn": "变体拼写，指\"欧元\"（euro）；引申义：货币"
   },
-  "6295": {
-    "letter": "u",
-    "pt": "ufes",
-    "cn": "乌费斯；机构缩写"
-  },
-  "6296": {
-    "letter": "u",
-    "pt": "ufpa",
-    "cn": "乌夫帕；机构缩写"
-  },
   "6297": {
     "letter": "u",
     "pt": "uira",
@@ -444079,11 +442684,6 @@
     "pt": "ubicão",
     "cn": "古旧变体拼写，对应现代标准拼写\"lugar\"或\"ubição\"（位置，罕用）；引申义：地点"
   },
-  "18265": {
-    "letter": "u",
-    "pt": "ubuntu",
-    "cn": "Ubuntu；操作系统"
-  },
   "18266": {
     "letter": "u",
     "pt": "ubíqua",
@@ -444133,11 +442733,6 @@
     "letter": "u",
     "pt": "uganda",
     "cn": "乌干达；专有名词，指乌干达，常用搭配\"Uganda\"（乌干达），\"viajar para o Uga"
-  },
-  "18276": {
-    "letter": "u",
-    "pt": "ugusto",
-    "cn": "乌古斯托；专有名词，男性名字，常用搭配\"Ugusto\"（乌古斯托），\"Ugusto, o nome\""
   },
   "18277": {
     "letter": "u",
@@ -444229,11 +442824,6 @@
     "pt": "unborn",
     "cn": "未出生的；形容词，英语借词，指未出生的，常用搭配\"unborn\"（未出生的），\"unborn chi"
   },
-  "18295": {
-    "letter": "u",
-    "pt": "unesco",
-    "cn": "联合国教科文组织；专有名词，指联合国教科文组织，常用搭配\"UNESCO\"（联合国教科文组织），\"pa"
-  },
   "18296": {
     "letter": "u",
     "pt": "ungida",
@@ -444274,11 +442864,6 @@
     "pt": "unidos",
     "cn": "联合的；男性复数"
   },
-  "18304": {
-    "letter": "u",
-    "pt": "unimed",
-    "cn": "尤尼梅德；专有名词，品牌名，常用搭配\"Unimed\"（尤尼梅德），\"Unimed, o nome\"（"
-  },
   "18305": {
     "letter": "u",
     "pt": "unimos",
@@ -444288,11 +442873,6 @@
     "letter": "u",
     "pt": "unindo",
     "cn": "联合；动名词"
-  },
-  "18307": {
-    "letter": "u",
-    "pt": "unipaz",
-    "cn": "尤尼帕斯；专有名词，机构名，常用搭配\"Unipaz\"（尤尼帕斯），\"Unipaz, o nome\"（"
   },
   "18308": {
     "letter": "u",
@@ -444584,25 +443164,10 @@
     "pt": "ulcerar",
     "cn": "使溃疡；动词，形成溃疡"
   },
-  "29259": {
-    "letter": "u",
-    "pt": "ulisses",
-    "cn": "尤利西斯；希腊神话英雄奥德修斯的拉丁名"
-  },
   "29260": {
     "letter": "u",
     "pt": "ultimar",
     "cn": "完成；动词，最后完成"
-  },
-  "29261": {
-    "letter": "u",
-    "pt": "ultimas",
-    "cn": "最后的；变体形式，同últimas"
-  },
-  "29262": {
-    "letter": "u",
-    "pt": "ultimos",
-    "cn": "最后的；变体形式，同últimos"
   },
   "29263": {
     "letter": "u",
@@ -444613,11 +443178,6 @@
     "letter": "u",
     "pt": "ultrage",
     "cn": "侮辱；名词，冒犯"
-  },
-  "29265": {
-    "letter": "u",
-    "pt": "ulysses",
-    "cn": "尤利西斯；变体形式，同Ulisses"
   },
   "29266": {
     "letter": "u",
@@ -444658,11 +443218,6 @@
     "letter": "u",
     "pt": "unhadas",
     "cn": "被抓伤的；形容词unhado的复数女性形式"
-  },
-  "29274": {
-    "letter": "u",
-    "pt": "unicode",
-    "cn": "Unicode；计算机字符编码标准"
   },
   "29275": {
     "letter": "u",
@@ -445319,11 +443874,6 @@
     "pt": "ultrapassa",
     "cn": "超越；动词ultrapassar的现在时第三人称单数，指超过或越过"
   },
-  "60725": {
-    "letter": "u",
-    "pt": "umburatiba",
-    "cn": "翁布拉蒂巴；巴西地名或植物名，具体所指需结合上下文"
-  },
   "60726": {
     "letter": "u",
     "pt": "umbuzeiros",
@@ -445523,11 +444073,6 @@
     "letter": "u",
     "pt": "urbanístico",
     "cn": "城市建设的，城市规划的；形容词，指“与城市规划或城市发展相关的”-"
-  },
-  "66521": {
-    "letter": "u",
-    "pt": "urubiciense",
-    "cn": "乌鲁比西的（居民）；形容词/名词，指“来自巴西圣卡塔琳娜州乌鲁比西（Urubici）的人”"
   },
   "66522": {
     "letter": "u",
@@ -447257,7 +445802,7 @@
   "296": {
     "letter": "v",
     "pt": "vizinho",
-    "cn": "邻居；可数名词，指住在附近的人，阴性形式为\"vizinha\"，常用搭配\"vizinho de por"
+    "cn": "邻居，住在附近的人，阴性形式为vizinha（\"vizinho de porta\" 隔壁邻居；为\"相邻的\"）"
   },
   "307": {
     "letter": "v",
@@ -447297,7 +445842,7 @@
   "1066": {
     "letter": "v",
     "pt": "vizinhos",
-    "cn": "邻居们；可数名词复数，单数为\"vizinho\"，指住在附近的人，常用搭配\"vizinhos\"（邻居）"
+    "cn": "邻居，住在附近的人，阴性形式为vizinha（\"vizinho de porta\" 隔壁邻居；为\"相邻的\"）（复数）"
   },
   "1096": {
     "letter": "v",
@@ -448159,11 +446704,6 @@
     "pt": "viso",
     "cn": "维索；专有名词，人名，常用搭配\"Viso, o nome\"（维索这个名字）。"
   },
-  "6389": {
-    "letter": "v",
-    "pt": "vita",
-    "cn": "生命；拉丁语"
-  },
   "6390": {
     "letter": "v",
     "pt": "vite",
@@ -448814,11 +447354,6 @@
     "pt": "vezes",
     "cn": "名词vez的复数形式，\"次数、倍\"；常用搭配：às vezes（有时）；引申义：回"
   },
-  "10957": {
-    "letter": "v",
-    "pt": "vfeta",
-    "cn": "VFETA；缩写形式"
-  },
   "10958": {
     "letter": "v",
     "pt": "viada",
@@ -448948,11 +447483,6 @@
     "letter": "v",
     "pt": "vilte",
     "cn": "维尔特；专有名词，人名，常用搭配\"Vilte\"（维尔特），\"Vilte, o nome\"（维尔特这个"
-  },
-  "10984": {
-    "letter": "v",
-    "pt": "vimeo",
-    "cn": "Vimeo；视频平台"
   },
   "10985": {
     "letter": "v",
@@ -449189,11 +447719,6 @@
     "pt": "viúvo",
     "cn": "鳏夫；可数名词，指鳏夫，常用搭配\"viúvo\"（鳏夫），\"viúvo consolado\"（得到安慰"
   },
-  "11032": {
-    "letter": "v",
-    "pt": "vnlto",
-    "cn": "VNLTO；缩写形式"
-  },
   "11033": {
     "letter": "v",
     "pt": "voara",
@@ -449208,11 +447733,6 @@
     "letter": "v",
     "pt": "voava",
     "cn": "动词voar的第一人称或第三人称单数过去未完成时，\"飞\"；引申义：飞奔"
-  },
-  "11036": {
-    "letter": "v",
-    "pt": "vobis",
-    "cn": "你们；拉丁语"
   },
   "11037": {
     "letter": "v",
@@ -450669,16 +449189,6 @@
     "pt": "visava",
     "cn": "动词visar的第一人称或第三人称单数过去未完成时，\"瞄准、旨在\"；引申义：针对"
   },
-  "18599": {
-    "letter": "v",
-    "pt": "vishnu",
-    "cn": "毗湿奴；印度教神"
-  },
-  "18600": {
-    "letter": "v",
-    "pt": "visine",
-    "cn": "维辛；专有名词，品牌名，常用搭配\"Visine\"（维辛），\"Visine, o nome\"（维辛这个"
-  },
   "18601": {
     "letter": "v",
     "pt": "visita",
@@ -451574,11 +450084,6 @@
     "pt": "varrido",
     "cn": "被扫的；动词varrer的过去分词男性形式"
   },
-  "29373": {
-    "letter": "v",
-    "pt": "varzeas",
-    "cn": "名词várzea的变体复数拼写，现代标准拼写为várzeas，\"低地、河滩\"；变体形式。"
-  },
   "29374": {
     "letter": "v",
     "pt": "varzedo",
@@ -451899,11 +450404,6 @@
     "pt": "venusto",
     "cn": "美丽的；形容词，优雅的"
   },
-  "29438": {
-    "letter": "v",
-    "pt": "venéras",
-    "cn": "维纳斯；变体形式，同Vénus"
-  },
   "29439": {
     "letter": "v",
     "pt": "venéreo",
@@ -452019,11 +450519,6 @@
     "pt": "versava",
     "cn": "涉及；动词versar的过去未完成时第一人称单数"
   },
-  "29462": {
-    "letter": "v",
-    "pt": "verstas",
-    "cn": "诗句；变体形式，同versos"
-  },
   "29463": {
     "letter": "v",
     "pt": "vertera",
@@ -452033,11 +450528,6 @@
     "letter": "v",
     "pt": "vertiam",
     "cn": "他们倒出；动词verter的过去未完成时第三人称复数"
-  },
-  "29465": {
-    "letter": "v",
-    "pt": "vespera",
-    "cn": "前夕；变体形式，同véspera"
   },
   "29466": {
     "letter": "v",
@@ -452134,11 +450624,6 @@
     "pt": "viandas",
     "cn": "名词vianda的复数形式，\"食物、食品\"。"
   },
-  "29485": {
-    "letter": "v",
-    "pt": "viboras",
-    "cn": "毒蛇；变体形式，同víboras"
-  },
   "29486": {
     "letter": "v",
     "pt": "vibrada",
@@ -452179,11 +450664,6 @@
     "pt": "vicioso",
     "cn": "恶习的；形容词，有坏习惯的"
   },
-  "29494": {
-    "letter": "v",
-    "pt": "victima",
-    "cn": "受害者；变体形式，同vítima"
-  },
   "29495": {
     "letter": "v",
     "pt": "videira",
@@ -452203,11 +450683,6 @@
     "letter": "v",
     "pt": "vidraça",
     "cn": "玻璃窗；名词，窗户玻璃"
-  },
-  "29499": {
-    "letter": "v",
-    "pt": "vieflem",
-    "cn": "你们看见；变体形式，同vistes"
   },
   "29500": {
     "letter": "v",
@@ -452229,25 +450704,10 @@
     "pt": "viestes",
     "cn": "你们来了；动词vir的过去式第二人称复数"
   },
-  "29504": {
-    "letter": "v",
-    "pt": "viffeis",
-    "cn": "你们看见；变体形式，同vistes"
-  },
   "29505": {
     "letter": "v",
     "pt": "vifitem",
     "cn": "你们看见；变体形式，同vistes"
-  },
-  "29506": {
-    "letter": "v",
-    "pt": "viftona",
-    "cn": "维多利亚；变体形式，同Vitória"
-  },
-  "29507": {
-    "letter": "v",
-    "pt": "vigario",
-    "cn": "牧师；变体形式，同vigário"
   },
   "29508": {
     "letter": "v",
@@ -452273,11 +450733,6 @@
     "letter": "v",
     "pt": "vigiava",
     "cn": "监视；动词vigiar的过去未完成时第一人称单数"
-  },
-  "29513": {
-    "letter": "v",
-    "pt": "vigilia",
-    "cn": "守夜；变体形式，同vigília"
   },
   "29514": {
     "letter": "v",
@@ -452534,16 +450989,6 @@
     "pt": "viseira",
     "cn": "遮阳板；名词，帽檐或面罩"
   },
-  "29565": {
-    "letter": "v",
-    "pt": "visinha",
-    "cn": "女邻居；变体形式，同vizinha"
-  },
-  "29566": {
-    "letter": "v",
-    "pt": "visinho",
-    "cn": "男邻居；变体形式，同vizinho"
-  },
   "29567": {
     "letter": "v",
     "pt": "visitai",
@@ -452589,25 +451034,10 @@
     "pt": "vitimar",
     "cn": "使成为受害者；动词，伤害"
   },
-  "29576": {
-    "letter": "v",
-    "pt": "vitimas",
-    "cn": "受害者；变体形式，同vítimas"
-  },
   "29577": {
     "letter": "v",
     "pt": "vitimou",
     "cn": "使成为受害者了；动词vitimar的过去式第三人称单数"
-  },
-  "29578": {
-    "letter": "v",
-    "pt": "vitoria",
-    "cn": "维多利亚；变体形式，同Vitória"
-  },
-  "29579": {
-    "letter": "v",
-    "pt": "vitrina",
-    "cn": "橱窗；变体形式，同vitrine"
   },
   "29580": {
     "letter": "v",
@@ -452819,11 +451249,6 @@
     "pt": "volumes",
     "cn": "名词volume的复数形式，\"体积、音量\"。"
   },
-  "29622": {
-    "letter": "v",
-    "pt": "volupia",
-    "cn": "淫乐；变体形式，同volúpia"
-  },
   "29623": {
     "letter": "v",
     "pt": "volutas",
@@ -452984,11 +451409,6 @@
     "pt": "vozinha",
     "cn": "名词voz的指小形式，\"小声音\"；指小词。"
   },
-  "29655": {
-    "letter": "v",
-    "pt": "vulcano",
-    "cn": "武尔坎；罗马火神"
-  },
   "29656": {
     "letter": "v",
     "pt": "vulcões",
@@ -453058,11 +451478,6 @@
     "letter": "v",
     "pt": "víscera",
     "cn": "内脏；名词，体内器官"
-  },
-  "29670": {
-    "letter": "v",
-    "pt": "vísinha",
-    "cn": "女邻居；变体形式，同vizinha"
   },
   "29671": {
     "letter": "v",
@@ -454338,11 +452753,6 @@
     "letter": "v",
     "pt": "virtuoso",
     "cn": "有美德的；品德高尚的，或指技艺精湛的音乐家"
-  },
-  "41575": {
-    "letter": "v",
-    "pt": "virumque",
-    "cn": "维鲁姆克；拉丁语短语，意为“以及那个人”"
   },
   "41576": {
     "letter": "v",
@@ -456749,11 +455159,6 @@
     "pt": "volatiliza",
     "cn": "挥发；动词volatilizar的现在直陈式第三人称单数；常用搭配：o álcool volatil"
   },
-  "60908": {
-    "letter": "v",
-    "pt": "volontaria",
-    "cn": "形容词voluntário的阴性单数旧式拼写volontaria，现代标准拼写为voluntária"
-  },
   "60909": {
     "letter": "v",
     "pt": "voltaremos",
@@ -458194,11 +456599,6 @@
     "pt": "Valeta",
     "cn": "瓦莱塔；马耳他的首都"
   },
-  "87649": {
-    "letter": "v",
-    "pt": "Vedas",
-    "cn": "吠陀；印度最古老的宗教文献集"
-  },
   "87650": {
     "letter": "v",
     "pt": "Volga",
@@ -459163,11 +457563,6 @@
     "letter": "v",
     "pt": "vicariato",
     "cn": "代理职位；代理人的职务或辖区"
-  },
-  "87962": {
-    "letter": "v",
-    "pt": "vice-",
-    "cn": "副；表示副职或次级的后缀"
   },
   "87963": {
     "letter": "v",
@@ -460244,16 +458639,6 @@
     "pt": "wok",
     "cn": "炒锅；中式锅"
   },
-  "6412": {
-    "letter": "w",
-    "pt": "waze",
-    "cn": "Waze；导航应用"
-  },
-  "6413": {
-    "letter": "w",
-    "pt": "wbre",
-    "cn": "WBRE；缩写形式"
-  },
   "6414": {
     "letter": "w",
     "pt": "weka",
@@ -460263,11 +458648,6 @@
     "letter": "w",
     "pt": "wifi",
     "cn": "无线网络；可数名词，英语借词，指无线网络，常用搭配\"wifi\"（无线网络），\"rede wifi\"（"
-  },
-  "11083": {
-    "letter": "w",
-    "pt": "waymo",
-    "cn": "Waymo；自动驾驶公司"
   },
   "11084": {
     "letter": "w",
@@ -460459,11 +458839,6 @@
     "pt": "wanderlei",
     "cn": "万德雷；专有名词，葡萄牙语男性人名"
   },
-  "52454": {
-    "letter": "w",
-    "pt": "wearables",
-    "cn": "可穿戴设备；名词，源自英语，指可穿戴的电子技术设备"
-  },
   "52455": {
     "letter": "w",
     "pt": "webnamoro",
@@ -460624,11 +458999,6 @@
     "pt": "xere",
     "cn": "谢雷；专有名词，人名，常用搭配\"Xere, o nome\"（谢雷这个名字）。"
   },
-  "6419": {
-    "letter": "x",
-    "pt": "xiao",
-    "cn": "小；中文拼音"
-  },
   "6420": {
     "letter": "x",
     "pt": "xico",
@@ -460638,11 +459008,6 @@
     "letter": "x",
     "pt": "xilo",
     "cn": "木刻，木版；可数名词，指木刻版画，常用搭配\"xilo\"（木刻），\"xilogravura\"（木版画）"
-  },
-  "6422": {
-    "letter": "x",
-    "pt": "xpto",
-    "cn": "某某，某物；缩写，指未指明的事物，常用搭配\"XPTO\"（某某），\"empresa XPTO\"（某某公"
   },
   "6423": {
     "letter": "x",
@@ -460763,16 +459128,6 @@
     "letter": "x",
     "pt": "xerife",
     "cn": "警长；可数名词，指警长，常用搭配\"xerife\"（警长），\"xerife do condado\"（县"
-  },
-  "18748": {
-    "letter": "x",
-    "pt": "xerxes",
-    "cn": "薛西斯；历史人物"
-  },
-  "18749": {
-    "letter": "x",
-    "pt": "xiaomi",
-    "cn": "小米；专有名词，品牌名，常用搭配\"Xiaomi\"（小米），\"telemóvel Xiaomi\"（小米"
   },
   "18750": {
     "letter": "x",
@@ -461269,11 +459624,6 @@
     "pt": "yako",
     "cn": "亚科；专有名词，人名，常用搭配\"Yako, o nome\"（亚科这个名字）。"
   },
-  "6425": {
-    "letter": "y",
-    "pt": "yale",
-    "cn": "耶鲁；专有名词，指耶鲁大学，常用搭配\"Yale University\"（耶鲁大学），\"Yale, o"
-  },
   "6426": {
     "letter": "y",
     "pt": "yara",
@@ -461298,11 +459648,6 @@
     "letter": "y",
     "pt": "yuri",
     "cn": "尤里；专有名词，男性名字，常用搭配\"Yuri Gagarin\"（尤里·加加林），\"Yuri, o n"
-  },
-  "11102": {
-    "letter": "y",
-    "pt": "yahoo",
-    "cn": "雅虎；专有名词，品牌名，常用搭配\"Yahoo\"（雅虎），\"Yahoo, o nome\"（雅虎这个名字"
   },
   "11103": {
     "letter": "y",
@@ -461379,11 +459724,6 @@
     "pt": "yunlin",
     "cn": "云林；台湾地名"
   },
-  "18767": {
-    "letter": "y",
-    "pt": "yuánzé",
-    "cn": "原则；中文拼音"
-  },
   "18768": {
     "letter": "y",
     "pt": "yvonne",
@@ -461398,11 +459738,6 @@
     "letter": "y",
     "pt": "yolanda",
     "cn": "约兰达；专有名词，女性名字，常用搭配\"Yolanda\"（约兰达），\"Yolanda, o nome\""
-  },
-  "29692": {
-    "letter": "y",
-    "pt": "youtube",
-    "cn": "YouTube；视频分享平台"
   },
   "41684": {
     "letter": "y",
@@ -462308,11 +460643,6 @@
     "letter": "z",
     "pt": "Zen",
     "cn": "禅；佛教的一个派别，强调冥想"
-  },
-  "88297": {
-    "letter": "z",
-    "pt": "Zeus",
-    "cn": "宙斯；希腊神话中的众神之王"
   },
   "88298": {
     "letter": "z",
@@ -463924,26 +462254,6 @@
     "pt": "álacres",
     "cn": "形容词álacre的复数形式，\"活泼的、轻快的\"。"
   },
-  "29730": {
-    "letter": "á",
-    "pt": "álvares",
-    "cn": "阿尔瓦雷斯；专有名词，姓氏，常用搭配\"Álvares\"（阿尔瓦雷斯），\"Álvares de Aze"
-  },
-  "29731": {
-    "letter": "á",
-    "pt": "ámerica",
-    "cn": "美洲；变体形式，同América"
-  },
-  "29732": {
-    "letter": "á",
-    "pt": "áqueila",
-    "cn": "那个；变体形式，同aquela"
-  },
-  "29733": {
-    "letter": "á",
-    "pt": "áqueles",
-    "cn": "那些；变体形式，同aqueles"
-  },
   "29734": {
     "letter": "á",
     "pt": "áquilo",
@@ -464424,11 +462734,6 @@
     "pt": "ãêrnire",
     "cn": "埃尔尼雷；专有名词，人名，常用搭配\"Ãêrnire, o nome\"（埃尔尼雷这个名字）。"
   },
-  "60937": {
-    "letter": "ã",
-    "pt": "ãflirteuse",
-    "cn": "调情；法语借词flirteuse的变体，指调情的女子"
-  },
   "623": {
     "letter": "é",
     "pt": "época",
@@ -464619,11 +462924,6 @@
     "pt": "évelyn",
     "cn": "埃夫林；专有名词，女性名字，常用搭配\"Évelyn\"（埃夫林），\"Evelyn, o nome\"（埃"
   },
-  "29745": {
-    "letter": "é",
-    "pt": "ésquilo",
-    "cn": "松鼠；变体形式，同esquilo"
-  },
   "29746": {
     "letter": "é",
     "pt": "étnicas",
@@ -464668,11 +462968,6 @@
     "letter": "é",
     "pt": "égloga",
     "cn": "田园诗，牧歌；描写乡村生活的短诗"
-  },
-  "75662": {
-    "letter": "é",
-    "pt": "Éolo",
-    "cn": "埃俄罗斯；希腊神话中的风神"
   },
   "75663": {
     "letter": "é",
@@ -464798,11 +463093,6 @@
     "letter": "í",
     "pt": "íris",
     "cn": "虹膜/鸢尾花；解剖或植物"
-  },
-  "6472": {
-    "letter": "í",
-    "pt": "ísis",
-    "cn": "伊西斯；埃及女神"
   },
   "6473": {
     "letter": "í",
@@ -465084,26 +463374,6 @@
     "pt": "íanhosa",
     "cn": "亚尼奥萨；专有名词，人名，常用搭配\"Íanhosa, o nome\"（亚尼奥萨这个名字）。"
   },
-  "29752": {
-    "letter": "í",
-    "pt": "íazenda",
-    "cn": "农场；变体形式，同fazenda"
-  },
-  "29753": {
-    "letter": "í",
-    "pt": "íegundo",
-    "cn": "第二；变体形式，同segundo"
-  },
-  "29754": {
-    "letter": "í",
-    "pt": "íiguras",
-    "cn": "形象；变体形式，同figuras"
-  },
-  "29755": {
-    "letter": "í",
-    "pt": "íizefte",
-    "cn": "你做了；变体形式，同fizeste"
-  },
   "29756": {
     "letter": "í",
     "pt": "ímpetos",
@@ -465123,11 +463393,6 @@
     "letter": "í",
     "pt": "índices",
     "cn": "名词índice的复数形式，\"索引、指标\"。"
-  },
-  "29760": {
-    "letter": "í",
-    "pt": "índoles",
-    "cn": "天性；变体形式，同índoles"
   },
   "29761": {
     "letter": "í",
@@ -465173,11 +463438,6 @@
     "letter": "í",
     "pt": "ípsilon",
     "cn": "宇普西龙；希腊字母Υ"
-  },
-  "41703": {
-    "letter": "í",
-    "pt": "íjlysses",
-    "cn": "尤利西斯；希腊神话英雄奥德修斯的拉丁名"
   },
   "41704": {
     "letter": "í",
@@ -466048,11 +464308,6 @@
     "letter": "ó",
     "pt": "óculos de proteção",
     "cn": "护目镜；名词短语，指工作场所中保护眼睛的防护眼镜，常用搭配\"usar óculos de prote"
-  },
-  "18923": {
-    "letter": "ô",
-    "pt": "ônfale",
-    "cn": "翁法勒；神话人物"
   },
   "2207": {
     "letter": "ú",

@@ -104,7 +104,7 @@ export async function getWordsByFilter(filter, count = 20) {
     
     const filtered = words.filter(w => {
       if (type === 'level') return w.level === value;
-      if (type === 'pos') return w.pos === value;
+      if (type === 'pos') return w.pos && w.pos.includes(value);
       if (type === 'cat') return w.cat === value;
       return false;
     });
