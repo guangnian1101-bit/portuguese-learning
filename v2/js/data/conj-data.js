@@ -23672,15 +23672,6 @@ export const ALL_VERBS = {
     condicional: ['misturaria', 'misturarias', 'misturaria', 'misturaríamos', 'misturaríeis', 'misturariam'],
     conj_imperfeito: ['misturasse', 'misturasses', 'misturasse', 'misturássemos', 'misturásseis', 'misturassem'],
   }},
-  'mitar': { cn: '待复核；Priberam 有词条索引（v. tr.', tenses: {
-    presente: ['mito', 'mitas', 'mita', 'mitamos', 'mitais', 'mitam'],
-    perfeito: ['mitei', 'mitaste', 'mitou', 'mitámos', 'mitastes', 'mitaram'],
-    imperfeito: ['mitava', 'mitavas', 'mitava', 'mitávamos', 'mitáveis', 'mitavam'],
-    futuro: ['mitarei', 'mitarás', 'mitará', 'mitaremos', 'mitareis', 'mitarão'],
-    conj_presente: ['mite', 'mites', 'mite', 'mitemos', 'miteis', 'mitem'],
-    condicional: ['mitaria', 'mitarias', 'mitaria', 'mitaríamos', 'mitaríeis', 'mitariam'],
-    conj_imperfeito: ['mitasse', 'mitasses', 'mitasse', 'mitássemos', 'mitásseis', 'mitassem'],
-  }},
   'mitigar': { cn: '指使痛苦、问题或不良影响变得缓和、不那么严重，即减轻、缓解（', tenses: {
     presente: ['mitigo', 'mitigas', 'mitiga', 'mitigamos', 'mitigais', 'mitigam'],
     perfeito: ['mitigei', 'mitigaste', 'mitigou', 'mitigámos', 'mitigastes', 'mitigaram'],
