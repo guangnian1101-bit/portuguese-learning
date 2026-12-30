@@ -17,6 +17,7 @@ import { render as renderGrammar } from './pages/grammar.js?v=44';
 import { render as renderConj } from './pages/conj.js?v=41';
 import { render as renderReading } from './pages/reading.js?v=3';
 import { render as renderWriting } from './pages/writing.js?v=3';
+import { render as renderPractice } from './pages/practice.js?v=1';
 
 // 注册路由
 router.register('/', () => renderHome());
@@ -32,6 +33,7 @@ router.register('/grammar', () => renderGrammar());
 router.register('/conj', () => renderConj());
 router.register('/reading', () => renderReading());
 router.register('/writing', () => renderWriting());
+router.register('/practice', () => renderPractice());
 
 // 暴露到全局
 window.router = router;
