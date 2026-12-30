@@ -94,6 +94,25 @@ export function render() {
         <span style="color:var(--c-muted);font-size:20px">›</span>
       </div>
 
+
+      <!-- 完整学习系统入口 -->
+      <div class="card" style="margin-bottom:16px">
+        <div style="font-weight:700;margin-bottom:4px">🚀 初学者 → 母语者</div>
+        <div style="font-size:13px;color:var(--c-muted);margin-bottom:12px">学习路径 · 每日计划 · 间隔复习 · 听力口语 · 分级阅读 · 真实表达</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          ${[
+            ['/plan','📋 每日计划','今天学什么'],
+            ['/path','🗺️ 学习路径','A1 → C2 路线图'],
+            ['/srs','🔁 间隔复习','到期词复习'],
+            ['/listening','🎧 听力跟读','跟读 · 听写 · 小王子'],
+            ['/speaking','🗣️ 口语场景','6 个日常场景'],
+            ['/graded','📖 分级阅读','A1–B2 短文'],
+            ['/grammar-system','🧩 语法体系','A1–C2 语法地图'],
+            ['/expressions','💬 真实表达','60+ 日常口语句'],
+          ].map(([r,t,d])=>`<div class="card feature-card" style="text-align:center;cursor:pointer;padding:14px 6px" onclick="router.navigate('${r}')"><div style="font-weight:600">${t}</div><div style="font-size:12px;color:var(--c-muted)">${d}</div></div>`).join('')}
+        </div>
+      </div>
+
       <!-- 每日必背入口 -->
       <div class="card" style="margin-bottom: 16px; cursor: pointer; display: flex; justify-content: space-between; align-items: center" onclick="router.navigate('/daily')">
         <div>

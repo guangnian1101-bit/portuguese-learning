@@ -7,6 +7,7 @@ import { store } from '../store.js';
 import { router } from '../router.js';
 import { getRandomWords, getWordsByFilter } from '../data.js';
 import { playAudio } from '../audio.js';
+import { gradeWord } from '../srs.js';
 
 const TYPES = [
   { key: 'listen',  name: '听音选词',   desc: '听发音，选出听到的词', icon: '🔊' },
@@ -188,8 +189,8 @@ function judge(correct, answer, btn) {
   if (answered) return;
   answered = true;
   const { word } = queue[idx];
-  if (correct) { score++; store.markLearned(word.id); }
-  else store.addWrong(word.id);
+  if (correct) { score++; store.markLearned(word.id); gradeWord(word.id, 4); }
+  else { store.addWrong(word.id); gradeWord(word.id, 1); }
   results.push({ word, correct });
   document.querySelectorAll('.pv-option').forEach(b => {
     b.disabled = true;
