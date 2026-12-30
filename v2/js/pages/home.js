@@ -69,6 +69,31 @@ export function render() {
         </div>
       </div>
 
+      <!-- 进度 Hero（改进版） -->
+      <div class="pv-hero">
+        <div class="pv-hero__row">
+          <div>
+            <div class="pv-hero__label">🔥 连续打卡</div>
+            <div class="pv-hero__big">${state.streak} 天</div>
+          </div>
+          <div style="text-align:right">
+            <div class="pv-hero__label">已学单词</div>
+            <div class="pv-hero__big">${store.learnedCount}</div>
+          </div>
+        </div>
+        <div class="pv-hero__bar"><div style="width:${Math.min(100, store.learnedCount % 100)}%"></div></div>
+        <div class="pv-hero__sub">再学 ${100 - (store.learnedCount % 100)} 个词解锁下一个百词里程碑 · Força!</div>
+      </div>
+
+      <!-- 题型训练入口（新增） -->
+      <div class="card" style="margin-bottom:16px;cursor:pointer;display:flex;justify-content:space-between;align-items:center" onclick="router.navigate('/practice')">
+        <div>
+          <div style="font-weight:600">🎯 题型训练</div>
+          <div style="font-size:13px;color:var(--c-muted);margin-top:2px">听音选词 · 拼写 · 听写 · 词性 · 分类等 7 种题型</div>
+        </div>
+        <span style="color:var(--c-muted);font-size:20px">›</span>
+      </div>
+
       <!-- 每日必背入口 -->
       <div class="card" style="margin-bottom: 16px; cursor: pointer; display: flex; justify-content: space-between; align-items: center" onclick="router.navigate('/daily')">
         <div>
