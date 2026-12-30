@@ -17,7 +17,15 @@ import { render as renderGrammar } from './pages/grammar.js?v=44';
 import { render as renderConj } from './pages/conj.js?v=41';
 import { render as renderReading } from './pages/reading.js?v=3';
 import { render as renderWriting } from './pages/writing.js?v=3';
-import { render as renderPractice } from './pages/practice.js?v=1';
+import { render as renderPractice } from './pages/practice.js?v=2';
+import { render as renderPath } from './pages/path.js?v=1';
+import { render as renderPlan } from './pages/plan.js?v=1';
+import { render as renderSrs } from './pages/srs.js?v=1';
+import { render as renderListening } from './pages/listening.js?v=1';
+import { render as renderSpeaking } from './pages/speaking.js?v=1';
+import { render as renderGraded } from './pages/graded.js?v=1';
+import { render as renderGrammarSystem } from './pages/grammar-system.js?v=1';
+import { render as renderExpressions } from './pages/expressions.js?v=1';
 
 // 注册路由
 router.register('/', () => renderHome());
@@ -34,6 +42,14 @@ router.register('/conj', () => renderConj());
 router.register('/reading', () => renderReading());
 router.register('/writing', () => renderWriting());
 router.register('/practice', () => renderPractice());
+router.register('/path', () => renderPath());
+router.register('/plan', () => renderPlan());
+router.register('/srs', () => renderSrs());
+router.register('/listening', () => renderListening());
+router.register('/speaking', () => renderSpeaking());
+router.register('/graded', () => renderGraded());
+router.register('/grammar-system', () => renderGrammarSystem());
+router.register('/expressions', () => renderExpressions());
 
 // 暴露到全局
 window.router = router;

@@ -19,7 +19,11 @@ const defaultState = {
   settings: {
     dailyGoal: 20,
     autoPlayAudio: true,
-  }
+  },
+  srs: {},          // 间隔复习 { wordId: {ef, interval, reps, due} }
+  plan: null,       // 每日计划 { date, done: {key: true} }
+  userLevel: 'A1',  // 用户当前等级
+  favExpr: [],      // 收藏的真实表达
 };
 
 // 从旧版本迁移数据
