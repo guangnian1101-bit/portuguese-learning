@@ -20,12 +20,25 @@ const defaultState = {
     dailyGoal: 20,
     autoPlayAudio: true,
   },
-  srs: {},          // 间隔复习 { wordId: {ef, interval, reps, due} }
+  srs: {},          // 间隔复习 { wordId: {stability, difficulty, interval, reps, lapses, due, lastReview} }（旧 SM-2 条目自动迁移）
   plan: null,       // 每日计划 { date, done: {key: true} }
+  xp: 0,            // 累计经验值（每 100 XP 一级，见 js/gamify.js）
+  xpLog: [],        // 最近 XP 记录 [{date, n, reason}]，最多保留 30 条
+  quests: null,     // 每日任务 { date: 'YYYY-MM-DD', done: {key: true} }，跨日自动重置
+  freeze: null,     // 打卡冻结卡 { month: 'YYYY-MM', left: 0–2, usedDates: ['YYYY-MM-DD'] }，每月 2 张
+  activeDays: {},   // 打卡日历 { 'YYYY-MM-DD': true | 'freeze' }（freeze = 冻结卡保住的那天）
   userLevel: 'A1',  // 用户当前等级
   favExpr: [],      // 收藏的真实表达
   favSentences: [], // 收藏的每日一句 id
   shadowLog: [],    // 跟读评分记录 {date, score}
+  knownWords: {},   // 导入阅读已知词 {归一化词形: true}
+  importedTexts: [],// 最近导入文本 [{text, at}]
+  clozeStats: { done: 0, right: 0 },
+  clozeWrong: [],   // 挖空错词（映射不到词库 id）
+  favDialogues: [], // 收藏的短对话句子
+  reflexLog: [],    // 开口反射记录
+  diary: {},        // 写作日记 {date: {sentences, issues, xpAwarded}}
+  matchBest: null,  // 配对竞速最佳成绩
 };
 
 // 从旧版本迁移数据

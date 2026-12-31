@@ -158,6 +158,14 @@ const STATIC_INDEX = [
   { type: '功能', title: '间隔复习 SRS', route: '/srs' },
   { type: '功能', title: '真实表达', route: '/expressions' },
   { type: '功能', title: '学习路径 A1→C2', route: '/path' },
+  { type: '功能', title: '导入文本阅读', sub: '生词高亮 已知词量', route: '/import' },
+  { type: '功能', title: '短对话库', sub: '日常对话跟读', route: '/dialogues' },
+  { type: '功能', title: '句中挖空 Cloze', route: '/cloze' },
+  { type: '功能', title: '开口反射训练', route: '/reflex' },
+  { type: '功能', title: '错题修复课', route: '/repair' },
+  { type: '功能', title: '每日任务 XP 打卡冻结', route: '/quests' },
+  { type: '功能', title: '写作日记批改', route: '/diary' },
+  { type: '功能', title: '配对竞速 Match', route: '/match' },
 ];
 
 export function renderSearch() {
