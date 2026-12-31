@@ -5,6 +5,7 @@
 import { store } from '../store.js';
 import { router } from '../router.js';
 import { Icons } from '../icons.js';
+import { isImmersion, setImmersion } from '../immersion.js';
 
 export function render() {
   const app = document.getElementById('app');
@@ -55,6 +56,21 @@ export function render() {
         </div>
       </div>
       
+      <!-- 沉浸模式 -->
+      <div class="section-title">沉浸模式 · Modo de imersão</div>
+      <div class="card" style="margin-bottom: 24px">
+        <div style="padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <div>
+            <div style="font-weight: 500; margin-bottom: 4px">全葡语界面</div>
+            <div style="font-size: 13px; color: var(--c-muted)">开启后界面标签变葡语，中文释义模糊、点按才显示</div>
+          </div>
+          <button class="btn btn--ghost" id="immersion-toggle" aria-pressed="${isImmersion()}"
+            style="flex: none; min-width: 92px; ${isImmersion() ? 'background: var(--c-brand-soft); font-weight: 700' : ''}">
+            ${isImmersion() ? '已开启' : '已关闭'}
+          </button>
+        </div>
+      </div>
+
       <!-- 关于 -->
       <div class="section-title">关于</div>
       <div class="card" style="margin-bottom: 24px">
@@ -143,6 +159,15 @@ export function render() {
     });
   }
   
+  // 绑定沉浸模式开关（状态存 localStorage 'pt-immersion'，见 immersion.js）
+  const immersionBtn = document.getElementById('immersion-toggle');
+  if (immersionBtn) {
+    immersionBtn.addEventListener('click', () => {
+      setImmersion(!isImmersion());
+      render(); // 重新渲染，observer 会把新节点也译成葡语
+    });
+  }
+
   // 绑定每天学习数量
   document.querySelectorAll('.daily-count-btn').forEach(btn => {
     btn.addEventListener('click', () => {

@@ -8,6 +8,7 @@ import { router } from '../router.js';
 import { getRandomWords, getWordsByFilter } from '../data.js';
 import { playAudio } from '../audio.js';
 import { gradeWord } from '../srs.js';
+import { explainWrong, reasonForType } from '../explain.js';
 
 const TYPES = [
   { key: 'listen',  name: '听音选词',   desc: '听发音，选出听到的词', icon: '🔊' },
@@ -146,7 +147,7 @@ function renderQuestion() {
     </div>`;
     stage.innerHTML = shell(t, pct, body, word);
     if (type === 'listen') { $('pv-play').onclick = () => playAudio(word); playAudio(word); }
-    stage.querySelectorAll('.pv-option').forEach(b => b.onclick = () => judge(b.dataset.v === answer, answer, b));
+    stage.querySelectorAll('.pv-option').forEach(b => b.onclick = () => judge(b.dataset.v === answer, answer, b, b.dataset.v));
   } else if (type === 'spell' || type === 'dictate') {
     let prompt = '', answer = word.pt;
     if (type === 'spell') {
@@ -168,7 +169,7 @@ function renderQuestion() {
       </div>`;
     stage.innerHTML = shell(t, pct, body, word);
     if (type === 'dictate') { $('pv-play').onclick = () => playAudio(word); playAudio(word); }
-    const submit = () => judge(norm($('pv-input').value) === norm(answer), answer);
+    const submit = () => judge(norm($('pv-input').value) === norm(answer), answer, null, $('pv-input').value.trim());
     $('pv-submit').onclick = submit;
     $('pv-input').onkeydown = e => { if (e.key === 'Enter') submit(); };
     $('pv-input').focus();
@@ -191,12 +192,12 @@ function shell(t, pct, body, word) {
 }
 function syncStar(word) { $('pv-star').textContent = store.state.starred[word.id] ? '★' : '☆'; }
 
-function judge(correct, answer, btn) {
+function judge(correct, answer, btn, userAnswer = '') {
   if (answered) return;
   answered = true;
-  const { word } = queue[idx];
+  const { word, type } = queue[idx];
   if (correct) { score++; store.markLearned(word.id); gradeWord(word.id, 4); }
-  else { store.addWrong(word.id); gradeWord(word.id, 1); }
+  else { store.addWrong(word.id, reasonForType(type)); gradeWord(word.id, 1); }
   results.push({ word, correct });
   document.querySelectorAll('.pv-option').forEach(b => {
     b.disabled = true;
@@ -212,7 +213,8 @@ function judge(correct, answer, btn) {
         <span class="pv-tag">${esc(word.level || '')}</span>
       </div>
       <div class="pv-feedback__cn">${esc(word.cn)}</div>
-      <button class="btn btn--primary btn--block" id="pv-next">${idx + 1 >= queue.length ? '看结果' : '下一题 ›'}</button>
+      ${correct ? '' : explainWrong({ type, word, correct: answer, user: userAnswer })}
+      <button class="btn btn--primary btn--block" id="pv-next" style="margin-top:12px">${idx + 1 >= queue.length ? '看结果' : '下一题 ›'}</button>
     </div>`;
   $('pv-replay').onclick = () => playAudio(word);
   $('pv-next').onclick = () => { idx++; renderQuestion(); };

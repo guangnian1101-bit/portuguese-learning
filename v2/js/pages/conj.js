@@ -10,6 +10,7 @@ import { router } from '../router.js';
 import { store } from '../store.js';
 import { speak } from '../audio.js';
 import { ALL_VERBS, EXTRA_VERBS, CONJ_CORRECTIONS } from '../data/conj-data.js?v=37';
+import { explainWrong } from '../explain.js';
 
 const TENSES = [
   { id: 'presente',        label: '现在时',       cn: 'Presente do Indicativo',              desc: '现在经常性的动作或状态' },
@@ -752,7 +753,7 @@ function renderQuiz(app) {
   if (q.type === 'listen') speak(q.correct);
   if (q.type === 'input') document.getElementById('conj-input')?.focus();
 
-  function showResult(correct, note = '') {
+  function showResult(correct, note = '', userAnswer = '') {
     if (answered) return;
     answered = true;
     if (correct) score++;
@@ -789,6 +790,7 @@ function renderQuiz(app) {
       </div>
       <div style="font-size:14px; margin-top:10px">${esc(sentence)}</div>
       <div style="font-size:12px; color:var(--c-muted); margin-top:2px">${SENTENCE_CN[q.tense.id]}</div>
+      ${correct ? '' : explainWrong({ type: 'conj-' + q.type, verb: q.verb, verbCn: q.verbCn, tense: q.tense, pronoun: q.pronoun, pronounIdx: q.pronounIdx, form: q.correct, correct: q.type === 'identify' ? q.opts[q.ans] : q.correct, user: userAnswer, sourceTense: q.sourceTense })}
       ${isLast ? `
         <div style="margin-top:14px; font-size:18px; font-weight:700">完成！得分 ${score}/${quizList.length}</div>
         ${dailyMsg}
@@ -803,13 +805,13 @@ function renderQuiz(app) {
   window.__answerConj = (i) => {
     const btn = document.querySelector(`.conj-opt[data-i="${i}"]`);
     if (btn && i !== q.ans) btn.style.cssText += ';border-color:#f44336;color:#f44336';
-    showResult(i === q.ans);
+    showResult(i === q.ans, '', q.opts[i]);
   };
   window.__answerInput = () => {
     const val = document.getElementById('conj-input').value.trim().toLowerCase();
     const exact = val === q.correct.toLowerCase();
     const accentOnly = !exact && norm(val) === norm(q.correct);
-    showResult(exact || accentOnly, accentOnly ? '（注意重音符号）' : '');
+    showResult(exact || accentOnly, accentOnly ? '（注意重音符号）' : '', val);
   };
   window.__nextConj = () => { quizIdx++; render(); };
   window.__againConj = () => { buildQuiz(); render(); };

@@ -22,7 +22,8 @@ export async function render() {
     <div class="pv-chips" id="wrong-filters" style="margin-bottom:14px">
       ${REASONS.map(r => `<button class="pv-chip ${r === filter ? 'is-on' : ''}" data-r="${r}">${r}</button>`).join('')}
     </div>
-    <button class="btn btn--primary btn--block" style="margin-bottom:20px" id="wrong-start">🎯 专项重练（当前筛选）</button>
+    <button class="btn btn--primary btn--block" style="margin-bottom:10px" id="wrong-start">🎯 专项重练（当前筛选）</button>
+    <button class="btn btn--ghost btn--block" style="margin-bottom:20px" id="wrong-repair">🩹 错题修复课（规则讲解 + 同类题 10 道）</button>
     <div id="wrong-quiz"></div>
     <div id="wrong-list"><div class="empty-state"><div class="empty-state__icon">🎉</div>
       <div class="empty-state__title">太棒了！</div><div class="empty-state__desc">你还没有错词，继续保持！</div></div></div>
@@ -40,6 +41,7 @@ export async function render() {
     drawList();
   });
   document.getElementById('wrong-start').onclick = startQuiz;
+  document.getElementById('wrong-repair').onclick = () => router.navigate('/repair');
   await loadWrongList();
 }
 

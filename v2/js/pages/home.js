@@ -91,6 +91,14 @@ export function render() {
             ['/grammar-system','🧩 语法体系','A1–C2 语法地图'],
             ['/expressions','💬 真实表达','60+ 日常口语句'],
             ['/roots','🌱 词根类别','106 个词根词缀'],
+            ['/quests','🏆 每日任务','XP · 打卡冻结'],
+            ['/import','📥 导入阅读','粘贴文章查生词'],
+            ['/dialogues','🎬 短对话','14 篇日常对话'],
+            ['/cloze','🧩 句中挖空','语境记高频词'],
+            ['/reflex','⚡ 开口反射','提示-开口-评分'],
+            ['/repair','🩹 错题修复课','按错因补弱'],
+            ['/diary','✍️ 写作日记','每日3句批改'],
+            ['/match','⏱️ 配对竞速','60秒配对游戏'],
           ].map(([r,t,d])=>`<div class="card feature-card" style="text-align:center;cursor:pointer;padding:14px 6px" onclick="router.navigate('${r}')"><div style="font-weight:600">${t}</div><div style="font-size:12px;color:var(--c-muted)">${d}</div></div>`).join('')}
         </div>
       </div>
