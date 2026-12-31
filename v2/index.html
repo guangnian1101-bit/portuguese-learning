@@ -24,18 +24,31 @@
   </script>
 
   <!-- CSS -->
-  <link rel="stylesheet" href="css/tokens.css?v=17">
-  <link rel="stylesheet" href="css/base.css?v=17">
-  <link rel="stylesheet" href="css/components.css?v=23">
-  <link rel="stylesheet" href="css/preview.css?v=1">
-  <link rel="stylesheet" href="css/design.css?v=5">
-  <link rel="stylesheet" href="css/features.css?v=1">
+  <link rel="stylesheet" href="css/tokens.css?v=46">
+  <link rel="stylesheet" href="css/base.css?v=46">
+  <link rel="stylesheet" href="css/components.css?v=46">
+  <link rel="stylesheet" href="css/preview.css?v=46">
+  <link rel="stylesheet" href="css/design.css?v=46">
+  <link rel="stylesheet" href="css/features.css?v=46">
+  <link rel="stylesheet" href="css/polish.css?v=46">
 </head>
 <body>
   <div id="app"></div>
 
   <!-- JS Module -->
-  <script src="js/design.js?v=2" defer></script>
-  <script type="module" src="js/app.js?v=44"></script>
+  <script src="js/design.js?v=46" defer></script>
+  <script type="module" src="js/app.js?v=46"></script>
+  <script>
+    // 兜底：模块加载失败（如缓存不一致）时不留白屏
+    setTimeout(function(){
+      var app=document.getElementById('app');
+      if(app && !app.innerHTML.trim()){
+        app.innerHTML='<div style="padding:48px 24px;text-align:center;font-family:sans-serif">'
+          +'<h2>页面加载失败</h2><p>可能是缓存了旧版本，点下面按钮强制刷新。</p>'
+          +'<button onclick="location.replace(location.pathname+'?r='+Date.now()+location.hash)" '
+          +'style="padding:12px 24px;border-radius:999px;border:0;background:#5645d4;color:#fff;font-size:16px">强制刷新</button></div>';
+      }
+    },5000);
+  </script>
 </body>
 </html>
