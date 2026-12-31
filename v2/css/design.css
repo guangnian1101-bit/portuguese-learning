@@ -1,0 +1,122 @@
+/* design.css — awesome-design-md 设计层
+   来源: VoltAgent/awesome-design-md · Notion DESIGN.md(粉彩卡片/紫色CTA/圆角阶梯)
+         + Spotify DESIGN.md(胶囊按钮/绿色激励/重阴影/圆形播放键)
+   Duolingo 不在该库(404),故选此组合:活泼粉彩+进度激励,适合语言学习 */
+:root{
+  --d-primary:#5645d4; --d-primary-deep:#4534b3; --d-green:#1ed760; --d-green-deep:#1aae39;
+  --d-ink:#1a1a1a; --d-charcoal:#37352f; --d-slate:#5d5b54; --d-hairline:#e5e3df;
+  --d-canvas:#fff; --d-surface:#f6f5f4;
+  --d-tint-peach:#ffe8d4; --d-tint-rose:#fde0ec; --d-tint-mint:#d9f3e1;
+  --d-tint-lavender:#e6e0f5; --d-tint-sky:#dcecfa; --d-tint-yellow:#fef7d6; --d-tint-cream:#f8f5e8;
+  --d-r-sm:6px; --d-r-md:8px; --d-r-lg:12px; --d-r-xl:16px; --d-r-xxl:20px; --d-r-full:9999px;
+  --d-shadow:0 8px 24px rgba(0,0,0,.12); --d-shadow-sm:0 2px 8px rgba(0,0,0,.08);
+  --pv-brand:var(--d-primary); --pv-brand-2:#7b3ff2; --pv-accent:var(--d-green);
+  --pv-radius:var(--d-r-xxl); --pv-shadow:var(--d-shadow);
+}
+html.dark{
+  --d-ink:#fff; --d-charcoal:#e8e8e8; --d-slate:#b3b3b3; --d-hairline:#2a2a2a;
+  --d-canvas:#121212; --d-surface:#181818;
+  --d-tint-peach:#3a2a1e; --d-tint-rose:#3a1e2c; --d-tint-mint:#1e3a28;
+  --d-tint-lavender:#2c2440; --d-tint-sky:#1e2f40; --d-tint-yellow:#3a341e; --d-tint-cream:#2a2820;
+  --d-shadow:0 8px 24px rgba(0,0,0,.5);
+  --pv-brand:#8b7cf0; --pv-brand-2:#a78bfa;
+}
+body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+
+/* 页面切换过渡 */
+#app>*{animation:d-page-in .32s cubic-bezier(.22,1,.36,1) both}
+@keyframes d-page-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* 卡片:粉彩轮换+入场 stagger */
+.card{border-radius:var(--d-r-xl)!important;border:1px solid var(--d-hairline);
+  box-shadow:var(--d-shadow-sm);animation:d-card-in .45s cubic-bezier(.22,1,.36,1) both;
+  transition:transform .18s ease,box-shadow .18s ease}
+.card:nth-of-type(2){animation-delay:.05s}.card:nth-of-type(3){animation-delay:.1s}
+.card:nth-of-type(4){animation-delay:.15s}.card:nth-of-type(5){animation-delay:.2s}
+.card:nth-of-type(6){animation-delay:.25s}
+@keyframes d-card-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.feature-card:nth-child(6n+1){background:var(--d-tint-mint)}
+.feature-card:nth-child(6n+2){background:var(--d-tint-sky)}
+.feature-card:nth-child(6n+3){background:var(--d-tint-lavender)}
+.feature-card:nth-child(6n+4){background:var(--d-tint-peach)}
+.feature-card:nth-child(6n+5){background:var(--d-tint-rose)}
+.feature-card:nth-child(6n+6){background:var(--d-tint-yellow)}
+.card:active{transform:scale(.98)}
+@media(hover:hover){.card:hover{transform:translateY(-3px);box-shadow:var(--d-shadow)}}
+
+/* Hero:Notion深海军蓝+彩点 */
+.pv-hero{background:linear-gradient(135deg,#0a1530,#1a2a52 60%,#5645d4);border-radius:var(--d-r-xxl);
+  position:relative;overflow:hidden}
+.pv-hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:radial-gradient(circle at 85% 20%,#ff64c8 0 6px,transparent 7px),
+             radial-gradient(circle at 92% 55%,#f5d75e 0 5px,transparent 6px),
+             radial-gradient(circle at 78% 80%,#2a9d99 0 5px,transparent 6px),
+             radial-gradient(circle at 65% 15%,#1ed760 0 4px,transparent 5px)}
+.pv-hero__bar>div{background:linear-gradient(90deg,var(--d-green),#a3e635);
+  transition:width .8s cubic-bezier(.22,1,.36,1)}
+.pv-progress>div{background:linear-gradient(90deg,var(--d-primary),var(--d-green));
+  transition:width .6s cubic-bezier(.22,1,.36,1)}
+
+/* 按钮:Spotify胶囊+按压回弹 */
+.btn{border-radius:var(--d-r-full)!important;font-weight:700;letter-spacing:.14px;
+  transition:transform .12s ease,box-shadow .18s ease,background .18s ease}
+.btn--primary{background:var(--d-primary)!important;color:#fff;box-shadow:0 4px 0 var(--d-primary-deep)}
+.btn--primary:active{transform:translateY(3px) scale(.98);box-shadow:0 1px 0 var(--d-primary-deep)}
+.btn:active{transform:scale(.96)}
+@media(hover:hover){.btn:hover{transform:scale(1.03)}}
+.pv-chip{border-radius:var(--d-r-full);transition:all .18s ease}
+.pv-chip.is-on{background:var(--d-primary);border-color:var(--d-primary)}
+.pv-chip:active{transform:scale(.94)}
+
+/* 题型卡片粉彩 */
+.pv-type{border-radius:var(--d-r-xl);animation:d-card-in .45s both}
+.pv-type:nth-child(4n+1){background:var(--d-tint-mint)}
+.pv-type:nth-child(4n+2){background:var(--d-tint-sky)}
+.pv-type:nth-child(4n+3){background:var(--d-tint-lavender)}
+.pv-type:nth-child(4n+4){background:var(--d-tint-peach)}
+.pv-type:active{transform:scale(.96)}
+
+/* 答题选项:对=绿弹跳,错=红抖动 */
+.pv-option{border-radius:var(--d-r-lg);transition:all .15s ease}
+.pv-option:active:not(:disabled){transform:scale(.97)}
+.pv-option.is-right{border-color:var(--d-green-deep);background:var(--d-tint-mint);
+  animation:d-pop .45s cubic-bezier(.34,1.56,.64,1)}
+.pv-option.is-wrong{border-color:#e03131;background:var(--d-tint-rose);animation:d-shake .4s ease}
+@keyframes d-pop{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes d-shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}
+  40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.pv-feedback{animation:d-page-in .3s ease both;border-radius:var(--d-r-lg)}
+.pv-feedback.is-right{background:var(--d-tint-mint)}
+.pv-feedback.is-wrong{background:var(--d-tint-rose)}
+.pv-result__score{color:var(--d-primary);animation:d-pop .6s cubic-bezier(.34,1.56,.64,1)}
+
+/* 圆形音频键:Spotify播放键 */
+.pv-audio{background:var(--d-green);color:#000;box-shadow:0 8px 24px rgba(30,215,96,.4);
+  transition:transform .15s ease}
+.pv-audio:active{transform:scale(.92)}
+@media(hover:hover){.pv-audio:hover{transform:scale(1.06)}}
+
+/* 输入框 */
+.pv-input{border-radius:var(--d-r-lg)}
+.pv-input:focus{border-color:var(--d-primary);box-shadow:0 0 0 3px var(--d-tint-lavender)}
+
+/* 骨架屏/加载 */
+.pv-loading{position:relative;color:transparent!important}
+.pv-loading::after{content:"";position:absolute;inset:8px 15%;border-radius:var(--d-r-lg);
+  background:linear-gradient(100deg,var(--d-surface) 40%,var(--d-hairline) 50%,var(--d-surface) 60%);
+  background-size:200% 100%;animation:d-shimmer 1.2s infinite}
+@keyframes d-shimmer{from{background-position:180% 0}to{background-position:-20% 0}}
+
+/* 打卡庆祝 confetti(由 design.js 注入) */
+.d-confetti{position:fixed;inset:0;pointer-events:none;z-index:999;overflow:hidden}
+.d-confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;
+  animation:d-fall linear forwards}
+@keyframes d-fall{to{transform:translateY(105vh) rotate(720deg);opacity:.9}}
+
+/* 底部导航 */
+.tabbar,.bottom-nav{backdrop-filter:blur(14px);border-top:1px solid var(--d-hairline)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important}
+}
