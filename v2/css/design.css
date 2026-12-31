@@ -24,17 +24,17 @@ html.dark{
 body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
 
 /* 页面切换过渡 */
-#app>*{animation:d-page-in .32s cubic-bezier(.22,1,.36,1) both}
-@keyframes d-page-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#app>*{animation:d-page-in .18s ease-out both}
+@keyframes d-page-in{from{opacity:.55;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* 卡片:粉彩轮换+入场 stagger */
 .card{border-radius:var(--d-r-xl)!important;border:1px solid var(--d-hairline);
-  box-shadow:var(--d-shadow-sm);animation:d-card-in .45s cubic-bezier(.22,1,.36,1) both;
+  box-shadow:var(--d-shadow-sm);animation:d-card-in .28s ease-out both;
   transition:transform .18s ease,box-shadow .18s ease}
 .card:nth-of-type(2){animation-delay:.05s}.card:nth-of-type(3){animation-delay:.1s}
 .card:nth-of-type(4){animation-delay:.15s}.card:nth-of-type(5){animation-delay:.2s}
 .card:nth-of-type(6){animation-delay:.25s}
-@keyframes d-card-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes d-card-in{from{opacity:.5;transform:translateY(8px)}to{opacity:1;transform:none}}
 .feature-card:nth-child(6n+1){background:var(--d-tint-mint)}
 .feature-card:nth-child(6n+2){background:var(--d-tint-sky)}
 .feature-card:nth-child(6n+3){background:var(--d-tint-lavender)}
@@ -221,4 +221,14 @@ body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHe
 
 @media (prefers-reduced-motion:reduce){
   .tabbar__item,.card,.feature-card{transition:none!important}
+}
+
+/* 渲染瑕疵修复 */
+.pv-hero>*{position:relative;z-index:1}
+.pv-hero__row{padding-right:28px}
+.pv-chips{flex-wrap:wrap;overflow-x:visible}
+.pv-chip{white-space:nowrap}
+@media(min-width:1024px){
+  .pv-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .pv-type__desc{word-break:keep-all;overflow-wrap:break-word;line-height:1.6}
 }
