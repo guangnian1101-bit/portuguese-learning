@@ -40,15 +40,31 @@ class Store {
     this.emit();
   }
 
-  // 添加错词
-  addWrong(wordId) {
+  // 添加错词（reason: 拼写/词义/变位/听力，可选）
+  addWrong(wordId, reason) {
     const today = new Date().toISOString().slice(0, 10);
     if (!this.state.wrong[wordId]) {
       this.state.wrong[wordId] = { count: 0, last: null };
     }
     this.state.wrong[wordId].count += 1;
     this.state.wrong[wordId].last = today;
+    this.state.wrong[wordId].mastered = 0;
+    if (reason) this.state.wrong[wordId].reason = reason;
     this.emit();
+  }
+
+  // 设置错因标签
+  setWrongReason(wordId, reason) {
+    if (this.state.wrong[wordId]) { this.state.wrong[wordId].reason = reason; this.emit(); }
+  }
+
+  // 专项重练答对：连续掌握 2 次自动移出错词本，返回是否已移出
+  markWrongMastered(wordId) {
+    const w = this.state.wrong[wordId];
+    if (!w) return true;
+    w.mastered = (w.mastered || 0) + 1;
+    if (w.mastered >= 2) { delete this.state.wrong[wordId]; this.emit(); return true; }
+    this.emit(); return false;
   }
 
   // 移出错词

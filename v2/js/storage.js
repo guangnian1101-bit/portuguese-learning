@@ -24,6 +24,8 @@ const defaultState = {
   plan: null,       // 每日计划 { date, done: {key: true} }
   userLevel: 'A1',  // 用户当前等级
   favExpr: [],      // 收藏的真实表达
+  favSentences: [], // 收藏的每日一句 id
+  shadowLog: [],    // 跟读评分记录 {date, score}
 };
 
 // 从旧版本迁移数据
