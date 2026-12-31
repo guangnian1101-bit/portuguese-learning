@@ -428,15 +428,15 @@ function nomePairsHtml(x) {
   if (!meta) return '';
   return `<div style="display:flex;flex-direction:column;gap:8px;width:100%;box-sizing:border-box">
     ${meta.pairs.map(([base, baseCn, noun, nounCn]) => `
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1.2fr);gap:6px;align-items:start;width:100%;box-sizing:border-box">
+    <div style="display:grid;grid-template-columns:minmax(0,.9fr) 16px minmax(0,1.3fr);gap:5px;align-items:start;width:100%;box-sizing:border-box">
       <div style="min-width:0">
-        <div style="color:var(--c-ink);word-break:break-word">${esc(base)}</div>
+        <div style="color:var(--c-ink);overflow-wrap:anywhere;word-break:break-word">${esc(base)}</div>
         <div style="font-size:12px;color:var(--c-muted);line-height:1.45">${esc(baseCn)}</div>
       </div>
       <div aria-hidden="true" style="color:var(--c-muted);text-align:center;padding-top:1px">→</div>
       <button data-speak="${esc(noun)}" aria-label="朗读 ${esc(noun)}" title="点按朗读"
         style="min-width:0;text-align:left;background:none;border:none;padding:0;margin:0;font:inherit;cursor:pointer;color:var(--c-ink)">
-        <span style="font-weight:700;word-break:break-word">${esc(noun)}</span>
+        <span style="font-weight:700;overflow-wrap:anywhere;word-break:break-word">${esc(noun)}</span>
         <span aria-hidden="true" style="font-size:12px"> 🔊</span>
         <span style="display:block;font-size:12px;color:var(--c-muted);line-height:1.45">${esc(nounCn)}</span>
       </button>
@@ -620,8 +620,8 @@ function nomeTableHtml(items) {
   return `
   <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:0;overflow:hidden">
     <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;box-sizing:border-box">
-      <table style="width:100%;min-width:560px;border-collapse:collapse;table-layout:fixed;box-sizing:border-box">
-        <colgroup><col style="width:19%"><col style="width:19%"><col style="width:24%"><col style="width:38%"></colgroup>
+      <table style="width:100%;min-width:520px;border-collapse:collapse;table-layout:fixed;box-sizing:border-box">
+        <colgroup><col style="width:17%"><col style="width:17%"><col style="width:22%"><col style="width:44%"></colgroup>
         <thead><tr>
           <th style="${th}">词尾</th><th style="${th}">变化</th>
           <th style="${th}">含义</th><th style="${th}">例词对照（原词 → 名词，点名词朗读）</th>
@@ -632,13 +632,13 @@ function nomeTableHtml(items) {
           const meaning = x.m.replace(/（构成[^）]*）/g, '');
           return `<tr>
             <td style="${td}">
-              <div style="font-size:18px;font-weight:800;color:var(--c-ink);word-break:break-word">${esc(x.r)}</div>
+              <div style="font-size:18px;font-weight:800;color:var(--c-ink);overflow-wrap:anywhere;word-break:break-word">${esc(x.r)}</div>
               <div style="margin-top:5px"><span class="pv-tag">${esc(ORIGIN_LABEL[x.o])}</span></div>
               <button data-find="${esc(x.frag)}"
                 style="background:none;border:none;padding:6px 0 0;margin:0;font:inherit;font-size:13px;cursor:pointer;color:var(--pv-brand,#5645d4);text-align:left">
                 🔎 查含「${esc(x.frag)}」的词</button>
             </td>
-            <td style="${td}"><span style="font-size:14px;color:var(--c-ink);white-space:nowrap">${esc(meta.from)}</span></td>
+            <td style="${td}"><span style="font-size:14px;color:var(--c-ink);overflow-wrap:anywhere;word-break:break-word">${esc(meta.from)}</span></td>
             <td style="${td}">
               <div style="font-size:14px;line-height:1.6;color:var(--c-ink-secondary)">${esc(meaning)}</div>
               <details style="margin-top:6px">

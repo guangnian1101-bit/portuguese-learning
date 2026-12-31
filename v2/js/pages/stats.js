@@ -5,6 +5,7 @@
 import { store } from '../store.js';
 import { router } from '../router.js';
 import { Icons } from '../icons.js';
+import { loadWordsByLetter, getWordById } from '../data.js';
 
 export function render() {
   const app = document.getElementById('app');
@@ -58,6 +59,22 @@ export function render() {
         </div>
       </div>
       
+
+      <!-- 学习量/正确率/等级分布图表 -->
+      <div class="section-title">📊 近 7 / 30 天学习量</div>
+      <div class="card" style="margin-bottom:16px;padding:16px">
+        <div class="pv-chips" id="fx-range" style="margin-bottom:8px">
+          <button class="pv-chip is-on" data-days="7">近7天</button>
+          <button class="pv-chip" data-days="30">近30天</button>
+        </div>
+        <div id="fx-volume"></div>
+        <div class="fx-muted" id="fx-volume-sum"></div>
+      </div>
+      <div class="section-title">🎯 正确率</div>
+      <div class="card" style="margin-bottom:16px;padding:16px" id="fx-accuracy"></div>
+      <div class="section-title">🏷️ 已学词等级分布</div>
+      <div class="card" style="margin-bottom:24px;padding:16px" id="fx-levels"><span class="fx-muted">统计中…</span></div>
+
       <!-- 活动热力图 -->
       <div class="section-title">学习热力图（最近 12 周）</div>
       <div class="card" style="margin-bottom: 24px; padding: 16px; overflow-x: auto">
@@ -153,6 +170,80 @@ export function render() {
       </nav>
     </div>
   `;
+  initCharts(state);
+}
+
+
+// ---- 图表：学习量柱状 / 正确率条 / 等级分布 ----
+function dailySeries(learned, days) {
+  const counts = {};
+  Object.values(learned).forEach(d => counts[d] = (counts[d] || 0) + 1);
+  const out = [];
+  for (let i = days - 1; i >= 0; i--) {
+    const d = new Date(Date.now() - i * 86400000);
+    const key = d.toISOString().slice(0, 10);
+    out.push({ key, label: days <= 7 ? '日一二三四五六'[d.getDay()] : String(d.getDate()), count: counts[key] || 0 });
+  }
+  return out;
+}
+function drawVolume(state, days) {
+  const data = dailySeries(state.learned, days);
+  const max = Math.max(...data.map(d => d.count), 1);
+  document.getElementById('fx-volume').innerHTML =
+    '<div class="fx-bars">' + data.map(d =>
+      `<div class="fx-bar" title="${d.key}：${d.count} 词">${days <= 7 ? `<b>${d.count || ''}</b>` : ''}
+       <i style="height:${Math.max(3, d.count / max * 92)}px"></i><span>${d.label}</span></div>`).join('') + '</div>';
+  const sum = data.reduce((a, d) => a + d.count, 0);
+  document.getElementById('fx-volume-sum').textContent =
+    `近 ${days} 天共学 ${sum} 词 · 日均 ${(sum / days).toFixed(1)} 词`;
+}
+function hbar(label, pct, note) {
+  const color = pct >= 80 ? '#1a9e4b' : pct >= 60 ? '#e8890c' : '#e03131';
+  return `<div class="fx-hbar"><span>${label}</span>
+    <div class="fx-hbar__track"><div class="fx-hbar__fill" style="width:${pct}%;background:${color}"></div></div>
+    <span>${pct}% ${note || ''}</span></div>`;
+}
+function drawAccuracy(state) {
+  const rows = [];
+  const g = JSON.parse(localStorage.getItem('grammar_stats') || '{}');
+  let gt = 0, gc = 0;
+  Object.values(g).forEach(x => { gt += x.total || 0; gc += x.correct || 0; });
+  if (gt) rows.push(hbar('语法', Math.round(gc / gt * 100), `(${gc}/${gt})`));
+  const t = JSON.parse(localStorage.getItem('conj_tense_stats') || '{}');
+  let ct = 0, cc = 0;
+  Object.values(t).forEach(x => { ct += x.total || 0; cc += x.correct || 0; });
+  if (ct) rows.push(hbar('变位', Math.round(cc / ct * 100), `(${cc}/${ct})`));
+  const shadow = state.shadowLog || [];
+  if (shadow.length) rows.push(hbar('跟读', Math.round(shadow.reduce((a, x) => a + x.score, 0) / shadow.length), `(${shadow.length}次)`));
+  const learned = Object.keys(state.learned).length, wrong = Object.keys(state.wrong).length;
+  if (learned + wrong) rows.push(hbar('词汇', Math.round(learned / (learned + wrong) * 100), `(${learned}已学/${wrong}错词)`));
+  document.getElementById('fx-accuracy').innerHTML = rows.join('') ||
+    '<span class="fx-muted">还没有答题记录，做几道题后这里会显示各模块正确率。</span>';
+}
+async function drawLevels(state) {
+  const box = document.getElementById('fx-levels');
+  const ids = Object.keys(state.learned);
+  if (!ids.length) { box.innerHTML = '<span class="fx-muted">还没有已学单词，学起来后这里按 A1–C2 分布。</span>'; return; }
+  const letters = new Set();
+  for (const id of ids.slice(0, 400)) { const w = await getWordById(id); if (w?.letter) letters.add(w.letter); }
+  const levelOf = {};
+  await Promise.all([...letters].map(async l => {
+    (await loadWordsByLetter(l)).forEach(w => { if (w.level) levelOf[w.id] = w.level; });
+  }));
+  const dist = { A1:0, A2:0, B1:0, B2:0, C1:0, C2:0, 未分级:0 };
+  ids.forEach(id => { const lv = levelOf[id]; dist[lv in dist ? lv : '未分级']++; });
+  const max = Math.max(...Object.values(dist), 1);
+  box.innerHTML = Object.entries(dist).filter(([, n]) => n > 0).map(([lv, n]) =>
+    `<div class="fx-hbar"><span>${lv}</span><div class="fx-hbar__track">
+     <div class="fx-hbar__fill" style="width:${Math.round(n / max * 100)}%"></div></div>
+     <span>${n} 词</span></div>`).join('');
+}
+function initCharts(state) {
+  drawVolume(state, 7); drawAccuracy(state); drawLevels(state);
+  document.querySelectorAll('#fx-range .pv-chip').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#fx-range .pv-chip').forEach(x => x.classList.toggle('is-on', x === b));
+    drawVolume(state, Number(b.dataset.days));
+  });
 }
 
 // 计算变位打卡连续天数
