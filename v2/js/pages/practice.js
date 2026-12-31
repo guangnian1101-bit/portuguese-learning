@@ -3,12 +3,12 @@
 // 数据：现有 data/dict-*.json 字段 id/pt/cn/pos/cat/level，音频 ../audio/{id}.mp3（audio.js 已含 TTS 降级）
 // 联动：答错 store.addWrong（进错词本），答对 store.markLearned，收藏 store.toggleStar，完成 updateStreak
 
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { getRandomWords, getWordsByFilter } from '../data.js?v=46';
-import { playAudio } from '../audio.js?v=46';
-import { gradeWord } from '../srs.js?v=46';
-import { explainWrong, reasonForType } from '../explain.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { getRandomWords, getWordsByFilter } from '../data.js?v=47';
+import { playAudio } from '../audio.js?v=47';
+import { gradeWord } from '../srs.js?v=47';
+import { explainWrong, reasonForType } from '../explain.js?v=47';
 
 const TYPES = [
   { key: 'listen',  name: '听音选词',   desc: '听发音，选出听到的词', icon: '🔊' },

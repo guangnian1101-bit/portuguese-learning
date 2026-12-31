@@ -2,9 +2,9 @@
 // pages/home.js — 首页
 // ============================================
 
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons, iconAnimations } from '../icons.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons, iconAnimations } from '../icons.js?v=47';
 
 export function render() {
   const app = document.getElementById('app');
@@ -18,6 +18,9 @@ export function render() {
     style.textContent = iconAnimations;
     document.head.appendChild(style);
   }
+
+  let expanded = {};
+  try { expanded = JSON.parse(localStorage.getItem('pt-home-expanded') || '{}') || {}; } catch { expanded = {}; }
 
   app.innerHTML = `
     <div class="page container">
@@ -97,15 +100,28 @@ export function render() {
           ['/quests','🏆','每日任务','XP · 打卡冻结','var(--d-tint-lavender)'],
           ['/stats','📊','学习统计','进度与正确率','var(--d-tint-sky)'],
         ]],
-      ].map(([group, items]) => `
-        <h2 class="section-title">${group}</h2>
-        <div class="home-grid">
-          ${items.map(([r,icon,t,d,bg])=>`<button class="card feature-card" onclick="router.navigate('${r}')">
+      ].map(([group, items]) => {
+        const coreRoutes = {
+          '学习': ['/plan','/srs','/graded','/dialogues'],
+          '练习': ['/listening','/speaking','/grammar','/conj'],
+          '工具': ['/dict','/wrong','/fav','/stats'],
+        }[group] || [];
+        const core = coreRoutes.map(r => items.find(i => i[0] === r)).filter(Boolean);
+        const extra = items.filter(i => !coreRoutes.includes(i[0]));
+        const open = !!expanded[group];
+        const card = ([r,icon,t,d,bg])=>`<button class="card feature-card" onclick="router.navigate('${r}')">
             <span class="home-entry__icon" style="background:${bg}" aria-hidden="true">${icon}</span>
             <span class="home-entry__title">${t}</span>
             <span class="home-entry__desc">${d}</span>
-          </button>`).join('')}
-        </div>`).join('')}
+          </button>`;
+        return `
+        <div class="home-group-head">
+          <h2 class="section-title">${group}</h2>
+          <button class="home-expand" data-home-group="${group}" aria-expanded="${open}">${open ? '收起' : '展开全部'} <span aria-hidden="true">${open ? '▴' : '▾'}</span></button>
+        </div>
+        <div class="home-grid">${core.map(card).join('')}</div>
+        <div class="home-grid home-grid--extra" ${open ? '' : 'hidden'}>${extra.map(card).join('')}</div>`;
+      }).join('')}
 
       <!-- 底部 Tab Bar -->
       <nav class="tabbar">
@@ -132,4 +148,12 @@ export function render() {
       </nav>
     </div>
   `;
+  app.querySelectorAll('[data-home-group]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const g = btn.dataset.homeGroup;
+      expanded[g] = !expanded[g];
+      try { localStorage.setItem('pt-home-expanded', JSON.stringify(expanded)); } catch {}
+      render();
+    });
+  });
 }

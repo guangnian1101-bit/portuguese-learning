@@ -3,7 +3,7 @@
 // 标注阶段内学习顺序与前置关系，点击语法点展开详情。
 // 底部入口链到现有 /grammar 语法练习与 /conj 动词变位。
 
-import { router } from '../router.js?v=46';
+import { router } from '../router.js?v=47';
 
 // 数据字段：name 名称 / desc 一句话说明 / pt 例句葡语 / cn 例句中文
 //          detail 展开详情 / pre 前置（先掌握什么）

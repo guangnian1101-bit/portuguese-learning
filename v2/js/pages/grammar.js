@@ -2,7 +2,7 @@
 // pages/grammar.js — 语法学习（A1-C2）+ 练习
 // ============================================
 
-import { router } from '../router.js?v=46';
+import { router } from '../router.js?v=47';
 
 // 语法知识点数据库
 const GRAMMAR = [

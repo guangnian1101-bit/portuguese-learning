@@ -2,12 +2,12 @@
 // pages/learn.js — 单词学习页（翻卡 + 选择题 + 连线 三模式）
 // ============================================
 
-import { getRandomWords, getWordsByFilter } from '../data.js?v=46';
-import { playAudio } from '../audio.js?v=46';
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons } from '../icons.js?v=46';
-import { splitSyllables } from '../syllables.js?v=46';
+import { getRandomWords, getWordsByFilter } from '../data.js?v=47';
+import { playAudio } from '../audio.js?v=47';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons } from '../icons.js?v=47';
+import { splitSyllables } from '../syllables.js?v=47';
 
 // 学习状态
 let currentIndex = 0;

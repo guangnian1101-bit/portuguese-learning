@@ -2,11 +2,11 @@
 // pages/dict.js — 词典搜索页
 // ============================================
 
-import { searchWords } from '../data.js?v=46';
-import { playAudio } from '../audio.js?v=46';
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons } from '../icons.js?v=46';
+import { searchWords } from '../data.js?v=47';
+import { playAudio } from '../audio.js?v=47';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons } from '../icons.js?v=47';
 
 // 当前搜索结果
 let currentResults = [];

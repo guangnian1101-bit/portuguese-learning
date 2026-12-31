@@ -4,9 +4,9 @@
 // 收藏存 store.state.favExpr（表达 id 数组）
 // ============================================
 
-import { router } from '../router.js?v=46';
-import { speak } from '../audio.js?v=46';
-import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=47';
+import { speak } from '../audio.js?v=47';
+import { store } from '../store.js?v=47';
 
 // ---------- 分类 ----------
 const CATS = [

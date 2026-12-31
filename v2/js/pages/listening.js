@@ -6,10 +6,10 @@
 // 联动：认识/听写对 store.markLearned，不认识/听写错 store.addWrong，完成 updateStreak
 // ============================================
 
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { getRandomWords, getWordsByFilter } from '../data.js?v=46';
-import { playAudio } from '../audio.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { getRandomWords, getWordsByFilter } from '../data.js?v=47';
+import { playAudio } from '../audio.js?v=47';
 
 const LEVELS = ['全部', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const ROUND_SIZE = 10;

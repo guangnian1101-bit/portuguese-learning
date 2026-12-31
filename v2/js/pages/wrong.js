@@ -1,9 +1,9 @@
 // pages/wrong.js — 错词本（强化：按错误次数排序/错因标签/专项重练/掌握移出）
-import { playAudio } from '../audio.js?v=46';
-import { getWordById } from '../data.js?v=46';
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons } from '../icons.js?v=46';
+import { playAudio } from '../audio.js?v=47';
+import { getWordById } from '../data.js?v=47';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons } from '../icons.js?v=47';
 
 const REASONS = ['全部', '拼写', '词义', '变位', '听力', '未标记'];
 let wrongList = [], filter = '全部', quiz = null;

@@ -2,11 +2,11 @@
 // pages/fav.js — 收藏夹页
 // ============================================
 
-import { playAudio } from '../audio.js?v=46';
-import { getWordById } from '../data.js?v=46';
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons } from '../icons.js?v=46';
+import { playAudio } from '../audio.js?v=47';
+import { getWordById } from '../data.js?v=47';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons } from '../icons.js?v=47';
 
 // 收藏列表（带完整信息）
 let favList = [];

@@ -2,9 +2,9 @@
 // 流程：中文提示 → 倒计时 3 秒自己说 → 录音识别评分（features.scoreSpeech，pt-PT；
 // 不支持语音识别时降级为自评按钮）→ 播放标准音频 → 下一题。
 // hands-free 连播模式自动推进（可暂停）；得分存 store.state.reflexLog，XP 累加到 store.state.xp。
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { scoreSpeech } from '../features.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { scoreSpeech } from '../features.js?v=47';
 
 // 题库 [中文提示, 葡语答案, 场景, 等级]（原创，A1–B1）
 export const REFLEX_BANK = [

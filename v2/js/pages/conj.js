@@ -6,11 +6,11 @@
 // 错词本：localStorage conj_wrongbook（原有方式）；完成一轮 store.updateStreak()
 // ============================================
 
-import { router } from '../router.js?v=46';
-import { store } from '../store.js?v=46';
-import { speak } from '../audio.js?v=46';
-import { ALL_VERBS, EXTRA_VERBS, CONJ_CORRECTIONS } from '../data/conj-data.js?v=46';
-import { explainWrong } from '../explain.js?v=46';
+import { router } from '../router.js?v=47';
+import { store } from '../store.js?v=47';
+import { speak } from '../audio.js?v=47';
+import { ALL_VERBS, EXTRA_VERBS, CONJ_CORRECTIONS } from '../data/conj-data.js?v=47';
+import { explainWrong } from '../explain.js?v=47';
 
 const TENSES = [
   { id: 'presente',        label: '现在时',       cn: 'Presente do Indicativo',              desc: '现在经常性的动作或状态' },

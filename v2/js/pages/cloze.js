@@ -10,10 +10,10 @@
 //   答错且能按词形映射到词库 id 时 → store.addWrong(id, '词义'|'听力')
 // ============================================
 
-import { router } from '../router.js?v=46';
-import { store } from '../store.js?v=46';
-import { speak } from '../audio.js?v=46';
-import { loadWordsByLetter } from '../data.js?v=46';
+import { router } from '../router.js?v=47';
+import { store } from '../store.js?v=47';
+import { speak } from '../audio.js?v=47';
+import { loadWordsByLetter } from '../data.js?v=47';
 
 // [等级, 葡语句（___ 为空缺）, 中文, 答案, 答案释义, 干扰项×3]
 const BANK = [

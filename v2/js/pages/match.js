@@ -5,10 +5,10 @@
 // 词源：优先 data.js getRandomWords，失败/不足时用内置 72 高频词。
 // 最佳成绩 store.state.matchBest = { score, rounds, pairs, date }；XP 累加 store.state.xp
 // ============================================
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { speak } from '../audio.js?v=46';
-import { getRandomWords } from '../data.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { speak } from '../audio.js?v=47';
+import { getRandomWords } from '../data.js?v=47';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const shuffle = a => { const x = [...a]; for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };

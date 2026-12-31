@@ -2,10 +2,10 @@
 // 引擎：js/srs.js（另一组并行开发）接口 dueWords() / gradeWord(id, quality) / srsStats()
 // 流程：到期数总览 → 开始复习 → 正面葡语词 → 显示答案（中文 + 发音）→ 四档自评 → 下一张
 
-import { router } from '../router.js?v=46';
-import { getWordById } from '../data.js?v=46';
-import { playAudio } from '../audio.js?v=46';
-import { dueWords, gradeWord, srsStats } from '../srs.js?v=46';
+import { router } from '../router.js?v=47';
+import { getWordById } from '../data.js?v=47';
+import { playAudio } from '../audio.js?v=47';
+import { dueWords, gradeWord, srsStats } from '../srs.js?v=47';
 
 // 自评四档 → SM-2 quality
 const GRADES = [

@@ -2,10 +2,10 @@
 // pages/stats.js — 学习统计页
 // ============================================
 
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons } from '../icons.js?v=46';
-import { loadWordsByLetter, getWordById } from '../data.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons } from '../icons.js?v=47';
+import { loadWordsByLetter, getWordById } from '../data.js?v=47';
 
 export function render() {
   const app = document.getElementById('app');

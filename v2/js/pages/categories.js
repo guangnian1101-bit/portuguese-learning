@@ -2,9 +2,9 @@
 // pages/categories.js — 单词分类页
 // ============================================
 
-import { store } from '../store.js?v=46';
-import { router } from '../router.js?v=46';
-import { Icons } from '../icons.js?v=46';
+import { store } from '../store.js?v=47';
+import { router } from '../router.js?v=47';
+import { Icons } from '../icons.js?v=47';
 
 // 分类数据
 const CATEGORIES = {
