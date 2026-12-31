@@ -12,6 +12,7 @@
   --d-shadow:0 8px 24px rgba(0,0,0,.12); --d-shadow-sm:0 2px 8px rgba(0,0,0,.08);
   --pv-brand:var(--d-primary); --pv-brand-2:#7b3ff2; --pv-accent:var(--d-green);
   --pv-radius:var(--d-r-xxl); --pv-shadow:var(--d-shadow);
+  --d-sidebar-w:232px; --d-sidebar-w-collapsed:64px;
 }
 html.dark{
   --d-ink:#fff; --d-charcoal:#e8e8e8; --d-slate:#b3b3b3; --d-hairline:#2a2a2a;
@@ -126,11 +127,17 @@ body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHe
    方案:纯CSS,底部tabbar变左侧边栏,不动路由/JS
    ============================================ */
 @media (min-width:1024px){
-  body{padding-bottom:48px;padding-left:232px}
+  body{padding-bottom:48px;padding-left:0}
+  /* 主内容避让固定侧栏,收起时同步左移 */
+  #app{margin-left:var(--d-sidebar-w);
+    transition:margin-left .28s cubic-bezier(.22,1,.36,1)}
+  html.d-sidebar-collapsed #app{margin-left:var(--d-sidebar-w-collapsed)}
   .container{max-width:1200px;padding:0 40px}
   .pv-page{padding-bottom:48px}
 
-  /* 左侧边栏导航 */
+  /* 页内 tabbar 桌面隐藏:改由 design.js 注入的全局 .d-sidebar 承担
+     (在 #app 之外,fixed 不受转场 transform 影响,所有页面一致) */
+  .tabbar{display:none!important}
   .tabbar{left:0;right:auto;top:0;bottom:0;width:232px;
     display:flex;flex-direction:column;justify-content:flex-start;gap:6px;
     padding:96px 16px 24px;border-top:none;border-right:1px solid var(--d-hairline);
@@ -208,7 +215,8 @@ body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHe
 
 /* 大屏 ≥1440px */
 @media (min-width:1440px){
-  body{padding-left:264px}
+  :root{--d-sidebar-w:264px}
+  body{padding-left:0}
   .tabbar{width:264px;padding-left:20px;padding-right:20px}
   .container{max-width:1280px;padding:0 56px}
   .container div[style*="grid-template-columns: 1fr 1fr"],
@@ -231,4 +239,99 @@ body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHe
 @media(min-width:1024px){
   .pv-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
   .pv-type__desc{word-break:keep-all;overflow-wrap:break-word;line-height:1.6}
+}
+
+/* ============================================
+   全局侧边栏 .d-sidebar(design.js 注入 body,#app 之外)
+   桌面 fixed 固定不随滚动;移动端隐藏,底部 tabbar 不变
+   ============================================ */
+.d-sidebar{display:none}
+@media (min-width:1024px){
+  .d-sidebar{position:fixed;left:0;top:0;bottom:0;z-index:60;
+    width:var(--d-sidebar-w);display:flex;flex-direction:column;gap:6px;
+    padding:28px 14px 20px;background:var(--d-canvas);
+    border-right:1px solid var(--d-hairline);overflow:hidden;
+    transition:width .28s cubic-bezier(.22,1,.36,1)}
+  html.d-sidebar-collapsed .d-sidebar{width:var(--d-sidebar-w-collapsed)}
+  .d-sidebar__brand{display:flex;align-items:center;gap:10px;
+    padding:0 12px 22px;min-height:56px}
+  .d-sidebar__flag{font-size:26px;line-height:1;flex:0 0 auto}
+  .d-sidebar__brand-text{font-size:19px;font-weight:800;line-height:1.3;color:var(--d-ink)}
+  .d-sidebar__item{display:flex;align-items:center;gap:14px;width:100%;
+    padding:13px 14px;font-size:16px;font-weight:600;text-align:left;
+    border-radius:var(--d-r-full);color:var(--d-slate);white-space:nowrap;
+    transition:background .15s ease,color .15s ease,transform .15s ease,padding .28s cubic-bezier(.22,1,.36,1)}
+  .d-sidebar__item svg{width:24px;height:24px;flex:0 0 auto}
+  .d-sidebar__item:hover{background:var(--d-surface);color:var(--d-ink);transform:translateX(2px)}
+  .d-sidebar__item:active{transform:scale(.97)}
+  .d-sidebar__item.is-active{background:var(--d-tint-lavender);color:var(--d-primary)}
+  .d-sidebar__label{opacity:1;transform:none;
+    transition:opacity .18s ease,transform .28s cubic-bezier(.22,1,.36,1)}
+  .d-sidebar__toggle{margin-top:auto;border-top:1px solid var(--d-hairline);
+    border-radius:0;padding-top:16px}
+  .d-sidebar__toggle svg{transition:transform .28s cubic-bezier(.22,1,.36,1)}
+  /* 收起:64px 窄图标栏,只留图标 */
+  html.d-sidebar-collapsed .d-sidebar__item{padding-left:6px;padding-right:6px;gap:0}
+  html.d-sidebar-collapsed .d-sidebar__item:hover{transform:none}
+  html.d-sidebar-collapsed .d-sidebar__brand{padding-left:5px;padding-right:5px;gap:0}
+  html.d-sidebar-collapsed .d-sidebar__label{opacity:0;transform:translateX(-8px);
+    pointer-events:none}
+  html.d-sidebar-collapsed .d-sidebar__toggle svg{transform:rotate(180deg)}
+}
+
+/* ============================================
+   动态交互补强(只用 transform/opacity,除进度条 width)
+   ============================================ */
+/* 页面转场:略放大位移+淡入(覆盖上方 .18s 版) */
+#app>*{animation:d-page-in .26s cubic-bezier(.22,1,.36,1) both}
+@keyframes d-page-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* 网格/选项入场 stagger */
+.pv-grid>*,.pv-options>*{animation:d-card-in .32s ease-out both}
+.pv-grid>*:nth-child(2),.pv-options>*:nth-child(2){animation-delay:.05s}
+.pv-grid>*:nth-child(3),.pv-options>*:nth-child(3){animation-delay:.1s}
+.pv-grid>*:nth-child(4),.pv-options>*:nth-child(4){animation-delay:.15s}
+.pv-grid>*:nth-child(5){animation-delay:.2s}
+.pv-grid>*:nth-child(6){animation-delay:.25s}
+.pv-grid>*:nth-child(7){animation-delay:.3s}
+.pv-grid>*:nth-child(8){animation-delay:.35s}
+
+/* 卡片 hover/按压补强 */
+.feature-card,.pv-type,.word-item{transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+@media(hover:hover){
+  .feature-card:hover,.pv-type:hover{transform:translateY(-3px);box-shadow:var(--d-shadow)}
+  .pv-option:hover:not(:disabled){transform:translateY(-2px);box-shadow:var(--d-shadow-sm)}
+}
+.feature-card:active,.word-item:active{transform:scale(.98)}
+.icon-btn{transition:transform .12s ease,background .18s ease}
+.icon-btn:active{transform:scale(.9)}
+
+/* 答题反馈:覆盖新页面类名(pv-option/pv-feedback/quiz-option 工具类) */
+button.is-right,.pv-option.is-right{animation:d-pop .45s cubic-bezier(.34,1.56,.64,1)}
+button.is-wrong,.pv-option.is-wrong{animation:d-shake .4s ease}
+.pv-feedback.is-right{animation:d-pop .45s cubic-bezier(.34,1.56,.64,1)}
+.pv-feedback.is-wrong{animation:d-shake .4s ease}
+.d-anim-pop{animation:d-pop .45s cubic-bezier(.34,1.56,.64,1)}
+.d-anim-shake{animation:d-shake .4s ease}
+
+/* 进度条:渐变+流光 */
+.progress__bar{background:linear-gradient(90deg,var(--d-primary),var(--d-green));
+  transition:width .6s cubic-bezier(.22,1,.36,1)}
+.pv-progress>div,.pv-hero__bar>div,.progress__bar{position:relative;overflow:hidden}
+.pv-progress>div::after,.pv-hero__bar>div::after,.progress__bar::after{content:"";
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+  transform:translateX(-100%);animation:d-sheen 2.2s ease-in-out infinite}
+@keyframes d-sheen{0%{transform:translateX(-100%)}55%,100%{transform:translateX(100%)}}
+
+/* 按钮涟漪(design.js 注入 .d-ripple) */
+.btn,.pv-chip,.pv-option{position:relative;overflow:hidden}
+.d-ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.22;
+  pointer-events:none;transform:scale(0);animation:d-ripple .55s ease-out forwards}
+@keyframes d-ripple{to{transform:scale(1);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){
+  .d-sidebar,#app,.d-sidebar__item,.d-sidebar__label,.d-sidebar__toggle svg{transition:none!important}
+  .d-ripple{display:none!important}
+  .pv-progress>div::after,.pv-hero__bar>div::after,.progress__bar::after{animation:none!important}
 }
