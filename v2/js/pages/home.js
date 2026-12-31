@@ -109,6 +109,7 @@ export function render() {
             ['/graded','📖 分级阅读','A1–B2 短文'],
             ['/grammar-system','🧩 语法体系','A1–C2 语法地图'],
             ['/expressions','💬 真实表达','60+ 日常口语句'],
+            ['/roots','🌱 词根类别','76 个词根词缀'],
           ].map(([r,t,d])=>`<div class="card feature-card" style="text-align:center;cursor:pointer;padding:14px 6px" onclick="router.navigate('${r}')"><div style="font-weight:600">${t}</div><div style="font-size:12px;color:var(--c-muted)">${d}</div></div>`).join('')}
         </div>
       </div>
