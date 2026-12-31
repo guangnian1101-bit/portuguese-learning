@@ -120,3 +120,105 @@ body{font-family:"Notion Sans",Inter,-apple-system,"PingFang SC","Microsoft YaHe
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
     transition-duration:.01ms!important}
 }
+
+/* ============================================
+   桌面端适配(≥1024px),移动端保持不变
+   方案:纯CSS,底部tabbar变左侧边栏,不动路由/JS
+   ============================================ */
+@media (min-width:1024px){
+  body{padding-bottom:48px;padding-left:232px}
+  .container{max-width:1200px;padding:0 40px}
+  .pv-page{padding-bottom:48px}
+
+  /* 左侧边栏导航 */
+  .tabbar{left:0;right:auto;top:0;bottom:0;width:232px;
+    display:flex;flex-direction:column;justify-content:flex-start;gap:6px;
+    padding:96px 16px 24px;border-top:none;border-right:1px solid var(--d-hairline);
+    background:var(--d-canvas)}
+  .tabbar::before{content:"🇵🇹 Aprender\A Português";white-space:pre-line;
+    position:absolute;top:28px;left:24px;font-size:20px;font-weight:800;
+    line-height:1.35;color:var(--d-ink)}
+  .tabbar__item{flex-direction:row;justify-content:flex-start;gap:14px;
+    padding:13px 16px;font-size:16px;font-weight:600;border-radius:var(--d-r-full);
+    color:var(--d-slate);text-align:left;transition:background .15s,color .15s}
+  .tabbar__item svg{width:24px;height:24px;flex:0 0 auto}
+  .tabbar__item:hover{background:var(--d-surface);color:var(--d-ink)}
+  .tabbar__item.is-active{background:var(--d-tint-lavender);color:var(--d-primary)}
+
+  /* 标题与Hero拉宽 */
+  h1{font-size:2.25rem}
+  .pv-head{margin:32px 0 20px}
+  .pv-head h1{font-size:32px}
+  .pv-hero{padding:36px 40px;border-radius:28px;margin-bottom:24px}
+  .pv-hero__big{font-size:48px}
+  .pv-hero__label{font-size:15px}
+  .pv-hero__sub{font-size:15px}
+
+  /* 功能卡片多列:覆盖页面内联2列网格 */
+  .container div[style*="grid-template-columns: 1fr 1fr"],
+  .container div[style*="grid-template-columns:1fr 1fr"]{
+    grid-template-columns:repeat(3,1fr)!important;gap:16px!important}
+  .container div[style*="grid-template-columns: 1fr 1fr 1fr"]{
+    grid-template-columns:repeat(4,1fr)!important}
+  .feature-card{padding:26px 14px!important}
+  .pv-grid{grid-template-columns:repeat(4,1fr);gap:16px}
+  .pv-type{padding:22px}
+  .pv-type__icon{font-size:32px}
+  .pv-type__name{font-size:18px}
+
+  /* 答题区限宽居中,选项双列 */
+  .pv-card{max-width:760px;margin-left:auto;margin-right:auto;padding:32px}
+  .pv-options{grid-template-columns:1fr 1fr;gap:16px}
+  .pv-option{padding:20px 16px;font-size:18px}
+  .pv-prompt-pt{font-size:44px}
+  .pv-prompt-cn{font-size:30px}
+  .flip-container{max-width:640px;margin-left:auto;margin-right:auto;height:min(52vh,440px)}
+  .btn--block{max-width:520px;margin-left:auto;margin-right:auto;display:flex}
+
+  /* 词典/列表双列 */
+  .word-item{padding:16px 18px}
+  .container:has(.word-item) .word-item{display:inline-flex;width:calc(50% - 6px);
+    margin-right:8px;vertical-align:top}
+  .container:has(.word-item) .word-item:nth-of-type(even){margin-right:0}
+
+  /* 阅读正文限宽 */
+  .gr-word{cursor:pointer}
+  .pv-card p,.card p{line-height:1.85}
+
+  /* chips不横滑,自然换行 */
+  .pv-chips{flex-wrap:wrap;overflow:visible}
+  .pv-chip{padding:9px 20px;font-size:15px}
+
+  /* hover与键盘焦点 */
+  .card[onclick]:hover,.feature-card:hover{transform:translateY(-4px);box-shadow:var(--d-shadow)}
+  .word-item:hover{background:var(--d-surface)}
+  .pv-chip:hover{border-color:var(--d-primary);color:var(--d-primary)}
+  .pv-chip.is-on:hover{color:#fff}
+  :focus-visible{outline:3px solid var(--d-primary);outline-offset:2px;border-radius:8px}
+  .pv-input:focus-visible{outline:none}
+
+  /* 滚动条 */
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-track{background:transparent}
+  ::-webkit-scrollbar-thumb{background:var(--d-hairline);border-radius:99px;
+    border:2px solid var(--c-bg)}
+  ::-webkit-scrollbar-thumb:hover{background:var(--d-slate)}
+  html{scrollbar-width:thin;scrollbar-color:var(--d-hairline) transparent}
+}
+
+/* 大屏 ≥1440px */
+@media (min-width:1440px){
+  body{padding-left:264px}
+  .tabbar{width:264px;padding-left:20px;padding-right:20px}
+  .container{max-width:1280px;padding:0 56px}
+  .container div[style*="grid-template-columns: 1fr 1fr"],
+  .container div[style*="grid-template-columns:1fr 1fr"]{
+    grid-template-columns:repeat(4,1fr)!important}
+  .pv-hero{padding:44px 52px}
+  .pv-hero__big{font-size:56px}
+  h1{font-size:2.5rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .tabbar__item,.card,.feature-card{transition:none!important}
+}
