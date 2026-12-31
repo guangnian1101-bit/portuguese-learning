@@ -16,6 +16,9 @@
           var m = document.querySelector('meta[name="theme-color"]');
           if (m) m.setAttribute('content', '#121212');
         }
+        if (localStorage.getItem('pt-sidebar-collapsed') === '1') {
+          document.documentElement.classList.add('d-sidebar-collapsed');
+        }
       } catch (e) {}
     })();
   </script>
@@ -25,13 +28,13 @@
   <link rel="stylesheet" href="css/base.css?v=17">
   <link rel="stylesheet" href="css/components.css?v=23">
   <link rel="stylesheet" href="css/preview.css?v=1">
-  <link rel="stylesheet" href="css/design.css?v=3">
+  <link rel="stylesheet" href="css/design.css?v=4">
 </head>
 <body>
   <div id="app"></div>
 
   <!-- JS Module -->
-  <script src="js/design.js?v=1" defer></script>
-  <script type="module" src="js/app.js?v=41"></script>
+  <script src="js/design.js?v=2" defer></script>
+  <script type="module" src="js/app.js?v=42"></script>
 </body>
 </html>
