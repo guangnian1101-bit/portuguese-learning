@@ -26,6 +26,7 @@ import { render as renderSpeaking } from './pages/speaking.js?v=1';
 import { render as renderGraded } from './pages/graded.js?v=1';
 import { render as renderGrammarSystem } from './pages/grammar-system.js?v=1';
 import { render as renderExpressions } from './pages/expressions.js?v=1';
+import { render as renderRoots } from './pages/roots.js?v=1';
 
 // 注册路由
 router.register('/', () => renderHome());
@@ -50,6 +51,7 @@ router.register('/speaking', () => renderSpeaking());
 router.register('/graded', () => renderGraded());
 router.register('/grammar-system', () => renderGrammarSystem());
 router.register('/expressions', () => renderExpressions());
+router.register('/roots', () => renderRoots());
 
 // 暴露到全局
 window.router = router;
