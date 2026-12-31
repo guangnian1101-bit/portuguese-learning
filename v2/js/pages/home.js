@@ -50,25 +50,6 @@ export function render() {
       </div>
       <div style="margin-bottom: 24px"></div>
 
-      <!-- 打卡卡片 -->
-      <div class="card" style="margin-bottom: 16px">
-        <div style="display: flex; justify-content: space-between; align-items: center">
-          <div>
-            <div style="font-size: 14px; color: var(--c-muted)">连续打卡</div>
-            <div style="display: flex; align-items: center; gap: 8px; margin-top: 4px">
-              <span style="width: 28px; height: 28px; color: #ff9800">${Icons.flame}</span>
-              <span style="font-size: 28px; font-weight: 700">${state.streak} 天</span>
-            </div>
-          </div>
-          <div style="text-align: right">
-            <div style="font-size: 14px; color: var(--c-muted)">已学单词</div>
-            <div style="font-size: 28px; font-weight: 700; margin-top: 4px">
-              ${store.learnedCount}
-            </div>
-          </div>
-        </div>
-      </div>
-
       <!-- 进度 Hero（改进版） -->
       <div class="pv-hero">
         <div class="pv-hero__row">
