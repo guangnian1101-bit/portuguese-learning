@@ -5,9 +5,9 @@
 // 完成场景 store.updateStreak()。场景用词为欧洲葡语（tu 形、autocarro、telemóvel、sumo、ementa…）。
 // ============================================
 
-import { store } from '../store.js';
-import { router } from '../router.js';
-import { speak } from '../audio.js';
+import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=46';
+import { speak } from '../audio.js?v=46';
 
 // 每轮：them 对方的话；options 三个回复（good=自然得体，fb=选后反馈）；
 // keys 自由输入判定关键词（忽略重音大小写，含任一算通过）；参考句取第一个 good 选项。

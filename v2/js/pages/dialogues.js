@@ -2,10 +2,10 @@
 // 14 篇原创欧葡日常对话：逐句葡中对照（可开关）/ 逐句 speak / 整篇连播 / 跟读评分（features.shadowPanel）
 // 挖空模式（隐藏关键词点击显示）/ 收藏句子 store.state.favDialogues [{dialogueId,lineIdx,pt,cn}]
 // 收藏句音频复习：连续播放 / 暂停 / 下一句 / 停止 / 循环
-import { store } from '../store.js';
-import { router } from '../router.js';
-import { speak } from '../audio.js';
-import { shadowPanel } from '../features.js';
+import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=46';
+import { speak } from '../audio.js?v=46';
+import { shadowPanel } from '../features.js?v=46';
 
 // lines: [角色下标, 葡语, 中文, 挖空关键词（须为葡语句中原文）]
 export const DIALOGUES = [

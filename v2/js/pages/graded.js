@@ -4,9 +4,9 @@
 // 逐句 🔊 TTS · 点词查词库 · 生词表 · 理解题
 // ============================================
 
-import { router } from '../router.js';
-import { searchWords } from '../data.js';
-import { speak } from '../audio.js';
+import { router } from '../router.js?v=46';
+import { searchWords } from '../data.js?v=46';
+import { speak } from '../audio.js?v=46';
 
 // ---------- 内容（原创，欧洲葡萄牙语） ----------
 // sentences: { pt, cn, para } 双行对照（para=段落号）；vocab: { pt, cn, pos }；

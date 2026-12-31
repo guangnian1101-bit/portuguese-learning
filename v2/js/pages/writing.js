@@ -2,7 +2,7 @@
 // pages/writing.js — 写作练习（中译葡句子）
 // ============================================
 
-import { router } from '../router.js';
+import { router } from '../router.js?v=46';
 
 const SENTENCES = [
   {

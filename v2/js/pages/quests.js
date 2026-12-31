@@ -2,13 +2,13 @@
 // 逻辑在 js/gamify.js（任务/XP/冻结/日历）与 js/srs.js（exportAnkiCSV）；
 // 本页只做展示与手动标记完成。路由注册由 app.js 负责（不在本文件内）。
 
-import { router } from '../router.js';
-import { store } from '../store.js';
+import { router } from '../router.js?v=46';
+import { store } from '../store.js?v=46';
 import {
   ensureGamify, todayQuests, completeQuest, checkStreakFreeze,
   levelInfo, freezeInfo, calendarDays,
-} from '../gamify.js';
-import { exportAnkiCSV, srsStats } from '../srs.js';
+} from '../gamify.js?v=46';
+import { exportAnkiCSV, srsStats } from '../srs.js?v=46';
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

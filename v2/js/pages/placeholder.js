@@ -2,7 +2,7 @@
 // pages/placeholder.js — 占位页面（建设中）
 // ============================================
 
-import { router } from '../router.js';
+import { router } from '../router.js?v=46';
 
 export function render(title, icon) {
   const app = document.getElementById('app');

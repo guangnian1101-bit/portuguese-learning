@@ -6,11 +6,11 @@
 // 无错词时：引导去练习 + 示例模式（随机词演示，不写入错词本）
 // 注：变位错因的词条来自词典错词本（store）；conj 页自身的变位错词本在 localStorage conj_wrongbook，不在此聚合。
 
-import { store } from '../store.js';
-import { router } from '../router.js';
-import { getWordById, loadWordsByLetter, getRandomWords } from '../data.js';
-import { playAudio } from '../audio.js';
-import { explainWrong, explainReason } from '../explain.js';
+import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=46';
+import { getWordById, loadWordsByLetter, getRandomWords } from '../data.js?v=46';
+import { playAudio } from '../audio.js?v=46';
+import { explainWrong, explainReason } from '../explain.js?v=46';
 
 const REASON_ORDER = ['拼写', '词义', '变位', '听力', '未分类'];
 const REASON_ICON = { '拼写': '✏️', '词义': '📖', '变位': '🔄', '听力': '🎧', '未分类': '🗂️' };

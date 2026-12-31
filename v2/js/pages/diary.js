@@ -4,9 +4,9 @@
 // 历史存 store.state.diary = { 'YYYY-MM-DD': { sentences:[], issues:[], xpAwarded } }
 // XP 累加到 store.state.xp（每句 10 分，零错误奖励 15，同日重存只补差额）
 // ============================================
-import { store } from '../store.js';
-import { router } from '../router.js';
-import { speak } from '../audio.js';
+import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=46';
+import { speak } from '../audio.js?v=46';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const today = () => new Date().toISOString().slice(0, 10);

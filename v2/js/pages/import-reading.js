@@ -8,10 +8,10 @@
 // 本地预览只有 dict-a.json 样本分片，查不到的词标为未知，不报错。
 // ============================================
 
-import { router } from '../router.js';
-import { store } from '../store.js';
-import { speak } from '../audio.js';
-import { loadWordsByLetter } from '../data.js';
+import { router } from '../router.js?v=46';
+import { store } from '../store.js?v=46';
+import { speak } from '../audio.js?v=46';
+import { loadWordsByLetter } from '../data.js?v=46';
 
 const EXAMPLE = `No sábado de manhã, acordei cedo e fui passear pelas ruas antigas de Sintra. O ar estava fresco e cheirava a pinheiros depois da chuva da noite anterior. Comprei um café numa pastelaria pequena, onde a empregada me cumprimentou com um sorriso e perguntou se eu queria também um pastel de nata ainda quente.
 

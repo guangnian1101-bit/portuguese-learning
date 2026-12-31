@@ -4,10 +4,10 @@
 // 例词均选自本站词库真实词条；答错进错词本（store.addWrong）
 // ============================================
 
-import { router } from '../router.js';
-import { store } from '../store.js';
-import { speak, playAudio } from '../audio.js';
-import { loadWordsByLetter } from '../data.js';
+import { router } from '../router.js?v=46';
+import { store } from '../store.js?v=46';
+import { speak, playAudio } from '../audio.js?v=46';
+import { loadWordsByLetter } from '../data.js?v=46';
 
 // ---------- 分类 ----------
 const ORIGINS = [

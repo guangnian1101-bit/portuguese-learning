@@ -2,10 +2,10 @@
 // pages/daily.js — 每日必背单词（当天固定 20 个日常词）
 // ============================================
 
-import { loadWordsByLetter } from '../data.js';
-import { playAudio } from '../audio.js';
-import { store } from '../store.js';
-import { router } from '../router.js';
+import { loadWordsByLetter } from '../data.js?v=46';
+import { playAudio } from '../audio.js?v=46';
+import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=46';
 
 const PICK_COUNT = 20;
 const STORAGE_KEY = 'pt-learn-v2.daily-picks.v2';

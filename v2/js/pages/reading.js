@@ -2,7 +2,7 @@
 // pages/reading.js — 阅读练习
 // ============================================
 
-import { router } from '../router.js';
+import { router } from '../router.js?v=46';
 
 const READINGS = [
   {

@@ -3,8 +3,8 @@
 // 进度按 store.learnedCount 对各阶段累计词汇量估算
 // ============================================
 
-import { router } from '../router.js';
-import { store } from '../store.js';
+import { router } from '../router.js?v=46';
+import { store } from '../store.js?v=46';
 
 const STAGES = [
   {

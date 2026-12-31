@@ -2,10 +2,10 @@
 // pages/settings.js — 设置页
 // ============================================
 
-import { store } from '../store.js';
-import { router } from '../router.js';
-import { Icons } from '../icons.js';
-import { isImmersion, setImmersion } from '../immersion.js';
+import { store } from '../store.js?v=46';
+import { router } from '../router.js?v=46';
+import { Icons } from '../icons.js?v=46';
+import { isImmersion, setImmersion } from '../immersion.js?v=46';
 
 export function render() {
   const app = document.getElementById('app');

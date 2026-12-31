@@ -5,9 +5,9 @@
 // 日期变化自动重置；全部完成调 store.updateStreak() 打卡
 // ============================================
 
-import { router } from '../router.js';
-import { store } from '../store.js';
-import { dueWords } from '../srs.js';
+import { router } from '../router.js?v=46';
+import { store } from '../store.js?v=46';
+import { dueWords } from '../srs.js?v=46';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
