@@ -1,8 +1,8 @@
 // features.js — 每日一句 / 全站搜索 / 发音跟读评分（注入式，不改 home/design/roots）
-import { store } from './store.js?v=46';
-import { router } from './router.js?v=46';
-import { speak } from './audio.js?v=46';
-import { searchWords } from './data.js?v=46';
+import { store } from './store.js?v=47';
+import { router } from './router.js?v=47';
+import { speak } from './audio.js?v=47';
+import { searchWords } from './data.js?v=47';
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();

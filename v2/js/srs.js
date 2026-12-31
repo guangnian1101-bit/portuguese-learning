@@ -30,8 +30,8 @@
 //   间隔钳制 1–365 天。
 // ============================================
 
-import { store, localDateStr, shiftDateStr } from './store.js?v=46';
-import { getWordById, loadWordsByLetter } from './data.js?v=46';
+import { store, localDateStr, shiftDateStr } from './store.js?v=47';
+import { getWordById, loadWordsByLetter } from './data.js?v=47';
 
 export const TARGET_RETENTION = 0.9;
 const FACTOR = 19 / 81;
