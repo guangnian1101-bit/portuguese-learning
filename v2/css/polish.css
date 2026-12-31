@@ -153,6 +153,14 @@ html.dark .pv-tag,html.dark .pv-badge,html.dark .fx-tag,html.dark .dy-tag{color:
 .home-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .home-grid .feature-card{min-height:104px;padding:16px;cursor:pointer}
 .home-grid .home-entry__icon{margin-bottom:10px}
+.home-group-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 12px}
+.home-group-head .section-title{margin:0}
+.home-expand{border:1px solid var(--c-border);background:var(--c-surface);color:var(--c-muted);
+  border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer;min-height:36px}
+.home-expand:active{transform:scale(.97)}
+@media(hover:hover){.home-expand:hover{color:var(--c-ink);border-color:var(--d-primary)}}
+.home-grid--extra{margin-top:12px}
+.home-grid--extra[hidden]{display:none}
 @media(max-width:380px){.home-primary{grid-template-columns:1fr}}
 @media(min-width:1024px){
   .home-grid{grid-template-columns:repeat(4,1fr)}
