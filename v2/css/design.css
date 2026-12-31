@@ -335,3 +335,21 @@ button.is-wrong,.pv-option.is-wrong{animation:d-shake .4s ease}
   .d-ripple{display:none!important}
   .pv-progress>div::after,.pv-hero__bar>div::after,.progress__bar::after{animation:none!important}
 }
+
+/* ============================================
+   移动端底部导航遮挡修复(<1024px)
+   根源:tabbar 高度约62px + env(safe-area-inset-bottom)(iPhone约34px)
+   可达约96px,而 base.css body 只留80px、pv-page 留96px(无余量),
+   窄屏答题页最后一项(第4选项/确认按钮)被底栏盖住且滚不到底。
+   修法:留白统一收归页面容器一处(body 不再叠加),104px+安全区,
+   保证滚到底时末项完整露在底栏上方;桌面侧边栏布局不受影响。
+   ============================================ */
+@media (max-width:1023.98px){
+  body{padding-bottom:0}
+  #app>.page,.pv-page{
+    padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+  /* 键盘聚焦/程序滚动定位时也避开底栏 */
+  html{scroll-padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+  .pv-option,.conj-opt,.btn,.pv-input,input,textarea{
+    scroll-margin-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+}
