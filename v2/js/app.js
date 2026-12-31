@@ -4,7 +4,7 @@
 
 import { router } from './router.js';
 import { store } from './store.js';
-import { render as renderHome } from './pages/home.js?v=26';
+import { render as renderHome } from './pages/home.js?v=28';
 import { render as renderLearn } from './pages/learn.js?v=25';
 import { render as renderDict } from './pages/dict.js?v=25';
 import { render as renderWrong } from './pages/wrong.js?v=25';
@@ -14,19 +14,19 @@ import { render as renderSettings } from './pages/settings.js?v=25';
 import { render as renderCategories } from './pages/categories.js?v=25';
 import { render as renderDaily } from './pages/daily.js?v=27';
 import { render as renderGrammar } from './pages/grammar.js?v=44';
-import { render as renderConj } from './pages/conj.js?v=41';
+import { render as renderConj } from './pages/conj.js?v=42';
 import { render as renderReading } from './pages/reading.js?v=3';
 import { render as renderWriting } from './pages/writing.js?v=3';
-import { render as renderPractice } from './pages/practice.js?v=2';
+import { render as renderPractice } from './pages/practice.js?v=3';
 import { render as renderPath } from './pages/path.js?v=1';
 import { render as renderPlan } from './pages/plan.js?v=1';
 import { render as renderSrs } from './pages/srs.js?v=1';
 import { render as renderListening } from './pages/listening.js?v=1';
 import { render as renderSpeaking } from './pages/speaking.js?v=1';
-import { render as renderGraded } from './pages/graded.js?v=1';
+import { render as renderGraded } from './pages/graded.js?v=2';
 import { render as renderGrammarSystem } from './pages/grammar-system.js?v=1';
 import { render as renderExpressions } from './pages/expressions.js?v=1';
-import { render as renderRoots } from './pages/roots.js?v=1';
+import { render as renderRoots } from './pages/roots.js?v=2';
 
 // 注册路由
 router.register('/', () => renderHome());
