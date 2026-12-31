@@ -2,7 +2,7 @@
 // store.js — 全局状态管理
 // ============================================
 
-import { loadState, saveState } from './storage.js';
+import { loadState, saveState } from './storage.js?v=46';
 
 // 本地日期 'YYYY-MM-DD'（按用户时区，避免 UTC 跨日偏差；旧数据 lastActive 为 UTC 日期，
 // 仅在午夜前后可能差一天，updateStreak 的冻结/连续判定对此容错）

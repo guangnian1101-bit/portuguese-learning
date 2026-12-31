@@ -10,8 +10,8 @@
 // 本模块做任务定义、等级称号与对外接口汇总。
 // ============================================
 
-import { store, localDateStr, shiftDateStr } from './store.js';
-import { dueWords } from './srs.js';
+import { store, localDateStr, shiftDateStr } from './store.js?v=46';
+import { dueWords } from './srs.js?v=46';
 
 export const XP_PER_LEVEL = 100;
 export const FREEZE_PER_MONTH = 2;
