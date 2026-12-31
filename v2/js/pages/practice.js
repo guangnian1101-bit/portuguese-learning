@@ -57,6 +57,11 @@ export function render() {
           <span class="pv-type__desc">${t.desc}</span>
         </button>`).join('')}
     </div>
+    <button class="pv-type card" id="pv-conj-entry" style="width:100%; margin-top:12px; text-align:left">
+      <span class="pv-type__icon">🔄</span>
+      <span class="pv-type__name">时态变位训练</span>
+      <span class="pv-type__desc">9 个时态/式 · 选变位/填空/时态辨认/句子改时态/听音选变位 · A1–C1</span>
+    </button>
     <p class="pv-note">每轮 10 题 · 答错自动进错词本 · 答对记为已学</p>
     <div id="pv-stage"></div>
   </div>`;
@@ -64,7 +69,8 @@ export function render() {
     level = b.dataset.level;
     document.querySelectorAll('#pv-levels .pv-chip').forEach(x => x.classList.toggle('is-on', x === b));
   });
-  document.querySelectorAll('.pv-type').forEach(b => b.onclick = () => start(b.dataset.type));
+  document.querySelectorAll('.pv-type[data-type]').forEach(b => b.onclick = () => start(b.dataset.type));
+  $('pv-conj-entry').onclick = () => router.navigate('/conj');
 }
 
 async function start(typeKey) {

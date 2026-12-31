@@ -387,6 +387,63 @@ const ROOTS = [
     ex: [['simpatia', '好感'], ['antipatia', '反感'], ['empatia', '共情'], ['apatia', '冷漠']] },
 ];
 
+
+// ---------- 名词化对齐数据 ----------
+// 词尾速查「名词化」分组（suffixGroup === 'nome'，共 26 个）统一字段：
+//   from: 由什么词性变名词；pairs: [原词, 原词中文, 名词, 名词中文] 对照
+// 含义复用条目的 m 字段（渲染时去掉「（构成…）」冗余尾巴），避免两处文案漂移。
+// 例词均为真实欧葡词（AO90）；希腊源词尾的原词是词根，故标「名词词根」。
+const NOME_META = {
+  '-ção': { from: '动词 → 名词', pairs: [['informar', '告知', 'informação', '信息'], ['educar', '教育', 'educação', '教育'], ['organizar', '组织', 'organização', '组织']] },
+  '-são': { from: '动词 → 名词', pairs: [['decidir', '决定', 'decisão', '决定'], ['rever', '复习、复查', 'revisão', '复习、修订'], ['imprimir', '印刷、留下印象', 'impressão', '印象、印刷']] },
+  '-mento': { from: '动词 → 名词', pairs: [['conhecer', '认识、知道', 'conhecimento', '知识'], ['mover', '移动', 'movimento', '运动、移动'], ['pensar', '想', 'pensamento', '想法']] },
+  '-dade': { from: '形容词 → 名词', pairs: [['feliz', '幸福的', 'felicidade', '幸福'], ['livre', '自由的', 'liberdade', '自由'], ['igual', '相等的', 'igualdade', '平等']] },
+  '-agem': { from: '动词 → 名词', pairs: [['viajar', '旅行', 'viagem', '旅行'], ['aprender', '学习', 'aprendizagem', '学习'], ['abordar', '处理、探讨', 'abordagem', '方法、探讨']] },
+  '-eza': { from: '形容词 → 名词', pairs: [['belo', '美的', 'beleza', '美'], ['certo', '确定的', 'certeza', '确定（性）'], ['pobre', '贫穷的', 'pobreza', '贫穷']] },
+  '-ura': { from: '动词 / 形容词 → 名词', pairs: [['ler', '阅读', 'leitura', '阅读'], ['pintar', '画', 'pintura', '绘画'], ['alto', '高的', 'altura', '高度']] },
+  '-ismo': { from: '名词 / 形容词 → 名词', pairs: [['jornal', '报纸', 'jornalismo', '新闻业'], ['turista', '游客', 'turismo', '旅游业'], ['real', '真实的', 'realismo', '现实主义']] },
+  '-ista': { from: '名词 → 名词', pairs: [['jornal', '报纸', 'jornalista', '记者'], ['dente', '牙', 'dentista', '牙医'], ['arte', '艺术', 'artista', '艺术家']] },
+  '-aria': { from: '名词 → 名词', pairs: [['pão', '面包', 'padaria', '面包店'], ['livro', '书', 'livraria', '书店'], ['papel', '纸', 'papelaria', '文具店']] },
+  '-ência / -ância': { from: '形容词 → 名词', pairs: [['importante', '重要的', 'importância', '重要性'], ['paciente', '有耐心的', 'paciência', '耐心'], ['distante', '遥远的', 'distância', '距离']] },
+  '-ude': { from: '形容词 / 名词 → 名词', pairs: [['jovem', '年轻的', 'juventude', '青年、青春'], ['são', '健康的', 'saúde', '健康'], ['ato', '行为', 'atitude', '态度']] },
+  '-ice': { from: '形容词 → 名词', pairs: [['tolo', '愚蠢的', 'tolice', '愚蠢（行为）'], ['velho', '年老的', 'velhice', '老年'], ['chato', '烦人的', 'chatice', '烦人事、厌烦']] },
+  '-ez': { from: '形容词 → 名词', pairs: [['rápido', '快的', 'rapidez', '速度、快速'], ['tímido', '害羞的', 'timidez', '害羞'], ['válido', '有效的', 'validez', '有效性']] },
+  '-eiro / -eira': { from: '名词 → 名词', pairs: [['pão', '面包', 'padeiro', '面包师'], ['laranja', '橙子', 'laranjeira', '橙子树'], ['jardim', '花园', 'jardineiro', '园丁']] },
+  '-dor / -dora': { from: '动词 → 名词', pairs: [['trabalhar', '工作', 'trabalhador', '工人、劳动者'], ['morar', '居住', 'morador', '居民'], ['vender', '卖', 'vendedora', '女售货员']] },
+  '-or / -ora': { from: '动词 / 名词 → 名词', pairs: [['cantar', '唱歌', 'cantor', '歌手'], ['pintar', '画', 'pintor', '画家'], ['senhor', '先生', 'senhora', '女士']] },
+  '-ário': { from: '名词 → 名词', pairs: [['ano', '年', 'aniversário', '生日、周年'], ['vontade', '意愿', 'voluntário', '志愿者'], ['água', '水', 'aquário', '水族馆、鱼缸']] },
+  '-ório': { from: '动词 → 名词', pairs: [['escrever', '写', 'escritório', '办公室'], ['dormir', '睡', 'dormitório', '卧室'], ['consultar', '就诊、咨询', 'consultório', '诊所、诊室']] },
+  '-atura': { from: '动词 → 名词', pairs: [['assinar', '签名', 'assinatura', '签名'], ['candidatar-se', '申请、参选', 'candidatura', '申请、候选资格'], ['formar', '培养、毕业', 'formatura', '毕业']] },
+  '-logia': { from: '名词词根 → 名词', pairs: [['bio-', '生命', 'biologia', '生物学'], ['psico-', '心理', 'psicologia', '心理学'], ['geo-', '地球', 'geologia', '地质学']] },
+  '-fobia': { from: '名词词根 → 名词', pairs: [['claustro-', '封闭空间', 'claustrofobia', '幽闭恐惧症'], ['hidro-', '水', 'hidrofobia', '恐水症'], ['xeno-', '外来者', 'xenofobia', '排外、仇外']] },
+  '-fone': { from: '名词词根 → 名词', pairs: [['tele-', '远', 'telefone', '电话'], ['micro-', '微小', 'microfone', '麦克风'], ['mega-', '大', 'megafone', '扩音器']] },
+  '-scópio': { from: '名词词根 → 名词', pairs: [['micro-', '微小', 'microscópio', '显微镜'], ['tele-', '远', 'telescópio', '望远镜'], ['horo-', '时辰', 'horoscópio', '星座图']] },
+  '-metro': { from: '名词词根 → 名词', pairs: [['quilo-', '千', 'quilómetro', '公里'], ['termo-', '热', 'termómetro', '温度计'], ['crono-', '时间', 'cronómetro', '秒表']] },
+  '-cracia': { from: '名词词根 → 名词', pairs: [['demo-', '人民', 'democracia', '民主'], ['buro-', '办公室', 'burocracia', '官僚主义'], ['aristo-', '贵族、精英', 'aristocracia', '贵族（阶层）']] },
+};
+
+// 例词对照网格：原词（葡+中）→ 名词（葡+中，点按朗读），箭头列固定宽，三行对齐
+function nomePairsHtml(x) {
+  const meta = NOME_META[x.r];
+  if (!meta) return '';
+  return `<div style="display:flex;flex-direction:column;gap:8px;width:100%;box-sizing:border-box">
+    ${meta.pairs.map(([base, baseCn, noun, nounCn]) => `
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) 18px minmax(0,1.2fr);gap:6px;align-items:start;width:100%;box-sizing:border-box">
+      <div style="min-width:0">
+        <div style="color:var(--c-ink);word-break:break-word">${esc(base)}</div>
+        <div style="font-size:12px;color:var(--c-muted);line-height:1.45">${esc(baseCn)}</div>
+      </div>
+      <div aria-hidden="true" style="color:var(--c-muted);text-align:center;padding-top:1px">→</div>
+      <button data-speak="${esc(noun)}" aria-label="朗读 ${esc(noun)}" title="点按朗读"
+        style="min-width:0;text-align:left;background:none;border:none;padding:0;margin:0;font:inherit;cursor:pointer;color:var(--c-ink)">
+        <span style="font-weight:700;word-break:break-word">${esc(noun)}</span>
+        <span aria-hidden="true" style="font-size:12px"> 🔊</span>
+        <span style="display:block;font-size:12px;color:var(--c-muted);line-height:1.45">${esc(nounCn)}</span>
+      </button>
+    </div>`).join('')}
+  </div>`;
+}
+
 // ---------- 状态 ----------
 let tab = 'lib'; // lib | sufixos | search | quiz
 let fGroup = 'all';
@@ -422,7 +479,7 @@ export function render() {
   const app = document.getElementById('app');
   if (!app) return;
   app.innerHTML = `
-    <div class="page container pv-page" style="max-width:640px;margin:0 auto">
+    <div class="page container pv-page" style="max-width:640px;margin:0 auto;width:100%;box-sizing:border-box">
       <div class="pv-head">
         <button class="icon-btn" id="rt-home" aria-label="返回首页"
           style="border:1px solid var(--c-border);background:var(--c-surface);color:var(--c-ink);border-radius:999px;min-width:40px;height:40px;font-size:17px;cursor:pointer">←</button>
@@ -437,7 +494,7 @@ export function render() {
         <button class="pv-chip ${tab === 'search' ? 'is-on' : ''}" data-tab="search">🔎 按词根查词</button>
         <button class="pv-chip ${tab === 'quiz' ? 'is-on' : ''}" data-tab="quiz">✏️ 构词练习</button>
       </div>
-      <div id="rt-body"></div>
+      <div id="rt-body" style="width:100%;box-sizing:border-box"></div>
     </div>`;
   app.querySelector('#rt-home').addEventListener('click', () => router.navigate('/'));
   app.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => {
@@ -469,7 +526,7 @@ function renderLib(app) {
     ${chipRow(app, TYPES, fType, 'type')}
     ${chipRow(app, CATS, fCat, 'cat')}
     <p class="pv-note" id="rt-count" style="margin:4px 0 10px"></p>
-    <div id="rt-list" style="display:flex;flex-direction:column;gap:12px"></div>
+    <div id="rt-list" style="display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:100%;box-sizing:border-box"></div>
     <p class="pv-note">点卡片展开例词，点 🔊 跟读；点「查含此词根的词」去词库里捞一串同根词。</p>`;
 
   const q = body.querySelector('#rt-q');
@@ -489,14 +546,14 @@ function renderLibList(app) {
   const list = filtered();
   if (count) count.textContent = `共 ${list.length} 个`;
   if (!list.length) {
-    box.innerHTML = `<div class="card pv-card" style="margin-top:0;text-align:center;color:var(--c-muted);padding:28px 18px">
+    box.innerHTML = `<div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;text-align:center;color:var(--c-muted);padding:28px 18px">
       没有符合的词根，换个筛选试试。</div>`;
     return;
   }
   box.innerHTML = list.map((x) => {
     const open = openRoot === x.r;
     return `
-    <div class="card pv-card" style="margin-top:0;padding:15px 16px">
+    <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:15px 16px">
       <div data-root="${esc(x.r)}" style="cursor:pointer" role="button" aria-expanded="${open}">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
           <div style="min-width:0">
@@ -514,6 +571,9 @@ function renderLibList(app) {
       ${open ? `
       <div style="margin-top:12px;border-top:1px solid var(--c-border);padding-top:12px">
         <p style="font-size:14px;line-height:1.65;color:var(--c-ink-secondary);margin:0 0 12px">${esc(x.note)}</p>
+        ${x.t === 'sufixo' && suffixGroup(x) === 'nome' && NOME_META[x.r] ? `
+        <div style="font-size:13px;color:var(--c-muted);margin:0 0 8px">${esc(NOME_META[x.r].from)} · 例词对照（点名词朗读）</div>
+        ${nomePairsHtml(x)}` : `
         <div style="display:flex;flex-direction:column;gap:8px">
           ${x.ex.map(([pt, cn]) => `
           <div style="display:flex;align-items:center;gap:10px">
@@ -524,8 +584,8 @@ function renderLibList(app) {
               <div style="font-size:13px;color:var(--c-muted)">${esc(cn)}</div>
             </div>
           </div>`).join('')}
-        </div>
-        <button class="btn" data-find="${esc(x.frag)}" style="margin-top:14px;width:100%">
+        </div>`}
+        <button class="btn" data-find="${esc(x.frag)}" style="margin-top:14px;width:100%;box-sizing:border-box">
           🔎 查含「${esc(x.frag)}」的词
         </button>
       </div>` : ''}
@@ -550,56 +610,110 @@ function renderLibList(app) {
 
 
 // ---------- 词尾速查 ----------
+// 名词化分组用对齐表（词尾 / 变化 / 含义 / 例词对照四列固定对齐，移动端横滑）；
+// 其他分组保持卡片。所有卡片与容器 width:100%+box-sizing:border-box+margin:0，
+// 覆盖桌面 .pv-card{max-width:760px;margin:auto} 在列容器中逐张缩宽向右错位的问题。
+function nomeTableHtml(items) {
+  const th = 'padding:10px 12px;text-align:left;font-size:13px;color:var(--c-muted);'
+    + 'border-bottom:1px solid var(--c-border);white-space:nowrap;box-sizing:border-box';
+  const td = 'padding:12px;vertical-align:top;border-bottom:1px solid var(--c-border);box-sizing:border-box';
+  return `
+  <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:0;overflow:hidden">
+    <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;box-sizing:border-box">
+      <table style="width:100%;min-width:560px;border-collapse:collapse;table-layout:fixed;box-sizing:border-box">
+        <colgroup><col style="width:19%"><col style="width:19%"><col style="width:24%"><col style="width:38%"></colgroup>
+        <thead><tr>
+          <th style="${th}">词尾</th><th style="${th}">变化</th>
+          <th style="${th}">含义</th><th style="${th}">例词对照（原词 → 名词，点名词朗读）</th>
+        </tr></thead>
+        <tbody>
+        ${items.map((x) => {
+          const meta = NOME_META[x.r] || { from: '名词 → 名词', pairs: [] };
+          const meaning = x.m.replace(/（构成[^）]*）/g, '');
+          return `<tr>
+            <td style="${td}">
+              <div style="font-size:18px;font-weight:800;color:var(--c-ink);word-break:break-word">${esc(x.r)}</div>
+              <div style="margin-top:5px"><span class="pv-tag">${esc(ORIGIN_LABEL[x.o])}</span></div>
+              <button data-find="${esc(x.frag)}"
+                style="background:none;border:none;padding:6px 0 0;margin:0;font:inherit;font-size:13px;cursor:pointer;color:var(--pv-brand,#5645d4);text-align:left">
+                🔎 查含「${esc(x.frag)}」的词</button>
+            </td>
+            <td style="${td}"><span style="font-size:14px;color:var(--c-ink);white-space:nowrap">${esc(meta.from)}</span></td>
+            <td style="${td}">
+              <div style="font-size:14px;line-height:1.6;color:var(--c-ink-secondary)">${esc(meaning)}</div>
+              <details style="margin-top:6px">
+                <summary style="font-size:13px;color:var(--c-muted);cursor:pointer">构词说明</summary>
+                <p style="font-size:13px;line-height:1.65;color:var(--c-ink-secondary);margin:6px 0 0">${esc(x.note)}</p>
+              </details>
+            </td>
+            <td style="${td}">${nomePairsHtml(x)}</td>
+          </tr>`;
+        }).join('')}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="pv-note" style="margin:8px 0 0">手机上表格可左右滑动；每行三组对照，箭头左边是原词、右边是变出的名词。</p>`;
+}
+
+function suffixCardHtml(x) {
+  const open = openRoot === x.r;
+  return `
+  <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:15px 16px">
+    <div data-root="${esc(x.r)}" style="cursor:pointer" role="button" aria-expanded="${open}">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+        <div style="min-width:0">
+          <span style="font-size:21px;font-weight:800;color:var(--c-ink)">${esc(x.r)}</span>
+          <span style="font-size:15px;color:var(--c-ink-secondary);margin-left:8px">${esc(x.m)}</span>
+        </div>
+        <span style="color:var(--c-muted);font-size:18px;flex-shrink:0">${open ? '▾' : '›'}</span>
+      </div>
+      <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap">
+        <span class="pv-tag">${esc(GROUP_LABEL[suffixGroup(x)])}</span>
+        <span class="pv-tag">${esc(ORIGIN_LABEL[x.o])}</span>
+      </div>
+    </div>
+    ${open ? `
+    <div style="margin-top:12px;border-top:1px solid var(--c-border);padding-top:12px">
+      <p style="font-size:14px;line-height:1.65;color:var(--c-ink-secondary);margin:0 0 12px">${esc(x.note)}</p>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        ${x.ex.map(([pt, cn]) => `
+        <div style="display:flex;align-items:center;gap:10px">
+          <button data-speak="${esc(pt)}" aria-label="朗读 ${esc(pt)}"
+            style="border:1px solid var(--c-border);background:var(--c-surface);border-radius:999px;min-width:38px;height:38px;font-size:16px;cursor:pointer;flex-shrink:0">🔊</button>
+          <div style="min-width:0">
+            <div style="font-weight:700;color:var(--c-ink);word-break:break-word">${esc(pt)}</div>
+            <div style="font-size:13px;color:var(--c-muted)">${esc(cn)}</div>
+          </div>
+        </div>`).join('')}
+      </div>
+      <button class="btn" data-find="${esc(x.frag)}" style="margin-top:14px;width:100%;box-sizing:border-box">
+        🔎 查含「${esc(x.frag)}」的词
+      </button>
+    </div>` : ''}
+  </div>`;
+}
+
 function renderSuffixes(app) {
   const body = app.querySelector('#rt-body');
   const suffixes = ROOTS.filter((x) => x.t === 'sufixo');
   const shown = fGroup === 'all' ? suffixes : suffixes.filter((x) => suffixGroup(x) === fGroup);
   const groups = SUFFIX_GROUPS.slice(1).filter((g) => shown.some((x) => suffixGroup(x) === g.key));
   body.innerHTML = `
-    <p class="pv-note" style="margin:0 0 10px">共 ${suffixes.length} 个词尾（后缀），按词性变化分组。看到生词先认词尾，就知道它大概是名词、形容词还是副词。点卡片展开例词。</p>
+    <p class="pv-note" style="margin:0 0 10px">共 ${suffixes.length} 个词尾（后缀），按词性变化分组。看到生词先认词尾，就知道它大概是名词、形容词还是副词。名词化用对齐表看原词怎么变名词，其他分组点卡片展开例词。</p>
     ${chipRow(app, SUFFIX_GROUPS, fGroup, 'group')}
-    ${groups.map((g) => `
-      <h2 style="font-size:16px;color:var(--c-ink);margin:16px 0 10px">${esc(g.label)}
-        <span style="font-size:13px;color:var(--c-muted);font-weight:400">· ${shown.filter((x) => suffixGroup(x) === g.key).length} 个</span></h2>
-      <div style="display:flex;flex-direction:column;gap:12px">
-      ${shown.filter((x) => suffixGroup(x) === g.key).map((x) => {
-        const open = openRoot === x.r;
-        return `
-        <div class="card pv-card" style="margin-top:0;padding:15px 16px">
-          <div data-root="${esc(x.r)}" style="cursor:pointer" role="button" aria-expanded="${open}">
-            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
-              <div style="min-width:0">
-                <span style="font-size:21px;font-weight:800;color:var(--c-ink)">${esc(x.r)}</span>
-                <span style="font-size:15px;color:var(--c-ink-secondary);margin-left:8px">${esc(x.m)}</span>
-              </div>
-              <span style="color:var(--c-muted);font-size:18px;flex-shrink:0">${open ? '▾' : '›'}</span>
-            </div>
-            <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap">
-              <span class="pv-tag">${esc(GROUP_LABEL[suffixGroup(x)])}</span>
-              <span class="pv-tag">${esc(ORIGIN_LABEL[x.o])}</span>
-            </div>
-          </div>
-          ${open ? `
-          <div style="margin-top:12px;border-top:1px solid var(--c-border);padding-top:12px">
-            <p style="font-size:14px;line-height:1.65;color:var(--c-ink-secondary);margin:0 0 12px">${esc(x.note)}</p>
-            <div style="display:flex;flex-direction:column;gap:8px">
-              ${x.ex.map(([pt, cn]) => `
-              <div style="display:flex;align-items:center;gap:10px">
-                <button data-speak="${esc(pt)}" aria-label="朗读 ${esc(pt)}"
-                  style="border:1px solid var(--c-border);background:var(--c-surface);border-radius:999px;min-width:38px;height:38px;font-size:16px;cursor:pointer;flex-shrink:0">🔊</button>
-                <div style="min-width:0">
-                  <div style="font-weight:700;color:var(--c-ink);word-break:break-word">${esc(pt)}</div>
-                  <div style="font-size:13px;color:var(--c-muted)">${esc(cn)}</div>
-                </div>
-              </div>`).join('')}
-            </div>
-            <button class="btn" data-find="${esc(x.frag)}" style="margin-top:14px;width:100%">
-              🔎 查含「${esc(x.frag)}」的词
-            </button>
-          </div>` : ''}
-        </div>`;
-      }).join('')}
-      </div>`).join('')}`;
+    ${groups.map((g) => {
+      const items = shown.filter((x) => suffixGroup(x) === g.key);
+      return `
+      <section style="width:100%;box-sizing:border-box">
+        <h2 style="font-size:16px;color:var(--c-ink);margin:16px 0 10px">${esc(g.label)}
+          <span style="font-size:13px;color:var(--c-muted);font-weight:400">· ${items.length} 个</span></h2>
+        ${g.key === 'nome' ? nomeTableHtml(items) : `
+        <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:100%;box-sizing:border-box">
+          ${items.map(suffixCardHtml).join('')}
+        </div>`}
+      </section>`;
+    }).join('')}`;
 
   body.querySelectorAll('[data-group]').forEach((b) => b.addEventListener('click', () => {
     fGroup = b.dataset.group;
@@ -625,7 +739,7 @@ function renderSuffixes(app) {
 function renderSearch(app) {
   const body = app.querySelector('#rt-body');
   body.innerHTML = `
-    <div class="card pv-card" style="margin-top:0;padding:15px 16px">
+    <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:15px 16px">
       <div style="font-weight:700;color:var(--c-ink)">输入词根片段，在词库里捞同根词</div>
       <p style="font-size:13px;color:var(--c-muted);line-height:1.6;margin:6px 0 12px">
         如 port（携带）、graf（写）、ção（名词后缀）。逐个分片扫描，边扫边出结果，最多显示 60 个，优先常用等级。</p>
@@ -640,7 +754,7 @@ function renderSearch(app) {
       </div>
     </div>
     <p class="pv-note" id="rt-status" style="margin:10px 0"></p>
-    <div id="rt-results" style="display:flex;flex-direction:column;gap:10px"></div>`;
+    <div id="rt-results" style="display:grid;grid-template-columns:minmax(0,1fr);gap:10px;width:100%;box-sizing:border-box"></div>`;
 
   const input = body.querySelector('#rt-frag');
   const go = () => { searchFrag = input.value.trim(); runSearch(app); };
@@ -680,7 +794,7 @@ async function runSearch(app) {
       ? `扫描完成：含「${frag}」的词共找到 ${found.length} 个${found.length > 60 ? '，显示最常用的 60 个' : ''}。`
       : `扫描中…已找到 ${found.length} 个`;
     box.innerHTML = sorted.map((w) => `
-      <div class="card pv-card" style="margin-top:0;padding:13px 15px">
+      <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:13px 15px">
         <div style="display:flex;align-items:center;gap:10px">
           <button data-audio="${esc(w.id)}" data-pt="${esc(w.pt)}" aria-label="朗读 ${esc(w.pt)}"
             style="border:1px solid var(--c-border);background:var(--c-surface);border-radius:999px;min-width:38px;height:38px;font-size:16px;cursor:pointer;flex-shrink:0">🔊</button>
@@ -694,7 +808,7 @@ async function runSearch(app) {
           </div>
         </div>
       </div>`).join('') || (done
-        ? `<div class="card pv-card" style="margin-top:0;text-align:center;color:var(--c-muted);padding:24px">词库里没有含「${esc(frag)}」的词，换个片段试试。</div>`
+        ? `<div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;text-align:center;color:var(--c-muted);padding:24px">词库里没有含「${esc(frag)}」的词，换个片段试试。</div>`
         : '');
     box.querySelectorAll('[data-audio]').forEach((b) => b.addEventListener('click', () =>
       playAudio({ id: Number(b.dataset.audio), pt: b.dataset.pt })));
@@ -773,7 +887,7 @@ function renderQuiz(app) {
   const body = app.querySelector('#rt-body');
   if (!quiz) {
     body.innerHTML = `
-      <div class="card pv-card" style="margin-top:0;padding:22px 18px;text-align:center">
+      <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:22px 18px;text-align:center">
         <div style="font-size:34px">✏️</div>
         <div style="font-weight:800;font-size:18px;color:var(--c-ink);margin:8px 0 6px">构词练习</div>
         <p style="font-size:14px;color:var(--c-muted);line-height:1.65;margin:0 0 16px">
@@ -787,7 +901,7 @@ function renderQuiz(app) {
   if (quiz.i >= quiz.qs.length) {
     const pct = Math.round((quiz.score / quiz.qs.length) * 100);
     body.innerHTML = `
-      <div class="card pv-card" style="margin-top:0;padding:22px 18px;text-align:center">
+      <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:22px 18px;text-align:center">
         <div class="pv-result__score">${quiz.score} / ${quiz.qs.length}</div>
         <p style="font-size:15px;color:var(--c-ink-secondary);margin:8px 0 4px">
           ${pct >= 80 ? 'Muito bem! 词根感很强 🌱' : pct >= 50 ? 'Bom trabalho! 再练一轮更稳。' : 'Não desistas! 回词根库看看再来。'}</p>
@@ -804,7 +918,7 @@ function renderQuiz(app) {
   const q = quiz.qs[quiz.i];
   body.innerHTML = `
     <div class="pv-progress" style="margin-bottom:12px"><div style="width:${(quiz.i / quiz.qs.length) * 100}%"></div></div>
-    <div class="card pv-card" style="margin-top:0;padding:20px 18px">
+    <div class="card pv-card" style="width:100%;max-width:none;box-sizing:border-box;margin:0;align-self:stretch;flex:0 0 auto;padding:20px 18px">
       <div style="font-size:13px;color:var(--c-muted)">第 ${quiz.i + 1} / ${quiz.qs.length} 题 · 已对 ${quiz.score}</div>
       <div style="font-size:30px;font-weight:800;color:var(--c-ink);margin:12px 0 4px;word-break:break-word">${esc(q.promptPt)}</div>
       <div style="font-size:14px;color:var(--c-muted);margin-bottom:16px">${esc(q.promptCn)}</div>
